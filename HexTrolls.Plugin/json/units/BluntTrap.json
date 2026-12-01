@@ -1,141 +1,160 @@
 {
-    "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
-    "cards": [
-      {
-        "names": { "english": "Concussive Trap" },
-        "id": "ConcussiveTrap",
-        "cost": 1,
-        "card_type": "monster",
-        "rarity": "starter",
-        "class": "@BountyClan",
-        "pools": [
-        ],
-        "card_art": "@ConcussiveTrapCardArt",
-        "effects": [
-          "@SpawnConcussiveTrap"
-        ]
-      }
-    ],
-    "characters": [
-      {
-        "id": "ConcussiveTrapCharacter",
-        "names": {
-          "english": "Concussive Trap"
-        },
-        "character_art": "@ConcussiveTrapCharacterArt",
-        "size": 1,
-        "health": 1,
-        "attack_damage": 0,
-        "can_attack": false,
-        "starting_status_effects": [
-          {
-            "status": "fragile",
-            "count": 1
-          }
-        ],
-        "status_effect_immunities": [
-          "stealth"
-        ],
-        "subtypes": [
-          "@Trap"
-        ],
-        "triggers": [ "@ConcussiveTrapRevengeTrigger" ]
-      }
-    ],
-    "character_triggers": [
-        {
-            "id": "ConcussiveTrapRevengeTrigger",
-            "trigger": "on_death",
-          "descriptions": {
-            "english": "Deal [effect0.power] [damage] to the attacker and knock them back one."
-          },
-          "effects": [ "@ConcussiveTrapDamage", "@ConcussiveTrapPush" ]
-        }
-    ],
-    "effects": [
-        {
-            "id": "SpawnConcussiveTrap",
-            "name": "CardEffectSpawnMonster",
-            "param_character": "@ConcussiveTrapCharacter"
-        },
-        {
-            "id": "ConcussiveTrapDamage",
-            "name": "CardEffectDamage",
-            "target_mode": "last_attacker_character",
-            "target_team": "heroes",
-            "param_int": 20
-        },
-        {
-            "id": "ConcussiveTrapPush",
-            "name": "CardEffectFloorRearrange",
-            "target_mode": "last_attacker_character",
-            "target_team": "heroes",
-            "param_int": 1
-        }
-    ],
-    "game_objects": [
-      {
-        "id": "ConcussiveTrapCardArt",
-        "type": "card_art",
-        "extensions": {
-          "card_art": {
-            "sprite": "@ConcussiveTrapCardSprite"
-          }
-        }
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "cards": [
+    {
+      "names": {
+        "english": "Concussive Trap"
       },
-      {
-        "id": "ConcussiveTrapCharacterArt",
-        "type": "character_art",
-        "extensions": {
-          "character_art": {
-            "sprite": "@ConcussiveTrapCharacterSprite1",
-            "animations": [
-              {
-                "animation": "idle",
-                "frames": [
-                  "@ConcussiveTrapCharacterSprite1"
-                ],
-                "framerate": 1
-              },
-              {
-                "animation": "hit_react",
-                "frames": [
-                  "@ConcussiveTrapCharacterSprite2",
-                  "@ConcussiveTrapCharacterSprite3",
-                  "@ConcussiveTrapCharacterSprite4",
-                  "@ConcussiveTrapCharacterSprite5"
-                ],
-                "framerate": 3,
-                "loop": false
-              },
-              {
-                "animation": "death",
-                "frames": [
-                  "@ConcussiveTrapCharacterSprite6",
-                  "@ConcussiveTrapCharacterSprite7",
-                  "@ConcussiveTrapCharacterSprite8",
-                  "@ConcussiveTrapCharacterSprite9"
-                ],
-                "framerate":3,
-                "loop": false
-              }
-            ],
-            "transform": {
-              "position": {
-                "x": 0,
-                "y": 0.5,
-                "z": 0
-              },
-              "scale": {
-                "x": 2.5,
-                "y": 2.5,
-                "z": 1
-              }
+      "id": "ConcussiveTrap",
+      "cost": 1,
+      "card_type": "monster",
+      "rarity": "starter",
+      "class": "@BountyClan",
+      "pools": [],
+      "card_art": "@ConcussiveTrapCardArt",
+      "effects": [
+        "@SpawnConcussiveTrap"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "ConcussiveTrapCharacter",
+      "names": {
+        "english": "Concussive Trap"
+      },
+      "character_art": "@ConcussiveTrapCharacterArt",
+      "size": 1,
+      "health": 1,
+      "attack_damage": 0,
+      "can_attack": false,
+      "starting_status_effects": [
+        {
+          "status": "fragile",
+          "count": 1
+        }
+      ],
+      "status_effect_immunities": [
+        "stealth"
+      ],
+      "subtypes": [
+        "@Trap"
+      ],
+      "triggers": [
+        "@ConcussiveTrapRevengeTrigger"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "ConcussiveTrapRevengeTrigger",
+      "trigger": "on_death",
+      "descriptions": {
+        "english": "Deal [effect0.power] [damage] to the attacker and knock them back one."
+      },
+      "effects": [
+        "@ConcussiveTrapDamage",
+        "@ConcussiveTrapPush"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "SpawnConcussiveTrap",
+      "name": "CardEffectSpawnMonster",
+      "param_character": "@ConcussiveTrapCharacter"
+    },
+    {
+      "id": "ConcussiveTrapDamage",
+      "name": "CardEffectDamage",
+      "target_mode": "last_attacker_character",
+      "target_team": "heroes",
+      "param_int": 20
+    },
+    {
+      "id": "ConcussiveTrapPush",
+      "name": "CardEffectFloorRearrange",
+      "target_mode": "last_attacker_character",
+      "target_team": "heroes",
+      "param_int": 1
+    }
+  ],
+  "game_objects": [
+    {
+      "id": "ConcussiveTrapCardArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "sprite": "@ConcussiveTrapCardSprite"
+        }
+      }
+    },
+    {
+      "id": "ConcussiveTrapCharacterArt",
+      "type": "character_art",
+      "extensions": {
+        "character_art": {
+          "sprite": "@ConcussiveTrapCharacterSprite1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@ModAnimConcussiveTrapIdle1",
+                "@ModAnimConcussiveTrapIdle2",
+                "@ModAnimConcussiveTrapIdle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@ConcussiveTrapCharacterSprite2",
+                "@ConcussiveTrapCharacterSprite3",
+                "@ConcussiveTrapCharacterSprite4"
+              ],
+              "framerate": 9,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@ConcussiveTrapCharacterSprite2",
+                "@ConcussiveTrapCharacterSprite3",
+                "@ConcussiveTrapCharacterSprite4",
+                "@ConcussiveTrapCharacterSprite5"
+              ],
+              "framerate": 3,
+              "loop": false
+            },
+            {
+              "animation": "death",
+              "frames": [
+                "@ConcussiveTrapCharacterSprite6",
+                "@ConcussiveTrapCharacterSprite7",
+                "@ConcussiveTrapCharacterSprite8",
+                "@ConcussiveTrapCharacterSprite9"
+              ],
+              "framerate": 6,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.5,
+              "z": 0
+            },
+            "scale": {
+              "x": 2.5,
+              "y": 2.5,
+              "z": 1
             }
           }
         }
       }
-    ],
+    }
+  ],
   "sprites": [
     {
       "id": "ConcussiveTrapCardSprite",
@@ -176,6 +195,18 @@
     {
       "id": "ConcussiveTrapCharacterSprite9",
       "path": "textures/character_art/LogTrap9.png"
+    },
+    {
+      "id": "ModAnimConcussiveTrapIdle1",
+      "path": "textures/character_art/ModAnimConcussiveTrapIdle1.png"
+    },
+    {
+      "id": "ModAnimConcussiveTrapIdle2",
+      "path": "textures/character_art/ModAnimConcussiveTrapIdle2.png"
+    },
+    {
+      "id": "ModAnimConcussiveTrapIdle3",
+      "path": "textures/character_art/ModAnimConcussiveTrapIdle3.png"
     }
   ]
 }

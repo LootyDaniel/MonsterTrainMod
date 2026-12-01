@@ -1,94 +1,178 @@
 {
-    "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
-    "cards": [
-        {
-            "id": "JuniorAgent",
-            "cost": 1,
-            "card_type": "monster",
-            "rarity": "starter",
-            "class": "@BountyClan",
-            "pools": [
-                "StarterCardsOnly"
-            ],
-            "card_art": "@JuniorAgentCardArt",
-            "effects": [
-                "@SpawnJuniorAgent"
-            ]
-        }
-    ],
-    "characters": [
-        {
-            "id": "JuniorAgentCharacter",
-            "names": {
-                "english": "Junior Agent"
-            },
-            "character_art": "@JuniorAgentCharacterArt",
-            "size": 2,
-            "attack_damage": 4,
-            "health": 12,
-          "subtypes": [
-            "@Orc",
-            "SubtypesData_BannerUnit"
-          ],
-            "triggers": [ "@JuniorAgentStrike" ]
-        }
-    ],
-    "character_triggers": [
-        {
-            "id": "JuniorAgentStrike",
-            "trigger": "on_attacking",
-            "descriptions": {
-                "english": "Apply <nobr>[HexTrolls.Plugin_mark] [effect0.status0.power]</nobr> to defender."
-            },
-            "effects": [ "@JuniorAgentAddMark" ]
-        }
-    ],
-    "effects": [
-        {
-            "id": "SpawnJuniorAgent",
-            "name": "CardEffectSpawnMonster",
-            "param_character": "@JuniorAgentCharacter"
-        },
-        {
-            "id": "JuniorAgentAddMark",
-            "name": "CardEffectAddStatusEffect",
-            "target_mode": "last_attacked_character",
-            "param_status_effects": [
-                {
-                    "status": "@mark",
-                    "count": 1
-                }
-            ]
-        }
-    ],
-    "game_objects": [
-        {
-            "id": "JuniorAgentCardArt",
-            "type": "card_art",
-            "extensions": {
-                "card_art": {
-                    "sprite": "@JuniorAgentCardSprite"
-                }
-            }
-        },
-        {
-            "id": "JuniorAgentCharacterArt",
-            "type": "character_art",
-            "extensions": {
-                "character_art": {
-                    "sprite": "@JuniorAgentCharacterSprite"
-                }
-            }
-        }
-    ],
-    "sprites": [
-      {
-        "id": "JuniorAgentCardSprite",
-        "path": "textures/card_art/OrcCrossbowmanCard.png"
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "cards": [
+    {
+      "id": "JuniorAgent",
+      "cost": 1,
+      "card_type": "monster",
+      "rarity": "starter",
+      "class": "@BountyClan",
+      "pools": [
+        "StarterCardsOnly"
+      ],
+      "card_art": "@JuniorAgentCardArt",
+      "effects": [
+        "@SpawnJuniorAgent"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "JuniorAgentCharacter",
+      "names": {
+        "english": "Junior Agent"
       },
-      {
-        "id": "JuniorAgentCharacterSprite",
-        "path": "textures/character_art/OrcCrossbowman.png"
+      "character_art": "@JuniorAgentCharacterArt",
+      "size": 2,
+      "attack_damage": 4,
+      "health": 12,
+      "subtypes": [
+        "@Orc",
+        "SubtypesData_BannerUnit"
+      ],
+      "triggers": [
+        "@JuniorAgentStrike"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "JuniorAgentStrike",
+      "trigger": "on_attacking",
+      "descriptions": {
+        "english": "Apply <nobr>[HexTrolls.Plugin_mark] [effect0.status0.power]</nobr> to defender."
+      },
+      "effects": [
+        "@JuniorAgentAddMark"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "SpawnJuniorAgent",
+      "name": "CardEffectSpawnMonster",
+      "param_character": "@JuniorAgentCharacter"
+    },
+    {
+      "id": "JuniorAgentAddMark",
+      "name": "CardEffectAddStatusEffect",
+      "target_mode": "last_attacked_character",
+      "param_status_effects": [
+        {
+          "status": "@mark",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "game_objects": [
+    {
+      "id": "JuniorAgentCardArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "sprite": "@JuniorAgentCardSprite"
+        }
       }
-    ]
+    },
+    {
+      "id": "JuniorAgentCharacterArt",
+      "type": "character_art",
+      "extensions": {
+        "character_art": {
+          "sprite": "@TrainersAnim_JuniorAgent_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_JuniorAgent_F1_Idle1",
+                "@TrainersAnim_JuniorAgent_F1_Idle2",
+                "@TrainersAnim_JuniorAgent_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_JuniorAgent_F1_Attack1",
+                "@TrainersAnim_JuniorAgent_F1_Attack2",
+                "@TrainersAnim_JuniorAgent_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_JuniorAgent_F1_Hurt1",
+                "@TrainersAnim_JuniorAgent_F1_Hurt2",
+                "@TrainersAnim_JuniorAgent_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.75,
+              "z": 0
+            },
+            "scale": {
+              "x": 3,
+              "y": 3,
+              "z": 1
+            }
+          }
+        }
+      }
+    }
+  ],
+  "sprites": [
+    {
+      "id": "JuniorAgentCardSprite",
+      "path": "textures/card_art/OrcCrossbowmanCard.png"
+    },
+    {
+      "id": "JuniorAgentCharacterSprite",
+      "path": "textures/character_art/OrcCrossbowman.png"
+    },
+    {
+      "id": "TrainersAnim_JuniorAgent_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_JuniorAgent_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_JuniorAgent_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_JuniorAgent_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_JuniorAgent_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_JuniorAgent_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_JuniorAgent_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_JuniorAgent_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_JuniorAgent_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_JuniorAgent_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_JuniorAgent_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_JuniorAgent_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_JuniorAgent_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_JuniorAgent_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_JuniorAgent_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_JuniorAgent_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_JuniorAgent_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_JuniorAgent_F1_Hurt3.png"
+    }
+  ]
 }

@@ -4,7 +4,7 @@
     {
       "id": "TrainersPocketMonCuttlfishForm1Card",
       "names": {
-        "english": "Cuttlfish"
+        "english": "001 Cuttlfish"
       },
       "cost": 3,
       "card_type": "monster",
@@ -30,7 +30,7 @@
     {
       "id": "TrainersPocketMonCuttlfishForm2Card",
       "names": {
-        "english": "Cuttlfish 2"
+        "english": "002 Cuttlfish 2"
       },
       "cost": 3,
       "card_type": "monster",
@@ -51,7 +51,7 @@
     {
       "id": "TrainersPocketMonCuttlfishForm3Card",
       "names": {
-        "english": "Cuttlfish 3"
+        "english": "003 Cuttlfish 3"
       },
       "cost": 3,
       "card_type": "monster",
@@ -72,7 +72,7 @@
     {
       "id": "TrainersPocketMonHyenaForm1Card",
       "names": {
-        "english": "Hyena"
+        "english": "004 Hyana"
       },
       "cost": 3,
       "card_type": "monster",
@@ -116,7 +116,7 @@
     {
       "id": "TrainersPocketMonHyenaForm2Card",
       "names": {
-        "english": "Hyena 2"
+        "english": "005 Gnall"
       },
       "cost": 3,
       "card_type": "monster",
@@ -137,7 +137,7 @@
     {
       "id": "TrainersPocketMonBloodWormForm1Card",
       "names": {
-        "english": "BloodWorm"
+        "english": "006 Bloodworm"
       },
       "cost": 3,
       "card_type": "monster",
@@ -163,7 +163,7 @@
     {
       "id": "TrainersPocketMonBloodWormForm2Card",
       "names": {
-        "english": "BloodWorm 2"
+        "english": "007 Fiendworm"
       },
       "cost": 3,
       "card_type": "monster",
@@ -184,7 +184,7 @@
     {
       "id": "TrainersPocketMonSnapsaurusForm1Card",
       "names": {
-        "english": "Dinosnap"
+        "english": "008 Snapdino"
       },
       "cost": 3,
       "card_type": "monster",
@@ -210,7 +210,7 @@
     {
       "id": "TrainersPocketMonSnapsaurusForm2Card",
       "names": {
-        "english": "Snapasaur"
+        "english": "009 Snapasaur"
       },
       "cost": 3,
       "card_type": "monster",
@@ -231,7 +231,7 @@
     {
       "id": "TrainersPocketMonSnapsaurusForm3Card",
       "names": {
-        "english": "Snaphydra"
+        "english": "010 Snaphydra"
       },
       "cost": 3,
       "card_type": "monster",
@@ -252,7 +252,7 @@
     {
       "id": "TrainersPocketMonTeslasaurusForm1Card",
       "names": {
-        "english": "Teslasaurus"
+        "english": "011 Teslasaurus"
       },
       "cost": 3,
       "card_type": "monster",
@@ -278,7 +278,7 @@
     {
       "id": "TrainersPocketMonTeslasaurusForm2Card",
       "names": {
-        "english": "Teslasaurus 2"
+        "english": "012 Teslasaurus 2"
       },
       "cost": 3,
       "card_type": "monster",
@@ -299,7 +299,7 @@
     {
       "id": "TrainersPocketMonTeslasaurusForm3Card",
       "names": {
-        "english": "Teslasaurus 3"
+        "english": "013 Teslasaurus 3"
       },
       "cost": 3,
       "card_type": "monster",
@@ -320,7 +320,7 @@
     {
       "id": "TrainersPocketMonGarhoundForm1Card",
       "names": {
-        "english": "Garhound"
+        "english": "014 Garhound"
       },
       "cost": 3,
       "card_type": "monster",
@@ -346,7 +346,7 @@
     {
       "id": "TrainersPocketMonGarhoundForm2Card",
       "names": {
-        "english": "Garhound 2"
+        "english": "015 Gargound"
       },
       "cost": 3,
       "card_type": "monster",
@@ -367,7 +367,7 @@
     {
       "id": "TrainersPocketMonGarhoundForm3Card",
       "names": {
-        "english": "Garhound 3"
+        "english": "016 Gargahound"
       },
       "cost": 3,
       "card_type": "monster",
@@ -388,7 +388,7 @@
     {
       "id": "TrainersPocketMonFirearyForm1Card",
       "names": {
-        "english": "Fireary"
+        "english": "017 Fireary"
       },
       "cost": 3,
       "card_type": "monster",
@@ -414,7 +414,7 @@
     {
       "id": "TrainersPocketMonFrossetForm1Card",
       "names": {
-        "english": "Frosset"
+        "english": "018 Frosset"
       },
       "cost": 3,
       "card_type": "monster",
@@ -440,7 +440,7 @@
     {
       "id": "TrainersPocketMonFrossetForm2Card",
       "names": {
-        "english": "Frosset 2"
+        "english": "019 Frosset 2"
       },
       "cost": 3,
       "card_type": "monster",
@@ -461,7 +461,7 @@
     {
       "id": "TrainersPocketMonFrossetForm3Card",
       "names": {
-        "english": "Frosset 3"
+        "english": "020 Frosset 3"
       },
       "cost": 3,
       "card_type": "monster",
@@ -482,7 +482,7 @@
     {
       "id": "TrainersPocketMonUmbrabeakForm1Card",
       "names": {
-        "english": "Umbrabeak"
+        "english": "021 Shadebeak"
       },
       "cost": 3,
       "card_type": "monster",
@@ -508,7 +508,7 @@
     {
       "id": "TrainersPocketMonUmbrabeakForm2Card",
       "names": {
-        "english": "Umbrabeak 2"
+        "english": "022 Shadowbeak"
       },
       "cost": 3,
       "card_type": "monster",
@@ -529,7 +529,7 @@
     {
       "id": "TrainersPocketMonUmbrabeakForm3Card",
       "names": {
-        "english": "Umbrabeak 3"
+        "english": "023 Umbrabeak"
       },
       "cost": 3,
       "card_type": "monster",
@@ -550,7 +550,7 @@
     {
       "id": "TrainersPocketMonMagmothForm1Card",
       "names": {
-        "english": "Magmoth"
+        "english": "024 Magmath"
       },
       "cost": 3,
       "card_type": "monster",
@@ -576,7 +576,7 @@
     {
       "id": "TrainersPocketMonMagmothForm2Card",
       "names": {
-        "english": "Magmoth 2"
+        "english": "025 Magmythic"
       },
       "cost": 3,
       "card_type": "monster",
@@ -597,7 +597,7 @@
     {
       "id": "TrainersPocketMonChilloadForm1Card",
       "names": {
-        "english": "Chilload"
+        "english": "026 Frostrog"
       },
       "cost": 3,
       "card_type": "monster",
@@ -623,7 +623,7 @@
     {
       "id": "TrainersPocketMonDragonMothForm1Card",
       "names": {
-        "english": "DragonMoth"
+        "english": "027 Tridentworm"
       },
       "cost": 1,
       "card_type": "monster",
@@ -649,7 +649,7 @@
     {
       "id": "TrainersPocketMonDragonMothForm2Card",
       "names": {
-        "english": "DragonMoth 2"
+        "english": "028 Tridentcoon"
       },
       "cost": 1,
       "card_type": "monster",
@@ -670,7 +670,7 @@
     {
       "id": "TrainersPocketMonDragonMothForm3Card",
       "names": {
-        "english": "DragonMoth 3"
+        "english": "029 Yangmoth"
       },
       "cost": 1,
       "card_type": "monster",
@@ -691,7 +691,7 @@
     {
       "id": "TrainersPocketMonLeafshrewForm1Card",
       "names": {
-        "english": "Leafshrew"
+        "english": "030 Leafshrew"
       },
       "cost": 3,
       "card_type": "monster",
@@ -717,7 +717,7 @@
     {
       "id": "TrainersPocketMonLeafshrewForm2Card",
       "names": {
-        "english": "Leafshrew 2"
+        "english": "031 Plantgolin"
       },
       "cost": 3,
       "card_type": "monster",
@@ -738,7 +738,7 @@
     {
       "id": "TrainersPocketMonManshrimpForm1Card",
       "names": {
-        "english": "Manshrimp"
+        "english": "032 Traininshrimp"
       },
       "cost": 3,
       "card_type": "monster",
@@ -764,7 +764,7 @@
     {
       "id": "TrainersPocketMonManshrimpForm2Card",
       "names": {
-        "english": "Manshrimp 2"
+        "english": "033 Challenshrimp"
       },
       "cost": 3,
       "card_type": "monster",
@@ -785,7 +785,7 @@
     {
       "id": "TrainersPocketMonManshrimpForm3Card",
       "names": {
-        "english": "Manshrimp 3"
+        "english": "034 Champishrimp"
       },
       "cost": 3,
       "card_type": "monster",
@@ -806,7 +806,7 @@
     {
       "id": "TrainersPocketMonJourmancoilForm1Card",
       "names": {
-        "english": "Jourmancoil"
+        "english": "035 Vipercoil"
       },
       "cost": 3,
       "card_type": "monster",
@@ -832,7 +832,7 @@
     {
       "id": "TrainersPocketMonJourmancoilForm2Card",
       "names": {
-        "english": "Jourmancoil 2"
+        "english": "036 Jourmancoil"
       },
       "cost": 3,
       "card_type": "monster",
@@ -853,7 +853,7 @@
     {
       "id": "TrainersPocketMonVampirantForm1Card",
       "names": {
-        "english": "Vampirant"
+        "english": "037 Vampant"
       },
       "cost": 1,
       "card_type": "monster",
@@ -879,7 +879,7 @@
     {
       "id": "TrainersPocketMonVampirantForm2Card",
       "names": {
-        "english": "Vampirant 2"
+        "english": "038 Vampirant"
       },
       "cost": 1,
       "card_type": "monster",
@@ -900,7 +900,7 @@
     {
       "id": "TrainersPocketMonVampirantForm3Card",
       "names": {
-        "english": "Vampirant 3"
+        "english": "039 Vamprincant"
       },
       "cost": 1,
       "card_type": "monster",
@@ -983,7 +983,7 @@
     {
       "id": "TrainersPocketMonCuttlfishForm1Character",
       "names": {
-        "english": "Cuttlfish"
+        "english": "001 Cuttlfish"
       },
       "character_art": "@TrainersPocketMonCuttlfishForm1CharacterArt",
       "size": 1,
@@ -1011,7 +1011,7 @@
     {
       "id": "TrainersPocketMonCuttlfishForm2Character",
       "names": {
-        "english": "Cuttlfish 2"
+        "english": "002 Cuttlfish 2"
       },
       "character_art": "@TrainersPocketMonCuttlfishForm2CharacterArt",
       "size": 1,
@@ -1039,7 +1039,7 @@
     {
       "id": "TrainersPocketMonCuttlfishForm3Character",
       "names": {
-        "english": "Cuttlfish 3"
+        "english": "003 Cuttlfish 3"
       },
       "character_art": "@TrainersPocketMonCuttlfishForm3CharacterArt",
       "size": 1,
@@ -1062,10 +1062,10 @@
     {
       "id": "TrainersPocketMonHyenaForm1Character",
       "names": {
-        "english": "Hyena"
+        "english": "004 Hyana"
       },
       "character_art": "@TrainersPocketMonHyenaForm1CharacterArt",
-      "size": 3,
+      "size": 2,
       "health": 5,
       "attack_damage": 3,
       "can_attack": true,
@@ -1086,10 +1086,10 @@
     {
       "id": "TrainersPocketMonHyenaForm2Character",
       "names": {
-        "english": "Hyena 2"
+        "english": "005 Gnall"
       },
       "character_art": "@TrainersPocketMonHyenaForm2CharacterArt",
-      "size": 3,
+      "size": 2,
       "health": 7,
       "attack_damage": 4,
       "can_attack": true,
@@ -1105,7 +1105,7 @@
     {
       "id": "TrainersPocketMonBloodWormForm1Character",
       "names": {
-        "english": "BloodWorm"
+        "english": "006 Bloodworm"
       },
       "character_art": "@TrainersPocketMonBloodWormForm1CharacterArt",
       "size": 1,
@@ -1130,7 +1130,7 @@
     {
       "id": "TrainersPocketMonBloodWormForm2Character",
       "names": {
-        "english": "BloodWorm 2"
+        "english": "007 Fiendworm"
       },
       "character_art": "@TrainersPocketMonBloodWormForm2CharacterArt",
       "size": 3,
@@ -1149,10 +1149,10 @@
     {
       "id": "TrainersPocketMonSnapsaurusForm1Character",
       "names": {
-        "english": "Dinosnap"
+        "english": "008 Snapdino"
       },
       "character_art": "@TrainersPocketMonSnapsaurusForm1CharacterArt",
-      "size": 3,
+      "size": 2,
       "health": 4,
       "attack_damage": 2,
       "can_attack": true,
@@ -1173,7 +1173,7 @@
     {
       "id": "TrainersPocketMonSnapsaurusForm2Character",
       "names": {
-        "english": "Snapasaur"
+        "english": "009 Snapasaur"
       },
       "character_art": "@TrainersPocketMonSnapsaurusForm2CharacterArt",
       "size": 3,
@@ -1197,7 +1197,7 @@
     {
       "id": "TrainersPocketMonSnapsaurusForm3Character",
       "names": {
-        "english": "Snaphydra"
+        "english": "010 Snaphydra"
       },
       "character_art": "@TrainersPocketMonSnapsaurusForm3CharacterArt",
       "size": 3,
@@ -1215,10 +1215,10 @@
     {
       "id": "TrainersPocketMonTeslasaurusForm1Character",
       "names": {
-        "english": "Teslasaurus"
+        "english": "011 Teslasaurus"
       },
       "character_art": "@TrainersPocketMonTeslasaurusForm1CharacterArt",
-      "size": 3,
+      "size": 2,
       "health": 7,
       "attack_damage": 1,
       "can_attack": true,
@@ -1239,7 +1239,7 @@
     {
       "id": "TrainersPocketMonTeslasaurusForm2Character",
       "names": {
-        "english": "Teslasaurus 2"
+        "english": "012 Teslasaurus 2"
       },
       "character_art": "@TrainersPocketMonTeslasaurusForm2CharacterArt",
       "size": 3,
@@ -1263,7 +1263,7 @@
     {
       "id": "TrainersPocketMonTeslasaurusForm3Character",
       "names": {
-        "english": "Teslasaurus 3"
+        "english": "013 Teslasaurus 3"
       },
       "character_art": "@TrainersPocketMonTeslasaurusForm3CharacterArt",
       "size": 3,
@@ -1281,10 +1281,10 @@
     {
       "id": "TrainersPocketMonGarhoundForm1Character",
       "names": {
-        "english": "Garhound"
+        "english": "014 Garhound"
       },
       "character_art": "@TrainersPocketMonGarhoundForm1CharacterArt",
-      "size": 3,
+      "size": 2,
       "health": 4,
       "attack_damage": 3,
       "can_attack": true,
@@ -1305,7 +1305,7 @@
     {
       "id": "TrainersPocketMonGarhoundForm2Character",
       "names": {
-        "english": "Garhound 2"
+        "english": "015 Gargound"
       },
       "character_art": "@TrainersPocketMonGarhoundForm2CharacterArt",
       "size": 3,
@@ -1329,7 +1329,7 @@
     {
       "id": "TrainersPocketMonGarhoundForm3Character",
       "names": {
-        "english": "Garhound 3"
+        "english": "016 Gargahound"
       },
       "character_art": "@TrainersPocketMonGarhoundForm3CharacterArt",
       "size": 3,
@@ -1347,7 +1347,7 @@
     {
       "id": "TrainersPocketMonFirearyForm1Character",
       "names": {
-        "english": "Fireary"
+        "english": "017 Fireary"
       },
       "character_art": "@TrainersPocketMonFirearyForm1CharacterArt",
       "size": 3,
@@ -1365,10 +1365,10 @@
     {
       "id": "TrainersPocketMonFrossetForm1Character",
       "names": {
-        "english": "Frosset"
+        "english": "018 Frosset"
       },
       "character_art": "@TrainersPocketMonFrossetForm1CharacterArt",
-      "size": 3,
+      "size": 2,
       "health": 3,
       "attack_damage": 2,
       "can_attack": true,
@@ -1389,7 +1389,7 @@
     {
       "id": "TrainersPocketMonFrossetForm2Character",
       "names": {
-        "english": "Frosset 2"
+        "english": "019 Frosset 2"
       },
       "character_art": "@TrainersPocketMonFrossetForm2CharacterArt",
       "size": 3,
@@ -1413,7 +1413,7 @@
     {
       "id": "TrainersPocketMonFrossetForm3Character",
       "names": {
-        "english": "Frosset 3"
+        "english": "020 Frosset 3"
       },
       "character_art": "@TrainersPocketMonFrossetForm3CharacterArt",
       "size": 3,
@@ -1431,10 +1431,10 @@
     {
       "id": "TrainersPocketMonUmbrabeakForm1Character",
       "names": {
-        "english": "Umbrabeak"
+        "english": "021 Shadebeak"
       },
       "character_art": "@TrainersPocketMonUmbrabeakForm1CharacterArt",
-      "size": 3,
+      "size": 2,
       "health": 3,
       "attack_damage": 2,
       "can_attack": true,
@@ -1455,10 +1455,10 @@
     {
       "id": "TrainersPocketMonUmbrabeakForm2Character",
       "names": {
-        "english": "Umbrabeak 2"
+        "english": "022 Shadowbeak"
       },
       "character_art": "@TrainersPocketMonUmbrabeakForm2CharacterArt",
-      "size": 3,
+      "size": 2,
       "health": 4,
       "attack_damage": 3,
       "can_attack": true,
@@ -1479,10 +1479,10 @@
     {
       "id": "TrainersPocketMonUmbrabeakForm3Character",
       "names": {
-        "english": "Umbrabeak 3"
+        "english": "023 Umbrabeak"
       },
       "character_art": "@TrainersPocketMonUmbrabeakForm3CharacterArt",
-      "size": 3,
+      "size": 2,
       "health": 4,
       "attack_damage": 5,
       "can_attack": true,
@@ -1497,10 +1497,10 @@
     {
       "id": "TrainersPocketMonMagmothForm1Character",
       "names": {
-        "english": "Magmoth"
+        "english": "024 Magmath"
       },
       "character_art": "@TrainersPocketMonMagmothForm1CharacterArt",
-      "size": 3,
+      "size": 2,
       "health": 6,
       "attack_damage": 2,
       "can_attack": true,
@@ -1525,7 +1525,7 @@
     {
       "id": "TrainersPocketMonMagmothForm2Character",
       "names": {
-        "english": "Magmoth 2"
+        "english": "025 Magmythic"
       },
       "character_art": "@TrainersPocketMonMagmothForm2CharacterArt",
       "size": 3,
@@ -1548,7 +1548,7 @@
     {
       "id": "TrainersPocketMonChilloadForm1Character",
       "names": {
-        "english": "Chilload"
+        "english": "026 Frostrog"
       },
       "character_art": "@TrainersPocketMonChilloadForm1CharacterArt",
       "size": 3,
@@ -1571,7 +1571,7 @@
     {
       "id": "TrainersPocketMonDragonMothForm1Character",
       "names": {
-        "english": "DragonMoth"
+        "english": "027 Tridentworm"
       },
       "character_art": "@TrainersPocketMonDragonMothForm1CharacterArt",
       "size": 1,
@@ -1595,7 +1595,7 @@
     {
       "id": "TrainersPocketMonDragonMothForm2Character",
       "names": {
-        "english": "DragonMoth 2"
+        "english": "028 Tridentcoon"
       },
       "character_art": "@TrainersPocketMonDragonMothForm2CharacterArt",
       "size": 1,
@@ -1623,7 +1623,7 @@
     {
       "id": "TrainersPocketMonDragonMothForm3Character",
       "names": {
-        "english": "DragonMoth 3"
+        "english": "029 Yangmoth"
       },
       "character_art": "@TrainersPocketMonDragonMothForm3CharacterArt",
       "size": 1,
@@ -1642,10 +1642,10 @@
     {
       "id": "TrainersPocketMonLeafshrewForm1Character",
       "names": {
-        "english": "Leafshrew"
+        "english": "030 Leafshrew"
       },
       "character_art": "@TrainersPocketMonLeafshrewForm1CharacterArt",
-      "size": 3,
+      "size": 1,
       "health": 5,
       "attack_damage": 3,
       "can_attack": true,
@@ -1666,10 +1666,10 @@
     {
       "id": "TrainersPocketMonLeafshrewForm2Character",
       "names": {
-        "english": "Leafshrew 2"
+        "english": "031 Plantgolin"
       },
       "character_art": "@TrainersPocketMonLeafshrewForm2CharacterArt",
-      "size": 3,
+      "size": 2,
       "health": 7,
       "attack_damage": 5,
       "can_attack": true,
@@ -1684,10 +1684,10 @@
     {
       "id": "TrainersPocketMonManshrimpForm1Character",
       "names": {
-        "english": "Manshrimp"
+        "english": "032 Traininshrimp"
       },
       "character_art": "@TrainersPocketMonManshrimpForm1CharacterArt",
-      "size": 2,
+      "size": 1,
       "health": 1,
       "attack_damage": 6,
       "can_attack": true,
@@ -1712,7 +1712,7 @@
     {
       "id": "TrainersPocketMonManshrimpForm2Character",
       "names": {
-        "english": "Manshrimp 2"
+        "english": "033 Challenshrimp"
       },
       "character_art": "@TrainersPocketMonManshrimpForm2CharacterArt",
       "size": 2,
@@ -1740,7 +1740,7 @@
     {
       "id": "TrainersPocketMonManshrimpForm3Character",
       "names": {
-        "english": "Manshrimp 3"
+        "english": "034 Champishrimp"
       },
       "character_art": "@TrainersPocketMonManshrimpForm3CharacterArt",
       "size": 2,
@@ -1763,10 +1763,10 @@
     {
       "id": "TrainersPocketMonJourmancoilForm1Character",
       "names": {
-        "english": "Jourmancoil"
+        "english": "035 Vipercoil"
       },
       "character_art": "@TrainersPocketMonJourmancoilForm1CharacterArt",
-      "size": 2,
+      "size": 1,
       "health": 2,
       "attack_damage": 4,
       "can_attack": true,
@@ -1787,7 +1787,7 @@
     {
       "id": "TrainersPocketMonJourmancoilForm2Character",
       "names": {
-        "english": "Jourmancoil 2"
+        "english": "036 Jourmancoil"
       },
       "character_art": "@TrainersPocketMonJourmancoilForm2CharacterArt",
       "size": 2,
@@ -1805,7 +1805,7 @@
     {
       "id": "TrainersPocketMonVampirantForm1Character",
       "names": {
-        "english": "Vampirant"
+        "english": "037 Vampant"
       },
       "character_art": "@TrainersPocketMonVampirantForm1CharacterArt",
       "size": 1,
@@ -1829,7 +1829,7 @@
     {
       "id": "TrainersPocketMonVampirantForm2Character",
       "names": {
-        "english": "Vampirant 2"
+        "english": "038 Vampirant"
       },
       "character_art": "@TrainersPocketMonVampirantForm2CharacterArt",
       "size": 1,
@@ -1853,7 +1853,7 @@
     {
       "id": "TrainersPocketMonVampirantForm3Character",
       "names": {
-        "english": "Vampirant 3"
+        "english": "039 Vamprincant"
       },
       "character_art": "@TrainersPocketMonVampirantForm3CharacterArt",
       "size": 1,
@@ -3199,7 +3199,95 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonCuttlfishForm1Sprite"
+          "sprite": "@TrainersAnim_Cuttlfish_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Cuttlfish_F1_Idle1",
+                "@TrainersAnim_Cuttlfish_F1_Idle2",
+                "@TrainersAnim_Cuttlfish_F1_Idle3",
+                "@TrainersAnim_Cuttlfish_F1_Idle4",
+                "@TrainersAnim_Cuttlfish_F1_Idle5",
+                "@TrainersAnim_Cuttlfish_F1_Idle6",
+                "@TrainersAnim_Cuttlfish_F1_Idle7",
+                "@TrainersAnim_Cuttlfish_F1_Idle8",
+                "@TrainersAnim_Cuttlfish_F1_Idle9"
+              ],
+              "framerate": 7,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Cuttlfish_F1_Attack1",
+                "@TrainersAnim_Cuttlfish_F1_Attack2",
+                "@TrainersAnim_Cuttlfish_F1_Attack3",
+                "@TrainersAnim_Cuttlfish_F1_Attack4",
+                "@TrainersAnim_Cuttlfish_F1_Attack5",
+                "@TrainersAnim_Cuttlfish_F1_Attack6",
+                "@TrainersAnim_Cuttlfish_F1_Attack7",
+                "@TrainersAnim_Cuttlfish_F1_Attack8",
+                "@TrainersAnim_Cuttlfish_F1_Attack9"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Cuttlfish_F1_Hurt1",
+                "@TrainersAnim_Cuttlfish_F1_Hurt2",
+                "@TrainersAnim_Cuttlfish_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            },
+            {
+              "animation": "spell",
+              "frames": [
+                "@TrainersAnim_Cuttlfish_F1_Cast1",
+                "@TrainersAnim_Cuttlfish_F1_Cast2",
+                "@TrainersAnim_Cuttlfish_F1_Cast3",
+                "@TrainersAnim_Cuttlfish_F1_Cast4",
+                "@TrainersAnim_Cuttlfish_F1_Cast5",
+                "@TrainersAnim_Cuttlfish_F1_Cast6",
+                "@TrainersAnim_Cuttlfish_F1_Cast7",
+                "@TrainersAnim_Cuttlfish_F1_Cast8",
+                "@TrainersAnim_Cuttlfish_F1_Cast9"
+              ],
+              "framerate": 9,
+              "loop": false
+            },
+            {
+              "animation": "death",
+              "frames": [
+                "@TrainersAnim_Cuttlfish_F1_Death1",
+                "@TrainersAnim_Cuttlfish_F1_Death2",
+                "@TrainersAnim_Cuttlfish_F1_Death3",
+                "@TrainersAnim_Cuttlfish_F1_Death4",
+                "@TrainersAnim_Cuttlfish_F1_Death5",
+                "@TrainersAnim_Cuttlfish_F1_Death6",
+                "@TrainersAnim_Cuttlfish_F1_Death7",
+                "@TrainersAnim_Cuttlfish_F1_Death8",
+                "@TrainersAnim_Cuttlfish_F1_Death9"
+              ],
+              "framerate": 9,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.345,
+              "z": 0
+            },
+            "scale": {
+              "x": 1.85,
+              "y": 1.85,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3217,7 +3305,95 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonCuttlfishForm2Sprite"
+          "sprite": "@TrainersAnim_Cuttlfish_F2_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Cuttlfish_F2_Idle1",
+                "@TrainersAnim_Cuttlfish_F2_Idle2",
+                "@TrainersAnim_Cuttlfish_F2_Idle3",
+                "@TrainersAnim_Cuttlfish_F2_Idle4",
+                "@TrainersAnim_Cuttlfish_F2_Idle5",
+                "@TrainersAnim_Cuttlfish_F2_Idle6",
+                "@TrainersAnim_Cuttlfish_F2_Idle7",
+                "@TrainersAnim_Cuttlfish_F2_Idle8",
+                "@TrainersAnim_Cuttlfish_F2_Idle9"
+              ],
+              "framerate": 7,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Cuttlfish_F2_Attack1",
+                "@TrainersAnim_Cuttlfish_F2_Attack2",
+                "@TrainersAnim_Cuttlfish_F2_Attack3",
+                "@TrainersAnim_Cuttlfish_F2_Attack4",
+                "@TrainersAnim_Cuttlfish_F2_Attack5",
+                "@TrainersAnim_Cuttlfish_F2_Attack6",
+                "@TrainersAnim_Cuttlfish_F2_Attack7",
+                "@TrainersAnim_Cuttlfish_F2_Attack8",
+                "@TrainersAnim_Cuttlfish_F2_Attack9"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Cuttlfish_F2_Hurt1",
+                "@TrainersAnim_Cuttlfish_F2_Hurt2",
+                "@TrainersAnim_Cuttlfish_F2_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            },
+            {
+              "animation": "spell",
+              "frames": [
+                "@TrainersAnim_Cuttlfish_F2_Cast1",
+                "@TrainersAnim_Cuttlfish_F2_Cast2",
+                "@TrainersAnim_Cuttlfish_F2_Cast3",
+                "@TrainersAnim_Cuttlfish_F2_Cast4",
+                "@TrainersAnim_Cuttlfish_F2_Cast5",
+                "@TrainersAnim_Cuttlfish_F2_Cast6",
+                "@TrainersAnim_Cuttlfish_F2_Cast7",
+                "@TrainersAnim_Cuttlfish_F2_Cast8",
+                "@TrainersAnim_Cuttlfish_F2_Cast9"
+              ],
+              "framerate": 9,
+              "loop": false
+            },
+            {
+              "animation": "death",
+              "frames": [
+                "@TrainersAnim_Cuttlfish_F2_Death1",
+                "@TrainersAnim_Cuttlfish_F2_Death2",
+                "@TrainersAnim_Cuttlfish_F2_Death3",
+                "@TrainersAnim_Cuttlfish_F2_Death4",
+                "@TrainersAnim_Cuttlfish_F2_Death5",
+                "@TrainersAnim_Cuttlfish_F2_Death6",
+                "@TrainersAnim_Cuttlfish_F2_Death7",
+                "@TrainersAnim_Cuttlfish_F2_Death8",
+                "@TrainersAnim_Cuttlfish_F2_Death9"
+              ],
+              "framerate": 9,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.419,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.321,
+              "y": 3.321,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3235,7 +3411,95 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonCuttlfishForm3Sprite"
+          "sprite": "@TrainersAnim_Cuttlfish_F3_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Cuttlfish_F3_Idle1",
+                "@TrainersAnim_Cuttlfish_F3_Idle2",
+                "@TrainersAnim_Cuttlfish_F3_Idle3",
+                "@TrainersAnim_Cuttlfish_F3_Idle4",
+                "@TrainersAnim_Cuttlfish_F3_Idle5",
+                "@TrainersAnim_Cuttlfish_F3_Idle6",
+                "@TrainersAnim_Cuttlfish_F3_Idle7",
+                "@TrainersAnim_Cuttlfish_F3_Idle8",
+                "@TrainersAnim_Cuttlfish_F3_Idle9"
+              ],
+              "framerate": 7,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Cuttlfish_F3_Attack1",
+                "@TrainersAnim_Cuttlfish_F3_Attack2",
+                "@TrainersAnim_Cuttlfish_F3_Attack3",
+                "@TrainersAnim_Cuttlfish_F3_Attack4",
+                "@TrainersAnim_Cuttlfish_F3_Attack5",
+                "@TrainersAnim_Cuttlfish_F3_Attack6",
+                "@TrainersAnim_Cuttlfish_F3_Attack7",
+                "@TrainersAnim_Cuttlfish_F3_Attack8",
+                "@TrainersAnim_Cuttlfish_F3_Attack9"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Cuttlfish_F3_Hurt1",
+                "@TrainersAnim_Cuttlfish_F3_Hurt2",
+                "@TrainersAnim_Cuttlfish_F3_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            },
+            {
+              "animation": "spell",
+              "frames": [
+                "@TrainersAnim_Cuttlfish_F3_Cast1",
+                "@TrainersAnim_Cuttlfish_F3_Cast2",
+                "@TrainersAnim_Cuttlfish_F3_Cast3",
+                "@TrainersAnim_Cuttlfish_F3_Cast4",
+                "@TrainersAnim_Cuttlfish_F3_Cast5",
+                "@TrainersAnim_Cuttlfish_F3_Cast6",
+                "@TrainersAnim_Cuttlfish_F3_Cast7",
+                "@TrainersAnim_Cuttlfish_F3_Cast8",
+                "@TrainersAnim_Cuttlfish_F3_Cast9"
+              ],
+              "framerate": 9,
+              "loop": false
+            },
+            {
+              "animation": "death",
+              "frames": [
+                "@TrainersAnim_Cuttlfish_F3_Death1",
+                "@TrainersAnim_Cuttlfish_F3_Death2",
+                "@TrainersAnim_Cuttlfish_F3_Death3",
+                "@TrainersAnim_Cuttlfish_F3_Death4",
+                "@TrainersAnim_Cuttlfish_F3_Death5",
+                "@TrainersAnim_Cuttlfish_F3_Death6",
+                "@TrainersAnim_Cuttlfish_F3_Death7",
+                "@TrainersAnim_Cuttlfish_F3_Death8",
+                "@TrainersAnim_Cuttlfish_F3_Death9"
+              ],
+              "framerate": 9,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.945,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.05,
+              "y": 3.05,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3253,7 +3517,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonHyenaForm1Sprite"
+          "sprite": "@TrainersAnim_Hyena_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Hyena_F1_Idle1",
+                "@TrainersAnim_Hyena_F1_Idle2",
+                "@TrainersAnim_Hyena_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Hyena_F1_Attack1",
+                "@TrainersAnim_Hyena_F1_Attack2",
+                "@TrainersAnim_Hyena_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Hyena_F1_Hurt1",
+                "@TrainersAnim_Hyena_F1_Hurt2",
+                "@TrainersAnim_Hyena_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.563,
+              "z": 0
+            },
+            "scale": {
+              "x": 2.926,
+              "y": 2.926,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3271,7 +3579,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonHyenaForm2Sprite"
+          "sprite": "@TrainersAnim_Hyena_F2_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Hyena_F2_Idle1",
+                "@TrainersAnim_Hyena_F2_Idle2",
+                "@TrainersAnim_Hyena_F2_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Hyena_F2_Attack1",
+                "@TrainersAnim_Hyena_F2_Attack2",
+                "@TrainersAnim_Hyena_F2_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Hyena_F2_Hurt1",
+                "@TrainersAnim_Hyena_F2_Hurt2",
+                "@TrainersAnim_Hyena_F2_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.952,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.533,
+              "y": 3.533,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3319,7 +3671,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonBloodWormForm1Sprite"
+          "sprite": "@TrainersAnim_BloodWorm_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_BloodWorm_F1_Idle1",
+                "@TrainersAnim_BloodWorm_F1_Idle2",
+                "@TrainersAnim_BloodWorm_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_BloodWorm_F1_Attack1",
+                "@TrainersAnim_BloodWorm_F1_Attack2",
+                "@TrainersAnim_BloodWorm_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_BloodWorm_F1_Hurt1",
+                "@TrainersAnim_BloodWorm_F1_Hurt2",
+                "@TrainersAnim_BloodWorm_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.23,
+              "z": 0
+            },
+            "scale": {
+              "x": 2.16,
+              "y": 2.16,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3367,14 +3763,14 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonBloodWormForm2Sprite",
+          "sprite": "@TrainersAnim_BloodWorm_F2_Idle1",
           "animations": [
             {
               "animation": "idle",
               "frames": [
-                "@TrainersBloodWormForm2IdleFrame1",
-                "@TrainersBloodWormForm2IdleFrame2",
-                "@TrainersBloodWormForm2IdleFrame3"
+                "@TrainersAnim_BloodWorm_F2_Idle1",
+                "@TrainersAnim_BloodWorm_F2_Idle2",
+                "@TrainersAnim_BloodWorm_F2_Idle3"
               ],
               "framerate": 5,
               "loop": true
@@ -3382,24 +3778,36 @@
             {
               "animation": "attack",
               "frames": [
-                "@TrainersBloodWormForm2AttackFrame1",
-                "@TrainersBloodWormForm2AttackFrame2",
-                "@TrainersBloodWormForm2AttackFrame3"
+                "@TrainersAnim_BloodWorm_F2_Attack1",
+                "@TrainersAnim_BloodWorm_F2_Attack2",
+                "@TrainersAnim_BloodWorm_F2_Attack3"
               ],
-              "framerate": 12,
+              "framerate": 10,
               "loop": false
             },
             {
               "animation": "hit_react",
               "frames": [
-                "@TrainersBloodWormForm2HurtFrame1",
-                "@TrainersBloodWormForm2HurtFrame2",
-                "@TrainersBloodWormForm2HurtFrame3"
+                "@TrainersAnim_BloodWorm_F2_Hurt1",
+                "@TrainersAnim_BloodWorm_F2_Hurt2",
+                "@TrainersAnim_BloodWorm_F2_Hurt3"
               ],
               "framerate": 8,
               "loop": false
             }
-          ]
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.595,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.2,
+              "y": 3.2,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3447,14 +3855,14 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonSnapsaurusForm1Sprite",
+          "sprite": "@TrainersAnim_Snapsaurus_F1_Idle1",
           "animations": [
             {
               "animation": "idle",
               "frames": [
-                "@TrainersSnapsaurusForm1IdleFrame1",
-                "@TrainersSnapsaurusForm1IdleFrame2",
-                "@TrainersSnapsaurusForm1IdleFrame3"
+                "@TrainersAnim_Snapsaurus_F1_Idle1",
+                "@TrainersAnim_Snapsaurus_F1_Idle2",
+                "@TrainersAnim_Snapsaurus_F1_Idle3"
               ],
               "framerate": 5,
               "loop": true
@@ -3462,24 +3870,36 @@
             {
               "animation": "attack",
               "frames": [
-                "@TrainersSnapsaurusForm1AttackFrame1",
-                "@TrainersSnapsaurusForm1AttackFrame2",
-                "@TrainersSnapsaurusForm1AttackFrame3"
+                "@TrainersAnim_Snapsaurus_F1_Attack1",
+                "@TrainersAnim_Snapsaurus_F1_Attack2",
+                "@TrainersAnim_Snapsaurus_F1_Attack3"
               ],
-              "framerate": 12,
+              "framerate": 10,
               "loop": false
             },
             {
               "animation": "hit_react",
               "frames": [
-                "@TrainersSnapsaurusForm1HurtFrame1",
-                "@TrainersSnapsaurusForm1HurtFrame2",
-                "@TrainersSnapsaurusForm1HurtFrame3"
+                "@TrainersAnim_Snapsaurus_F1_Hurt1",
+                "@TrainersAnim_Snapsaurus_F1_Hurt2",
+                "@TrainersAnim_Snapsaurus_F1_Hurt3"
               ],
               "framerate": 8,
               "loop": false
             }
-          ]
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.22,
+              "z": 0
+            },
+            "scale": {
+              "x": 2.38,
+              "y": 2.38,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3527,14 +3947,14 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonSnapsaurusForm2Sprite",
+          "sprite": "@TrainersAnim_Snapsaurus_F2_Idle1",
           "animations": [
             {
               "animation": "idle",
               "frames": [
-                "@TrainersSnapsaurusForm2IdleFrame1",
-                "@TrainersSnapsaurusForm2IdleFrame2",
-                "@TrainersSnapsaurusForm2IdleFrame3"
+                "@TrainersAnim_Snapsaurus_F2_Idle1",
+                "@TrainersAnim_Snapsaurus_F2_Idle2",
+                "@TrainersAnim_Snapsaurus_F2_Idle3"
               ],
               "framerate": 5,
               "loop": true
@@ -3542,24 +3962,36 @@
             {
               "animation": "attack",
               "frames": [
-                "@TrainersSnapsaurusForm2AttackFrame1",
-                "@TrainersSnapsaurusForm2AttackFrame2",
-                "@TrainersSnapsaurusForm2AttackFrame3"
+                "@TrainersAnim_Snapsaurus_F2_Attack1",
+                "@TrainersAnim_Snapsaurus_F2_Attack2",
+                "@TrainersAnim_Snapsaurus_F2_Attack3"
               ],
-              "framerate": 12,
+              "framerate": 10,
               "loop": false
             },
             {
               "animation": "hit_react",
               "frames": [
-                "@TrainersSnapsaurusForm2HurtFrame1",
-                "@TrainersSnapsaurusForm2HurtFrame2",
-                "@TrainersSnapsaurusForm2HurtFrame3"
+                "@TrainersAnim_Snapsaurus_F2_Hurt1",
+                "@TrainersAnim_Snapsaurus_F2_Hurt2",
+                "@TrainersAnim_Snapsaurus_F2_Hurt3"
               ],
               "framerate": 8,
               "loop": false
             }
-          ]
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.721,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.582,
+              "y": 3.582,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3607,14 +4039,14 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonSnapsaurusForm3Sprite",
+          "sprite": "@TrainersAnim_Snapsaurus_F3_Idle1",
           "animations": [
             {
               "animation": "idle",
               "frames": [
-                "@TrainersSnapsaurusForm3IdleFrame1",
-                "@TrainersSnapsaurusForm3IdleFrame2",
-                "@TrainersSnapsaurusForm3IdleFrame3"
+                "@TrainersAnim_Snapsaurus_F3_Idle1",
+                "@TrainersAnim_Snapsaurus_F3_Idle2",
+                "@TrainersAnim_Snapsaurus_F3_Idle3"
               ],
               "framerate": 5,
               "loop": true
@@ -3622,24 +4054,36 @@
             {
               "animation": "attack",
               "frames": [
-                "@TrainersSnapsaurusForm3AttackFrame1",
-                "@TrainersSnapsaurusForm3AttackFrame2",
-                "@TrainersSnapsaurusForm3AttackFrame3"
+                "@TrainersAnim_Snapsaurus_F3_Attack1",
+                "@TrainersAnim_Snapsaurus_F3_Attack2",
+                "@TrainersAnim_Snapsaurus_F3_Attack3"
               ],
-              "framerate": 12,
+              "framerate": 10,
               "loop": false
             },
             {
               "animation": "hit_react",
               "frames": [
-                "@TrainersSnapsaurusForm3HurtFrame1",
-                "@TrainersSnapsaurusForm3HurtFrame2",
-                "@TrainersSnapsaurusForm3HurtFrame3"
+                "@TrainersAnim_Snapsaurus_F3_Hurt1",
+                "@TrainersAnim_Snapsaurus_F3_Hurt2",
+                "@TrainersAnim_Snapsaurus_F3_Hurt3"
               ],
               "framerate": 8,
               "loop": false
             }
-          ]
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.557,
+              "z": 0
+            },
+            "scale": {
+              "x": 5.26,
+              "y": 5.26,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3657,7 +4101,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonTeslasaurusForm1Sprite"
+          "sprite": "@TrainersAnim_Teslasaurus_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Teslasaurus_F1_Idle1",
+                "@TrainersAnim_Teslasaurus_F1_Idle2",
+                "@TrainersAnim_Teslasaurus_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Teslasaurus_F1_Attack1",
+                "@TrainersAnim_Teslasaurus_F1_Attack2",
+                "@TrainersAnim_Teslasaurus_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Teslasaurus_F1_Hurt1",
+                "@TrainersAnim_Teslasaurus_F1_Hurt2",
+                "@TrainersAnim_Teslasaurus_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.46,
+              "z": 0
+            },
+            "scale": {
+              "x": 2.56,
+              "y": 2.56,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3675,7 +4163,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonTeslasaurusForm2Sprite"
+          "sprite": "@TrainersAnim_Teslasaurus_F2_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Teslasaurus_F2_Idle1",
+                "@TrainersAnim_Teslasaurus_F2_Idle2",
+                "@TrainersAnim_Teslasaurus_F2_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Teslasaurus_F2_Attack1",
+                "@TrainersAnim_Teslasaurus_F2_Attack2",
+                "@TrainersAnim_Teslasaurus_F2_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Teslasaurus_F2_Hurt1",
+                "@TrainersAnim_Teslasaurus_F2_Hurt2",
+                "@TrainersAnim_Teslasaurus_F2_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.945,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.754,
+              "y": 3.754,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3693,7 +4225,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonTeslasaurusForm3Sprite"
+          "sprite": "@TrainersAnim_Teslasaurus_F3_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Teslasaurus_F3_Idle1",
+                "@TrainersAnim_Teslasaurus_F3_Idle2",
+                "@TrainersAnim_Teslasaurus_F3_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Teslasaurus_F3_Attack1",
+                "@TrainersAnim_Teslasaurus_F3_Attack2",
+                "@TrainersAnim_Teslasaurus_F3_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Teslasaurus_F3_Hurt1",
+                "@TrainersAnim_Teslasaurus_F3_Hurt2",
+                "@TrainersAnim_Teslasaurus_F3_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.587,
+              "z": 0
+            },
+            "scale": {
+              "x": 5.333,
+              "y": 5.333,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3711,7 +4287,95 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonGarhoundForm1Sprite"
+          "sprite": "@TrainersAnim_Garhound_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Garhound_F1_Idle1",
+                "@TrainersAnim_Garhound_F1_Idle2",
+                "@TrainersAnim_Garhound_F1_Idle3",
+                "@TrainersAnim_Garhound_F1_Idle4",
+                "@TrainersAnim_Garhound_F1_Idle5",
+                "@TrainersAnim_Garhound_F1_Idle6",
+                "@TrainersAnim_Garhound_F1_Idle7",
+                "@TrainersAnim_Garhound_F1_Idle8",
+                "@TrainersAnim_Garhound_F1_Idle9"
+              ],
+              "framerate": 7,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Garhound_F1_Attack1",
+                "@TrainersAnim_Garhound_F1_Attack2",
+                "@TrainersAnim_Garhound_F1_Attack3",
+                "@TrainersAnim_Garhound_F1_Attack4",
+                "@TrainersAnim_Garhound_F1_Attack5",
+                "@TrainersAnim_Garhound_F1_Attack6",
+                "@TrainersAnim_Garhound_F1_Attack7",
+                "@TrainersAnim_Garhound_F1_Attack8",
+                "@TrainersAnim_Garhound_F1_Attack9"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Garhound_F1_Hurt1",
+                "@TrainersAnim_Garhound_F1_Hurt2",
+                "@TrainersAnim_Garhound_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            },
+            {
+              "animation": "spell",
+              "frames": [
+                "@TrainersAnim_Garhound_F1_Cast1",
+                "@TrainersAnim_Garhound_F1_Cast2",
+                "@TrainersAnim_Garhound_F1_Cast3",
+                "@TrainersAnim_Garhound_F1_Cast4",
+                "@TrainersAnim_Garhound_F1_Cast5",
+                "@TrainersAnim_Garhound_F1_Cast6",
+                "@TrainersAnim_Garhound_F1_Cast7",
+                "@TrainersAnim_Garhound_F1_Cast8",
+                "@TrainersAnim_Garhound_F1_Cast9"
+              ],
+              "framerate": 9,
+              "loop": false
+            },
+            {
+              "animation": "death",
+              "frames": [
+                "@TrainersAnim_Garhound_F1_Death1",
+                "@TrainersAnim_Garhound_F1_Death2",
+                "@TrainersAnim_Garhound_F1_Death3",
+                "@TrainersAnim_Garhound_F1_Death4",
+                "@TrainersAnim_Garhound_F1_Death5",
+                "@TrainersAnim_Garhound_F1_Death6",
+                "@TrainersAnim_Garhound_F1_Death7",
+                "@TrainersAnim_Garhound_F1_Death8",
+                "@TrainersAnim_Garhound_F1_Death9"
+              ],
+              "framerate": 9,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.62,
+              "z": 0
+            },
+            "scale": {
+              "x": 2.4,
+              "y": 2.4,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3729,7 +4393,95 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonGarhoundForm2Sprite"
+          "sprite": "@TrainersAnim_Garhound_F2_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Garhound_F2_Idle1",
+                "@TrainersAnim_Garhound_F2_Idle2",
+                "@TrainersAnim_Garhound_F2_Idle3",
+                "@TrainersAnim_Garhound_F2_Idle4",
+                "@TrainersAnim_Garhound_F2_Idle5",
+                "@TrainersAnim_Garhound_F2_Idle6",
+                "@TrainersAnim_Garhound_F2_Idle7",
+                "@TrainersAnim_Garhound_F2_Idle8",
+                "@TrainersAnim_Garhound_F2_Idle9"
+              ],
+              "framerate": 7,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Garhound_F2_Attack1",
+                "@TrainersAnim_Garhound_F2_Attack2",
+                "@TrainersAnim_Garhound_F2_Attack3",
+                "@TrainersAnim_Garhound_F2_Attack4",
+                "@TrainersAnim_Garhound_F2_Attack5",
+                "@TrainersAnim_Garhound_F2_Attack6",
+                "@TrainersAnim_Garhound_F2_Attack7",
+                "@TrainersAnim_Garhound_F2_Attack8",
+                "@TrainersAnim_Garhound_F2_Attack9"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Garhound_F2_Hurt1",
+                "@TrainersAnim_Garhound_F2_Hurt2",
+                "@TrainersAnim_Garhound_F2_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            },
+            {
+              "animation": "spell",
+              "frames": [
+                "@TrainersAnim_Garhound_F2_Cast1",
+                "@TrainersAnim_Garhound_F2_Cast2",
+                "@TrainersAnim_Garhound_F2_Cast3",
+                "@TrainersAnim_Garhound_F2_Cast4",
+                "@TrainersAnim_Garhound_F2_Cast5",
+                "@TrainersAnim_Garhound_F2_Cast6",
+                "@TrainersAnim_Garhound_F2_Cast7",
+                "@TrainersAnim_Garhound_F2_Cast8",
+                "@TrainersAnim_Garhound_F2_Cast9"
+              ],
+              "framerate": 9,
+              "loop": false
+            },
+            {
+              "animation": "death",
+              "frames": [
+                "@TrainersAnim_Garhound_F2_Death1",
+                "@TrainersAnim_Garhound_F2_Death2",
+                "@TrainersAnim_Garhound_F2_Death3",
+                "@TrainersAnim_Garhound_F2_Death4",
+                "@TrainersAnim_Garhound_F2_Death5",
+                "@TrainersAnim_Garhound_F2_Death6",
+                "@TrainersAnim_Garhound_F2_Death7",
+                "@TrainersAnim_Garhound_F2_Death8",
+                "@TrainersAnim_Garhound_F2_Death9"
+              ],
+              "framerate": 9,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.945,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.2,
+              "y": 3.2,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3747,7 +4499,95 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonGarhoundForm3Sprite"
+          "sprite": "@TrainersAnim_Garhound_F3_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Garhound_F3_Idle1",
+                "@TrainersAnim_Garhound_F3_Idle2",
+                "@TrainersAnim_Garhound_F3_Idle3",
+                "@TrainersAnim_Garhound_F3_Idle4",
+                "@TrainersAnim_Garhound_F3_Idle5",
+                "@TrainersAnim_Garhound_F3_Idle6",
+                "@TrainersAnim_Garhound_F3_Idle7",
+                "@TrainersAnim_Garhound_F3_Idle8",
+                "@TrainersAnim_Garhound_F3_Idle9"
+              ],
+              "framerate": 7,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Garhound_F3_Attack1",
+                "@TrainersAnim_Garhound_F3_Attack2",
+                "@TrainersAnim_Garhound_F3_Attack3",
+                "@TrainersAnim_Garhound_F3_Attack4",
+                "@TrainersAnim_Garhound_F3_Attack5",
+                "@TrainersAnim_Garhound_F3_Attack6",
+                "@TrainersAnim_Garhound_F3_Attack7",
+                "@TrainersAnim_Garhound_F3_Attack8",
+                "@TrainersAnim_Garhound_F3_Attack9"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Garhound_F3_Hurt1",
+                "@TrainersAnim_Garhound_F3_Hurt2",
+                "@TrainersAnim_Garhound_F3_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            },
+            {
+              "animation": "spell",
+              "frames": [
+                "@TrainersAnim_Garhound_F3_Cast1",
+                "@TrainersAnim_Garhound_F3_Cast2",
+                "@TrainersAnim_Garhound_F3_Cast3",
+                "@TrainersAnim_Garhound_F3_Cast4",
+                "@TrainersAnim_Garhound_F3_Cast5",
+                "@TrainersAnim_Garhound_F3_Cast6",
+                "@TrainersAnim_Garhound_F3_Cast7",
+                "@TrainersAnim_Garhound_F3_Cast8",
+                "@TrainersAnim_Garhound_F3_Cast9"
+              ],
+              "framerate": 9,
+              "loop": false
+            },
+            {
+              "animation": "death",
+              "frames": [
+                "@TrainersAnim_Garhound_F3_Death1",
+                "@TrainersAnim_Garhound_F3_Death2",
+                "@TrainersAnim_Garhound_F3_Death3",
+                "@TrainersAnim_Garhound_F3_Death4",
+                "@TrainersAnim_Garhound_F3_Death5",
+                "@TrainersAnim_Garhound_F3_Death6",
+                "@TrainersAnim_Garhound_F3_Death7",
+                "@TrainersAnim_Garhound_F3_Death8",
+                "@TrainersAnim_Garhound_F3_Death9"
+              ],
+              "framerate": 9,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.295,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.934,
+              "y": 3.934,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3765,7 +4605,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonFirearyForm1Sprite"
+          "sprite": "@TrainersAnim_Fireary_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Fireary_F1_Idle1",
+                "@TrainersAnim_Fireary_F1_Idle2",
+                "@TrainersAnim_Fireary_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Fireary_F1_Attack1",
+                "@TrainersAnim_Fireary_F1_Attack2",
+                "@TrainersAnim_Fireary_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Fireary_F1_Hurt1",
+                "@TrainersAnim_Fireary_F1_Hurt2",
+                "@TrainersAnim_Fireary_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.62,
+              "z": 0
+            },
+            "scale": {
+              "x": 2.4,
+              "y": 2.4,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3783,7 +4667,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonFrossetForm1Sprite"
+          "sprite": "@TrainersAnim_Frosset_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Frosset_F1_Idle1",
+                "@TrainersAnim_Frosset_F1_Idle2",
+                "@TrainersAnim_Frosset_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Frosset_F1_Attack1",
+                "@TrainersAnim_Frosset_F1_Attack2",
+                "@TrainersAnim_Frosset_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Frosset_F1_Hurt1",
+                "@TrainersAnim_Frosset_F1_Hurt2",
+                "@TrainersAnim_Frosset_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.1,
+              "z": 0
+            },
+            "scale": {
+              "x": 1.35,
+              "y": 1.35,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3801,7 +4729,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonFrossetForm2Sprite"
+          "sprite": "@TrainersAnim_Frosset_F2_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Frosset_F2_Idle1",
+                "@TrainersAnim_Frosset_F2_Idle2",
+                "@TrainersAnim_Frosset_F2_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Frosset_F2_Attack1",
+                "@TrainersAnim_Frosset_F2_Attack2",
+                "@TrainersAnim_Frosset_F2_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Frosset_F2_Hurt1",
+                "@TrainersAnim_Frosset_F2_Hurt2",
+                "@TrainersAnim_Frosset_F2_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.345,
+              "z": 0
+            },
+            "scale": {
+              "x": 1.85,
+              "y": 1.85,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3819,7 +4791,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonFrossetForm3Sprite"
+          "sprite": "@TrainersAnim_Frosset_F3_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Frosset_F3_Idle1",
+                "@TrainersAnim_Frosset_F3_Idle2",
+                "@TrainersAnim_Frosset_F3_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Frosset_F3_Attack1",
+                "@TrainersAnim_Frosset_F3_Attack2",
+                "@TrainersAnim_Frosset_F3_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Frosset_F3_Hurt1",
+                "@TrainersAnim_Frosset_F3_Hurt2",
+                "@TrainersAnim_Frosset_F3_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.295,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.75,
+              "y": 3.75,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3837,7 +4853,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonUmbrabeakForm1Sprite"
+          "sprite": "@TrainersAnim_Umbrabeak_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Umbrabeak_F1_Idle1",
+                "@TrainersAnim_Umbrabeak_F1_Idle2",
+                "@TrainersAnim_Umbrabeak_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Umbrabeak_F1_Attack1",
+                "@TrainersAnim_Umbrabeak_F1_Attack2",
+                "@TrainersAnim_Umbrabeak_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Umbrabeak_F1_Hurt1",
+                "@TrainersAnim_Umbrabeak_F1_Hurt2",
+                "@TrainersAnim_Umbrabeak_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.345,
+              "z": 0
+            },
+            "scale": {
+              "x": 1.85,
+              "y": 1.85,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3855,7 +4915,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonUmbrabeakForm2Sprite"
+          "sprite": "@TrainersAnim_Umbrabeak_F2_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Umbrabeak_F2_Idle1",
+                "@TrainersAnim_Umbrabeak_F2_Idle2",
+                "@TrainersAnim_Umbrabeak_F2_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Umbrabeak_F2_Attack1",
+                "@TrainersAnim_Umbrabeak_F2_Attack2",
+                "@TrainersAnim_Umbrabeak_F2_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Umbrabeak_F2_Hurt1",
+                "@TrainersAnim_Umbrabeak_F2_Hurt2",
+                "@TrainersAnim_Umbrabeak_F2_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.945,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.05,
+              "y": 3.05,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3873,7 +4977,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonUmbrabeakForm3Sprite"
+          "sprite": "@TrainersAnim_Umbrabeak_F3_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Umbrabeak_F3_Idle1",
+                "@TrainersAnim_Umbrabeak_F3_Idle2",
+                "@TrainersAnim_Umbrabeak_F3_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Umbrabeak_F3_Attack1",
+                "@TrainersAnim_Umbrabeak_F3_Attack2",
+                "@TrainersAnim_Umbrabeak_F3_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Umbrabeak_F3_Hurt1",
+                "@TrainersAnim_Umbrabeak_F3_Hurt2",
+                "@TrainersAnim_Umbrabeak_F3_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.295,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.75,
+              "y": 3.75,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3891,7 +5039,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonMagmothForm1Sprite"
+          "sprite": "@TrainersAnim_Magmoth_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Magmoth_F1_Idle1",
+                "@TrainersAnim_Magmoth_F1_Idle2",
+                "@TrainersAnim_Magmoth_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Magmoth_F1_Attack1",
+                "@TrainersAnim_Magmoth_F1_Attack2",
+                "@TrainersAnim_Magmoth_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Magmoth_F1_Hurt1",
+                "@TrainersAnim_Magmoth_F1_Hurt2",
+                "@TrainersAnim_Magmoth_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.564,
+              "z": 0
+            },
+            "scale": {
+              "x": 2.614,
+              "y": 2.614,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3909,7 +5101,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonMagmothForm2Sprite"
+          "sprite": "@TrainersAnim_Magmoth_F2_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Magmoth_F2_Idle1",
+                "@TrainersAnim_Magmoth_F2_Idle2",
+                "@TrainersAnim_Magmoth_F2_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Magmoth_F2_Attack1",
+                "@TrainersAnim_Magmoth_F2_Attack2",
+                "@TrainersAnim_Magmoth_F2_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Magmoth_F2_Hurt1",
+                "@TrainersAnim_Magmoth_F2_Hurt2",
+                "@TrainersAnim_Magmoth_F2_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.167,
+              "z": 0
+            },
+            "scale": {
+              "x": 4.103,
+              "y": 4.103,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3927,7 +5163,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonChilloadForm1Sprite"
+          "sprite": "@TrainersAnim_Chilload_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Chilload_F1_Idle1",
+                "@TrainersAnim_Chilload_F1_Idle2",
+                "@TrainersAnim_Chilload_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Chilload_F1_Attack1",
+                "@TrainersAnim_Chilload_F1_Attack2",
+                "@TrainersAnim_Chilload_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Chilload_F1_Hurt1",
+                "@TrainersAnim_Chilload_F1_Hurt2",
+                "@TrainersAnim_Chilload_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.345,
+              "z": 0
+            },
+            "scale": {
+              "x": 1.85,
+              "y": 1.85,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -3969,7 +5249,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonDragonMothForm1Sprite"
+          "sprite": "@TrainersAnim_DragonMoth_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_DragonMoth_F1_Idle1",
+                "@TrainersAnim_DragonMoth_F1_Idle2",
+                "@TrainersAnim_DragonMoth_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_DragonMoth_F1_Attack1",
+                "@TrainersAnim_DragonMoth_F1_Attack2",
+                "@TrainersAnim_DragonMoth_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_DragonMoth_F1_Hurt1",
+                "@TrainersAnim_DragonMoth_F1_Hurt2",
+                "@TrainersAnim_DragonMoth_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.197,
+              "z": 0
+            },
+            "scale": {
+              "x": 1.63,
+              "y": 1.63,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -4011,7 +5335,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonDragonMothForm2Sprite"
+          "sprite": "@TrainersAnim_DragonMoth_F2_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_DragonMoth_F2_Idle1",
+                "@TrainersAnim_DragonMoth_F2_Idle2",
+                "@TrainersAnim_DragonMoth_F2_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_DragonMoth_F2_Attack1",
+                "@TrainersAnim_DragonMoth_F2_Attack2",
+                "@TrainersAnim_DragonMoth_F2_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_DragonMoth_F2_Hurt1",
+                "@TrainersAnim_DragonMoth_F2_Hurt2",
+                "@TrainersAnim_DragonMoth_F2_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.427,
+              "z": 0
+            },
+            "scale": {
+              "x": 2.114,
+              "y": 2.114,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -4053,7 +5421,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonDragonMothForm3Sprite"
+          "sprite": "@TrainersAnim_DragonMoth_F3_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_DragonMoth_F3_Idle1",
+                "@TrainersAnim_DragonMoth_F3_Idle2",
+                "@TrainersAnim_DragonMoth_F3_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_DragonMoth_F3_Attack1",
+                "@TrainersAnim_DragonMoth_F3_Attack2",
+                "@TrainersAnim_DragonMoth_F3_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_DragonMoth_F3_Hurt1",
+                "@TrainersAnim_DragonMoth_F3_Hurt2",
+                "@TrainersAnim_DragonMoth_F3_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.379,
+              "z": 0
+            },
+            "scale": {
+              "x": 4.324,
+              "y": 4.324,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -4101,7 +5513,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonLeafshrewForm1Sprite"
+          "sprite": "@TrainersAnim_Leafshrew_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Leafshrew_F1_Idle1",
+                "@TrainersAnim_Leafshrew_F1_Idle2",
+                "@TrainersAnim_Leafshrew_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Leafshrew_F1_Attack1",
+                "@TrainersAnim_Leafshrew_F1_Attack2",
+                "@TrainersAnim_Leafshrew_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Leafshrew_F1_Hurt1",
+                "@TrainersAnim_Leafshrew_F1_Hurt2",
+                "@TrainersAnim_Leafshrew_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.345,
+              "z": 0
+            },
+            "scale": {
+              "x": 1.85,
+              "y": 1.85,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -4149,7 +5605,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonLeafshrewForm2Sprite"
+          "sprite": "@TrainersAnim_Leafshrew_F2_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Leafshrew_F2_Idle1",
+                "@TrainersAnim_Leafshrew_F2_Idle2",
+                "@TrainersAnim_Leafshrew_F2_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Leafshrew_F2_Attack1",
+                "@TrainersAnim_Leafshrew_F2_Attack2",
+                "@TrainersAnim_Leafshrew_F2_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Leafshrew_F2_Hurt1",
+                "@TrainersAnim_Leafshrew_F2_Hurt2",
+                "@TrainersAnim_Leafshrew_F2_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.477,
+              "z": 0
+            },
+            "scale": {
+              "x": 2.818,
+              "y": 2.818,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -4167,7 +5667,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonManshrimpForm1Sprite"
+          "sprite": "@TrainersAnim_Manshrimp_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Manshrimp_F1_Idle1",
+                "@TrainersAnim_Manshrimp_F1_Idle2",
+                "@TrainersAnim_Manshrimp_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Manshrimp_F1_Attack1",
+                "@TrainersAnim_Manshrimp_F1_Attack2",
+                "@TrainersAnim_Manshrimp_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Manshrimp_F1_Hurt1",
+                "@TrainersAnim_Manshrimp_F1_Hurt2",
+                "@TrainersAnim_Manshrimp_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.158,
+              "z": 0
+            },
+            "scale": {
+              "x": 2.124,
+              "y": 2.124,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -4185,7 +5729,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonManshrimpForm2Sprite"
+          "sprite": "@TrainersAnim_Manshrimp_F2_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Manshrimp_F2_Idle1",
+                "@TrainersAnim_Manshrimp_F2_Idle2",
+                "@TrainersAnim_Manshrimp_F2_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Manshrimp_F2_Attack1",
+                "@TrainersAnim_Manshrimp_F2_Attack2",
+                "@TrainersAnim_Manshrimp_F2_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Manshrimp_F2_Hurt1",
+                "@TrainersAnim_Manshrimp_F2_Hurt2",
+                "@TrainersAnim_Manshrimp_F2_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.456,
+              "z": 0
+            },
+            "scale": {
+              "x": 2.626,
+              "y": 2.626,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -4203,7 +5791,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonManshrimpForm3Sprite"
+          "sprite": "@TrainersAnim_Manshrimp_F3_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Manshrimp_F3_Idle1",
+                "@TrainersAnim_Manshrimp_F3_Idle2",
+                "@TrainersAnim_Manshrimp_F3_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Manshrimp_F3_Attack1",
+                "@TrainersAnim_Manshrimp_F3_Attack2",
+                "@TrainersAnim_Manshrimp_F3_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Manshrimp_F3_Hurt1",
+                "@TrainersAnim_Manshrimp_F3_Hurt2",
+                "@TrainersAnim_Manshrimp_F3_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.255,
+              "z": 0
+            },
+            "scale": {
+              "x": 4.085,
+              "y": 4.085,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -4221,7 +5853,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonJourmancoilForm1Sprite"
+          "sprite": "@TrainersAnim_Jourmancoil_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Jourmancoil_F1_Idle1",
+                "@TrainersAnim_Jourmancoil_F1_Idle2",
+                "@TrainersAnim_Jourmancoil_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Jourmancoil_F1_Attack1",
+                "@TrainersAnim_Jourmancoil_F1_Attack2",
+                "@TrainersAnim_Jourmancoil_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Jourmancoil_F1_Hurt1",
+                "@TrainersAnim_Jourmancoil_F1_Hurt2",
+                "@TrainersAnim_Jourmancoil_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.255,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.789,
+              "y": 3.789,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -4239,7 +5915,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonJourmancoilForm2Sprite"
+          "sprite": "@TrainersAnim_Jourmancoil_F2_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Jourmancoil_F2_Idle1",
+                "@TrainersAnim_Jourmancoil_F2_Idle2",
+                "@TrainersAnim_Jourmancoil_F2_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Jourmancoil_F2_Attack1",
+                "@TrainersAnim_Jourmancoil_F2_Attack2",
+                "@TrainersAnim_Jourmancoil_F2_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Jourmancoil_F2_Hurt1",
+                "@TrainersAnim_Jourmancoil_F2_Hurt2",
+                "@TrainersAnim_Jourmancoil_F2_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.965,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.501,
+              "y": 3.501,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -4287,7 +6007,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonVampirantForm1Sprite"
+          "sprite": "@TrainersAnim_Vampirant_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Vampirant_F1_Idle1",
+                "@TrainersAnim_Vampirant_F1_Idle2",
+                "@TrainersAnim_Vampirant_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Vampirant_F1_Attack1",
+                "@TrainersAnim_Vampirant_F1_Attack2",
+                "@TrainersAnim_Vampirant_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Vampirant_F1_Hurt1",
+                "@TrainersAnim_Vampirant_F1_Hurt2",
+                "@TrainersAnim_Vampirant_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.15,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.6,
+              "y": 3.6,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -4335,7 +6099,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonVampirantForm2Sprite"
+          "sprite": "@TrainersAnim_Vampirant_F2_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Vampirant_F2_Idle1",
+                "@TrainersAnim_Vampirant_F2_Idle2",
+                "@TrainersAnim_Vampirant_F2_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Vampirant_F2_Attack1",
+                "@TrainersAnim_Vampirant_F2_Attack2",
+                "@TrainersAnim_Vampirant_F2_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Vampirant_F2_Hurt1",
+                "@TrainersAnim_Vampirant_F2_Hurt2",
+                "@TrainersAnim_Vampirant_F2_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.404,
+              "z": 0
+            },
+            "scale": {
+              "x": 4.305,
+              "y": 4.305,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -4383,7 +6191,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonVampirantForm3Sprite"
+          "sprite": "@TrainersAnim_Vampirant_F3_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Vampirant_F3_Idle1",
+                "@TrainersAnim_Vampirant_F3_Idle2",
+                "@TrainersAnim_Vampirant_F3_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Vampirant_F3_Attack1",
+                "@TrainersAnim_Vampirant_F3_Attack2",
+                "@TrainersAnim_Vampirant_F3_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Vampirant_F3_Hurt1",
+                "@TrainersAnim_Vampirant_F3_Hurt2",
+                "@TrainersAnim_Vampirant_F3_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.422,
+              "z": 0
+            },
+            "scale": {
+              "x": 4.067,
+              "y": 4.067,
+              "z": 1
+            }
+          }
         }
       }
     }
@@ -4748,6 +6600,942 @@
     {
       "id": "TrainersBloodWormForm2HurtFrame3",
       "path": "textures/character_art/BloodWorm_Form2_Hurt_3.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Idle4",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Idle4.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Idle5",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Idle5.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Idle6",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Idle6.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Idle7",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Idle7.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Idle8",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Idle8.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Idle9",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Idle9.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Attack4",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Attack4.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Attack5",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Attack5.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Attack6",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Attack6.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Attack7",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Attack7.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Attack8",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Attack8.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Attack9",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Attack9.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Cast1",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Cast1.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Cast2",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Cast2.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Cast3",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Cast3.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Cast4",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Cast4.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Cast5",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Cast5.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Cast6",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Cast6.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Cast7",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Cast7.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Cast8",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Cast8.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Cast9",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Cast9.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Death1",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Death1.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Death2",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Death2.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Death3",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Death3.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Death4",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Death4.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Death5",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Death5.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Death6",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Death6.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Death7",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Death7.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Death8",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Death8.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F1_Death9",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F1_Death9.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Idle1",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Idle2",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Idle3",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Idle4",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Idle4.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Idle5",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Idle5.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Idle6",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Idle6.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Idle7",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Idle7.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Idle8",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Idle8.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Idle9",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Idle9.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Attack1",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Attack2",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Attack3",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Attack4",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Attack4.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Attack5",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Attack5.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Attack6",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Attack6.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Attack7",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Attack7.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Attack8",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Attack8.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Attack9",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Attack9.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Hurt1",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Hurt2",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Hurt3",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Cast1",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Cast1.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Cast2",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Cast2.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Cast3",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Cast3.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Cast4",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Cast4.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Cast5",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Cast5.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Cast6",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Cast6.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Cast7",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Cast7.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Cast8",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Cast8.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Cast9",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Cast9.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Death1",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Death1.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Death2",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Death2.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Death3",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Death3.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Death4",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Death4.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Death5",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Death5.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Death6",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Death6.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Death7",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Death7.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Death8",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Death8.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F2_Death9",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F2_Death9.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Idle1",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Idle2",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Idle3",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Idle4",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Idle4.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Idle5",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Idle5.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Idle6",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Idle6.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Idle7",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Idle7.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Idle8",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Idle8.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Idle9",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Idle9.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Attack1",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Attack2",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Attack3",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Attack4",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Attack4.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Attack5",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Attack5.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Attack6",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Attack6.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Attack7",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Attack7.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Attack8",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Attack8.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Attack9",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Attack9.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Hurt1",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Hurt2",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Hurt3",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Cast1",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Cast1.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Cast2",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Cast2.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Cast3",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Cast3.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Cast4",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Cast4.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Cast5",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Cast5.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Cast6",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Cast6.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Cast7",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Cast7.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Cast8",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Cast8.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Cast9",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Cast9.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Death1",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Death1.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Death2",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Death2.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Death3",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Death3.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Death4",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Death4.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Death5",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Death5.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Death6",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Death6.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Death7",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Death7.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Death8",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Death8.png"
+    },
+    {
+      "id": "TrainersAnim_Cuttlfish_F3_Death9",
+      "path": "textures/character_art/TrainersAnim_Cuttlfish_F3_Death9.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Idle4",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Idle4.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Idle5",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Idle5.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Idle6",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Idle6.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Idle7",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Idle7.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Idle8",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Idle8.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Idle9",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Idle9.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Attack4",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Attack4.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Attack5",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Attack5.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Attack6",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Attack6.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Attack7",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Attack7.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Attack8",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Attack8.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Attack9",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Attack9.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Cast1",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Cast1.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Cast2",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Cast2.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Cast3",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Cast3.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Cast4",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Cast4.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Cast5",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Cast5.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Cast6",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Cast6.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Cast7",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Cast7.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Cast8",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Cast8.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Cast9",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Cast9.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Death1",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Death1.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Death2",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Death2.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Death3",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Death3.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Death4",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Death4.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Death5",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Death5.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Death6",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Death6.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Death7",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Death7.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Death8",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Death8.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F1_Death9",
+      "path": "textures/character_art/TrainersAnim_Garhound_F1_Death9.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Idle1",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Idle2",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Idle3",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Idle4",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Idle4.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Idle5",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Idle5.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Idle6",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Idle6.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Idle7",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Idle7.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Idle8",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Idle8.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Idle9",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Idle9.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Attack1",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Attack2",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Attack3",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Attack4",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Attack4.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Attack5",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Attack5.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Attack6",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Attack6.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Attack7",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Attack7.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Attack8",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Attack8.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Attack9",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Attack9.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Hurt1",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Hurt2",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Hurt3",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Cast1",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Cast1.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Cast2",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Cast2.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Cast3",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Cast3.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Cast4",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Cast4.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Cast5",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Cast5.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Cast6",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Cast6.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Cast7",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Cast7.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Cast8",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Cast8.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Cast9",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Cast9.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Death1",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Death1.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Death2",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Death2.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Death3",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Death3.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Death4",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Death4.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Death5",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Death5.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Death6",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Death6.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Death7",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Death7.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Death8",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Death8.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F2_Death9",
+      "path": "textures/character_art/TrainersAnim_Garhound_F2_Death9.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Idle1",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Idle2",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Idle3",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Idle4",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Idle4.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Idle5",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Idle5.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Idle6",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Idle6.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Idle7",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Idle7.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Idle8",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Idle8.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Idle9",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Idle9.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Attack1",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Attack2",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Attack3",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Attack4",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Attack4.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Attack5",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Attack5.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Attack6",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Attack6.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Attack7",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Attack7.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Attack8",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Attack8.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Attack9",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Attack9.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Hurt1",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Hurt2",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Hurt3",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Cast1",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Cast1.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Cast2",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Cast2.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Cast3",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Cast3.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Cast4",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Cast4.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Cast5",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Cast5.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Cast6",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Cast6.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Cast7",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Cast7.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Cast8",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Cast8.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Cast9",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Cast9.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Death1",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Death1.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Death2",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Death2.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Death3",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Death3.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Death4",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Death4.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Death5",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Death5.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Death6",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Death6.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Death7",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Death7.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Death8",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Death8.png"
+    },
+    {
+      "id": "TrainersAnim_Garhound_F3_Death9",
+      "path": "textures/character_art/TrainersAnim_Garhound_F3_Death9.png"
     }
   ],
   "upgrades": [
@@ -4799,7 +7587,7 @@
     {
       "id": "TrainersPocketMonHyenaForm1LevelStatBonus",
       "titles": {
-        "english": "Hyena Training Level Gain"
+        "english": "Hyana Training Level Gain"
       },
       "bonus_damage": 3,
       "bonus_hp": 5,
@@ -4814,7 +7602,7 @@
     {
       "id": "TrainersPocketMonHyenaForm2LevelStatBonus",
       "titles": {
-        "english": "Hyena Training Level Gain"
+        "english": "Gnall Training Level Gain"
       },
       "bonus_damage": 4,
       "bonus_hp": 7,
@@ -4829,7 +7617,7 @@
     {
       "id": "TrainersPocketMonBloodWormForm1LevelStatBonus",
       "titles": {
-        "english": "BloodWorm Training Level Gain"
+        "english": "Bloodworm Training Level Gain"
       },
       "bonus_damage": 3,
       "bonus_hp": 3,
@@ -4844,7 +7632,7 @@
     {
       "id": "TrainersPocketMonBloodWormForm2LevelStatBonus",
       "titles": {
-        "english": "BloodWorm Training Level Gain"
+        "english": "Fiendworm Training Level Gain"
       },
       "bonus_damage": 5,
       "bonus_hp": 3,
@@ -4964,7 +7752,7 @@
     {
       "id": "TrainersPocketMonGarhoundForm2LevelStatBonus",
       "titles": {
-        "english": "Garhound Training Level Gain"
+        "english": "Gargound Training Level Gain"
       },
       "bonus_damage": 6,
       "bonus_hp": 6,
@@ -4979,7 +7767,7 @@
     {
       "id": "TrainersPocketMonGarhoundForm3LevelStatBonus",
       "titles": {
-        "english": "Garhound Training Level Gain"
+        "english": "Gargahound Training Level Gain"
       },
       "bonus_damage": 7,
       "bonus_hp": 7,
@@ -5054,7 +7842,7 @@
     {
       "id": "TrainersPocketMonUmbrabeakForm1LevelStatBonus",
       "titles": {
-        "english": "Umbrabeak Training Level Gain"
+        "english": "Shadebeak Training Level Gain"
       },
       "bonus_damage": 2,
       "bonus_hp": 3,
@@ -5069,7 +7857,7 @@
     {
       "id": "TrainersPocketMonUmbrabeakForm2LevelStatBonus",
       "titles": {
-        "english": "Umbrabeak Training Level Gain"
+        "english": "Shadowbeak Training Level Gain"
       },
       "bonus_damage": 3,
       "bonus_hp": 4,
@@ -5099,7 +7887,7 @@
     {
       "id": "TrainersPocketMonMagmothForm1LevelStatBonus",
       "titles": {
-        "english": "Magmoth Training Level Gain"
+        "english": "Magmath Training Level Gain"
       },
       "bonus_damage": 2,
       "bonus_hp": 6,
@@ -5114,7 +7902,7 @@
     {
       "id": "TrainersPocketMonMagmothForm2LevelStatBonus",
       "titles": {
-        "english": "Magmoth Training Level Gain"
+        "english": "Magmythic Training Level Gain"
       },
       "bonus_damage": 3,
       "bonus_hp": 12,
@@ -5129,7 +7917,7 @@
     {
       "id": "TrainersPocketMonChilloadForm1LevelStatBonus",
       "titles": {
-        "english": "Chilload Training Level Gain"
+        "english": "Frostrog Training Level Gain"
       },
       "bonus_damage": 3,
       "bonus_hp": 9,
@@ -5144,7 +7932,7 @@
     {
       "id": "TrainersPocketMonDragonMothForm1LevelStatBonus",
       "titles": {
-        "english": "DragonMoth Training Level Gain"
+        "english": "Tridentworm Training Level Gain"
       },
       "bonus_damage": 1,
       "bonus_hp": 1,
@@ -5159,7 +7947,7 @@
     {
       "id": "TrainersPocketMonDragonMothForm2LevelStatBonus",
       "titles": {
-        "english": "DragonMoth Training Level Gain"
+        "english": "Tridentcoon Training Level Gain"
       },
       "bonus_damage": 1,
       "bonus_hp": 1,
@@ -5174,7 +7962,7 @@
     {
       "id": "TrainersPocketMonDragonMothForm3LevelStatBonus",
       "titles": {
-        "english": "DragonMoth Training Level Gain"
+        "english": "Yangmoth Training Level Gain"
       },
       "bonus_damage": 1,
       "bonus_hp": 1,
@@ -5204,7 +7992,7 @@
     {
       "id": "TrainersPocketMonLeafshrewForm2LevelStatBonus",
       "titles": {
-        "english": "Leafshrew Training Level Gain"
+        "english": "Plantgolin Training Level Gain"
       },
       "bonus_damage": 5,
       "bonus_hp": 7,
@@ -5219,7 +8007,7 @@
     {
       "id": "TrainersPocketMonManshrimpForm1LevelStatBonus",
       "titles": {
-        "english": "Manshrimp Training Level Gain"
+        "english": "Traininshrimp Training Level Gain"
       },
       "bonus_damage": 6,
       "bonus_hp": 1,
@@ -5234,7 +8022,7 @@
     {
       "id": "TrainersPocketMonManshrimpForm2LevelStatBonus",
       "titles": {
-        "english": "Manshrimp Training Level Gain"
+        "english": "Challenshrimp Training Level Gain"
       },
       "bonus_damage": 8,
       "bonus_hp": 2,
@@ -5249,7 +8037,7 @@
     {
       "id": "TrainersPocketMonManshrimpForm3LevelStatBonus",
       "titles": {
-        "english": "Manshrimp Training Level Gain"
+        "english": "Champishrimp Training Level Gain"
       },
       "bonus_damage": 10,
       "bonus_hp": 3,
@@ -5264,7 +8052,7 @@
     {
       "id": "TrainersPocketMonJourmancoilForm1LevelStatBonus",
       "titles": {
-        "english": "Jourmancoil Training Level Gain"
+        "english": "Vipercoil Training Level Gain"
       },
       "bonus_damage": 4,
       "bonus_hp": 2,
@@ -5294,7 +8082,7 @@
     {
       "id": "TrainersPocketMonVampirantForm1LevelStatBonus",
       "titles": {
-        "english": "Vampirant Training Level Gain"
+        "english": "Vampant Training Level Gain"
       },
       "bonus_damage": 1,
       "bonus_hp": 1,
@@ -5324,7 +8112,7 @@
     {
       "id": "TrainersPocketMonVampirantForm3LevelStatBonus",
       "titles": {
-        "english": "Vampirant Training Level Gain"
+        "english": "Vamprincant Training Level Gain"
       },
       "bonus_damage": 5,
       "bonus_hp": 5,

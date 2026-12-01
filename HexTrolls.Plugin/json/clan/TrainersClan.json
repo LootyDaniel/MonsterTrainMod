@@ -383,7 +383,7 @@
   "sprites": [
     {
       "id": "TrainersSphereSmallIcon",
-      "path": "textures/icons/TrainersSphereSmallIcon.png"
+      "path": "textures/icons/TrainersSmallIcon.png"
     },
     {
       "id": "TrainersSphereMediumIcon",

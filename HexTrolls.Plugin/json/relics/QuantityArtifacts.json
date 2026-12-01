@@ -1,0 +1,129 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "relics": [
+    {
+      "id": "BundlePack",
+      "type": "collectable",
+      "names": {
+        "english": "Bundle Pack"
+      },
+      "descriptions": {
+        "english": "Played Quantity cards return to hand if Quantity remains."
+      },
+      "lore_style": "herzal",
+      "relic_effects": [],
+      "icon": "@BasicClanMediumIcon",
+      "icon_small": "@BasicClanSmallIcon",
+      "extensions": [
+        {
+          "collectable": {
+            "pools": [
+              "MegaRelicPool"
+            ],
+            "rarity": "uncommon",
+            "class": "@BountyClan"
+          }
+        }
+      ]
+    },
+    {
+      "id": "CaptureAmplifier",
+      "type": "collectable",
+      "names": {
+        "english": "Capture Amplifier"
+      },
+      "descriptions": {
+        "english": "Double Capture on your cards."
+      },
+      "lore_style": "herzal",
+      "relic_effects": [],
+      "icon": "@BasicClanMediumIcon",
+      "icon_small": "@BasicClanSmallIcon",
+      "extensions": [
+        {
+          "collectable": {
+            "pools": [
+              "MegaRelicPool"
+            ],
+            "rarity": "uncommon",
+            "class": "@TrainersClan"
+          }
+        }
+      ]
+    },
+    {
+      "id": "MerchantEmblem",
+      "type": "collectable",
+      "names": {
+        "english": "Merchant Emblem"
+      },
+      "descriptions": {
+        "english": "When a card with Quantity is added to your deck, increase its Quantity by 1."
+      },
+      "lore_style": "herzal",
+      "relic_effects": [],
+      "icon": "@BasicClanMediumIcon",
+      "icon_small": "@BasicClanSmallIcon",
+      "extensions": [
+        {
+          "collectable": {
+            "pools": [
+              "MegaRelicPool"
+            ],
+            "rarity": "uncommon",
+            "class": "@BountyClan"
+          }
+        }
+      ]
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "QuantitySpentMarker",
+      "titles": {
+        "english": "Quantity spent"
+      },
+      "descriptions": {
+        "english": "One use spent."
+      }
+    },
+    {
+      "id": "QuantityBonusMarker",
+      "titles": {
+        "english": "Quantity bonus"
+      },
+      "descriptions": {
+        "english": "One extra use."
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": "QuantityUse1",
+      "name": "@CardEffectQuantityUse",
+      "target_mode": "room",
+      "target_team": "monsters",
+      "param_int": 1,
+      "should_test": false,
+      "should_fail_to_cast_if_test_fails": false
+    },
+    {
+      "id": "QuantityUse2",
+      "name": "@CardEffectQuantityUse",
+      "target_mode": "room",
+      "target_team": "monsters",
+      "param_int": 2,
+      "should_test": false,
+      "should_fail_to_cast_if_test_fails": false
+    },
+    {
+      "id": "QuantityUse3",
+      "name": "@CardEffectQuantityUse",
+      "target_mode": "room",
+      "target_team": "monsters",
+      "param_int": 3,
+      "should_test": false,
+      "should_fail_to_cast_if_test_fails": false
+    }
+  ]
+}

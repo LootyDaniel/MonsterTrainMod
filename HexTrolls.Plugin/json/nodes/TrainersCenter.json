@@ -1,0 +1,3143 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "map_nodes": [
+    {
+      "id": "TrainersCenter",
+      "type": "trainers_center",
+      "map_icon": "@TrainersCenterMapSprite",
+      "minimap_icon": "@TrainersCenterMinimapSprite",
+      "prefab": "@TrainersCenterMapIcon",
+      "titles": {
+        "english": "Trainer Center"
+      },
+      "descriptions": {
+        "english": "Grant all units in your deck EXP equal to 50 × the current Ring."
+      },
+      "pools": [],
+      "is_banner_node": false
+    }
+  ],
+  "game_objects": [
+    {
+      "id": "TrainersCenterMapIcon",
+      "type": "map_node_icon",
+      "extensions": {
+        "map_node_icon": {
+          "disabled_sprite": "@TrainersCenterInactiveSprite",
+          "enabled_sprite": "@TrainersCenterMapSprite",
+          "frozen_sprite": "@TrainersCenterFrozenSprite",
+          "visited_sprite_disabled": "@TrainersCenterVisitedSprite"
+        }
+      }
+    }
+  ],
+  "sprites": [
+    {
+      "id": "TrainersCenterMapSprite",
+      "path": "textures/banners/TrainerCenter_Enabled.png"
+    },
+    {
+      "id": "TrainersCenterMinimapSprite",
+      "path": "textures/icons/TrainersSmallIcon.png"
+    },
+    {
+      "id": "TrainersCenterInactiveSprite",
+      "path": "textures/banners/TrainerCenter_Disabled.png"
+    },
+    {
+      "id": "TrainersCenterFrozenSprite",
+      "path": "textures/banners/TrainerCenter_Frozen.png"
+    },
+    {
+      "id": "TrainersCenterVisitedSprite",
+      "path": "textures/banners/TrainerCenter_Visited.png"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "TrainersCenterGenericLevelBonus",
+      "titles": {
+        "english": "Training Level Gain"
+      },
+      "status_effect_upgrades": [
+        {
+          "status": "@level",
+          "count": 1,
+          "from_permanent_upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "TrainersCenterVisit_00_0_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_0_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_0_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_0_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_0_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_0_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_0_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_0_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_1_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_1_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_1_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_1_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_1_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_1_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_1_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_1_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_2_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_2_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_2_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_2_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_2_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_2_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_2_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_00_2_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_0_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_0_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_0_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_0_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_0_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_0_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_0_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_0_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_1_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_1_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_1_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_1_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_1_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_1_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_1_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_1_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_2_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_2_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_2_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_2_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_2_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_2_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_2_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_01_2_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_0_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_0_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_0_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_0_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_0_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_0_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_0_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_0_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_1_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_1_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_1_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_1_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_1_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_1_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_1_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_1_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_2_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_2_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_2_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_2_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_2_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_2_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_2_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_02_2_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_0_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_0_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_0_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_0_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_0_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_0_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_0_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_0_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_1_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_1_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_1_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_1_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_1_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_1_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_1_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_1_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_2_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_2_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_2_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_2_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_2_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_2_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_2_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_03_2_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_0_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_0_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_0_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_0_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_0_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_0_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_0_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_0_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_1_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_1_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_1_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_1_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_1_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_1_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_1_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_1_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_2_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_2_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_2_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_2_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_2_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_2_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_2_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_04_2_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_0_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_0_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_0_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_0_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_0_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_0_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_0_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_0_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_1_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_1_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_1_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_1_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_1_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_1_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_1_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_1_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_2_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_2_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_2_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_2_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_2_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_2_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_2_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_05_2_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_0_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_0_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_0_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_0_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_0_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_0_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_0_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_0_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_1_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_1_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_1_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_1_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_1_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_1_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_1_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_1_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_2_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_2_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_2_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_2_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_2_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_2_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_2_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_06_2_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_0_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_0_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_0_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_0_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_0_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_0_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_0_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_0_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_1_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_1_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_1_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_1_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_1_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_1_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_1_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_1_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_2_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_2_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_2_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_2_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_2_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_2_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_2_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_07_2_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_0_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_0_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_0_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_0_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_0_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_0_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_0_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_0_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_1_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_1_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_1_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_1_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_1_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_1_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_1_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_1_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_2_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_2_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_2_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_2_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_2_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_2_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_2_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_08_2_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_0_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_0_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_0_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_0_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_0_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_0_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_0_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_0_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_1_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_1_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_1_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_1_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_1_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_1_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_1_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_1_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_2_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_2_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_2_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_2_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_2_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_2_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_2_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_09_2_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_0_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_0_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_0_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_0_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_0_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_0_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_0_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_0_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_1_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_1_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_1_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_1_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_1_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_1_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_1_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_1_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_2_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_2_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_2_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_2_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_2_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_2_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_2_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_10_2_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_0_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_0_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_0_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_0_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_0_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_0_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_0_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_0_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_1_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_1_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_1_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_1_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_1_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_1_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_1_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_1_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_2_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_2_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_2_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_2_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_2_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_2_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_2_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_11_2_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_0_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_0_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_0_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_0_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_0_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_0_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_0_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_0_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_1_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_1_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_1_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_1_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_1_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_1_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_1_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_1_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_2_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_2_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_2_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_2_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_2_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_2_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_2_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_12_2_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_0_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_0_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_0_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_0_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_0_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_0_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_0_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_0_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_1_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_1_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_1_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_1_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_1_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_1_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_1_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_1_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_2_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_2_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_2_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_2_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_2_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_2_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_2_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_13_2_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_0_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_0_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_0_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_0_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_0_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_0_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_0_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_0_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_1_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_1_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_1_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_1_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_1_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_1_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_1_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_1_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_2_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_2_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_2_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_2_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_2_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_2_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_2_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_14_2_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_0_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_0_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_0_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_0_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_0_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_0_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_0_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_0_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_1_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_1_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_1_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_1_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_1_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_1_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_1_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_1_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_2_0",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_2_1",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_2_2",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_2_3",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_2_4",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_2_5",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_2_6",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    },
+    {
+      "id": "TrainersCenterVisit_15_2_7",
+      "hide_icon_on_card": true,
+      "is_unique": true,
+      "titles": {
+        "english": "Trainer Center Visited"
+      }
+    }
+  ]
+}

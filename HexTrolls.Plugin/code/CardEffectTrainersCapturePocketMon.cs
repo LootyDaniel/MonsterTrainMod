@@ -1,4 +1,4 @@
-// Trainers / PocketMon Capture Spell v1.8 (copy enemy Level to permanent card).
+// Trainers / PocketMon Capture Spell v1.9 (direct selected target; fresh native despawn state).
 // Adds a custom single-target spell effect. Keep the working
 // TrainersWildPocketMonInvasion.cs v9.1 and TrainersRosterProtocol.cs unchanged.
 // No Damage, Kill, Sacrifice, death, or Consume effects are invoked on the enemy.
@@ -13,14 +13,53 @@ using System.Linq;
 using System.Reflection;
 using TrainworksReloaded.Core;
 using TrainworksReloaded.Base;
+using TrainworksReloaded.Base.Extensions;
 using TrainworksReloaded.Core.Interfaces;
 
 namespace HexTrolls.Plugin.code
 {
+    // Real native card trait; the displayed value and tooltip share the same
+    // threshold calculation as selection and execution (including Amplifier).
+    public sealed class CardTraitTrainersCapture : CardTraitState
+    {
+        public override PropDescriptions CreateEditorInspectorDescriptions() => new PropDescriptions();
+        private int Threshold()
+        {
+            try { return QuantityRuntime.CaptureThreshold(AllGameManagers.Instance?.GetSaveManager(), GetParamInt()); }
+            catch { return Math.Max(1, GetParamInt()); }
+        }
+        public override string GetCardText() => string.Format(LocalizeTraitKey("hextrolls.plugin_Capture_CardText"), Threshold());
+        public override string GetCardTooltipTitle() => LocalizeTraitKey("hextrolls.plugin_Capture_TooltipTitle");
+        public override string GetCardTooltipText() => string.Format("hextrolls.plugin_Capture_TooltipText".Localize(), Threshold());
+    }
+
+    // Legacy selector retained for compatibility with older data. The active
+    // capsule now uses one direct drop-target effect for validation and capture.
+    public sealed class CardEffectTrainersCaptureSelectTarget : CardEffectBase
+    {
+        public override bool CanPlayAfterBossDead => false;
+        public override bool CanApplyInPreviewMode => true;
+        public override PropDescriptions CreateEditorInspectorDescriptions() => new PropDescriptions();
+        public override bool TestEffect(CardEffectState state, CardEffectParams args, ICoreGameManagers managers)
+        {
+            // The engine also tests cards before a drop target exists. Do not
+            // reject those generic queries: the native enemy/subtype selector
+            // supplies candidates, then the chosen target is tested here.
+            if (args == null) return true;
+            if (args.targets != null && args.targets.Count > 1) return false;
+            CharacterState target = TrainersPocketMonCapture.ReadSelectedTarget(args);
+            if (target == null) return args.targets == null || args.targets.Count == 0;
+            int threshold = QuantityRuntime.CaptureThreshold(managers?.GetSaveManager(), state.GetParamInt());
+            return TrainersPocketMonCapture.IsEligibleUnit(target, threshold);
+        }
+        public override IEnumerator ApplyEffect(CardEffectState state, CardEffectParams args,
+            ICoreGameManagers managers, ISystemManagers systems) { yield break; }
+    }
+
     public sealed class CardEffectTrainersCapturePocketMon : CardEffectBase
     {
         public override bool CanPlayAfterBossDead => false;
-        public override bool CanApplyInPreviewMode => false;
+        public override bool CanApplyInPreviewMode => true; // Read-only aiming; ApplyEffect guards PreviewMode.
 
         // Required abstract member of MT2 CardEffectBase.
         public override PropDescriptions CreateEditorInspectorDescriptions()
@@ -28,14 +67,12 @@ namespace HexTrolls.Plugin.code
             return new PropDescriptions();
         }
 
-        // The game may query TestEffect before the player has selected a target.
-        // Failing here makes drop-target spells unusable. Do NOT inspect
-        // args.targets / save.PreviewMode at card-aim time. The effect JSON also
-        // sets should_test=false; real eligibility is validated in ApplyEffect.
+        // One effect validates and applies the same native drop target.
+        // Do not rely on a no-op effect forwarding LastTargetedCharacters.
         public override bool TestEffect(CardEffectState state, CardEffectParams args,
             ICoreGameManagers coreGameManagers)
         {
-            return true;
+            return new CardEffectTrainersCaptureSelectTarget().TestEffect(state, args, coreGameManagers);
         }
 
         public override IEnumerator ApplyEffect(CardEffectState state, CardEffectParams args,
@@ -46,10 +83,11 @@ namespace HexTrolls.Plugin.code
             if (save == null || save.PreviewMode)
                 yield break;
 
+            TrainersPocketMonCapture.Log("Direct capture effect invoked: " + TrainersPocketMonCapture.TargetDebug(args));
             CaptureTarget captured;
-            if (!TrainersPocketMonCapture.TryResolve(args, out captured))
+            if (!TrainersPocketMonCapture.TryResolve(args, QuantityRuntime.CaptureThreshold(save, state.GetParamInt()), out captured))
             {
-                TrainersPocketMonCapture.Warn("Capture not applied: selected character must be a living enemy PocketMon with 1-9 current HP. " +
+                TrainersPocketMonCapture.Warn("Capture not applied: selected character must be a living enemy PocketMon below the Capture threshold. " +
                     TrainersPocketMonCapture.TargetDebug(args));
                 yield break;
             }
@@ -57,13 +95,14 @@ namespace HexTrolls.Plugin.code
             // Revalidate immediately before applying the effect, because card
             // targets/HP can change between TestEffect and ApplyEffect.
             if (!TrainersPocketMonCapture.StillEligible(captured))
+            {
+                TrainersPocketMonCapture.Warn("Capture aborted before deck addition: live target no longer eligible. " + TrainersPocketMonCapture.TargetDebug(args));
                 yield break;
+            }
 
-            // Use the native DESPAWN effect, not Kill, Sacrifice or a forced
-            // death. This is the game's triggerless removal mechanism. The
-            // native effect uses a counter; retry it with the SAME effect
-            // instance, rather than spawning independent counters.
-            CardEffectBase silentDespawn = TrainersPocketMonCapture.MakeSilentDespawn();
+            // Native removal must have its own effect state (paramInt=1) and
+            // exact target context, not the capture threshold (10/20/30/999).
+            CardEffectState silentDespawn = TrainersPocketMonCapture.MakeSilentDespawn();
             if (silentDespawn == null)
             {
                 TrainersPocketMonCapture.Warn("Game's silent despawn effect not available. Nothing captured.");
@@ -99,6 +138,7 @@ namespace HexTrolls.Plugin.code
             if (!TrainersPocketMonCapture.StillEligible(captured))
             {
                 TrainersPocketMonCapture.RollbackAddedCard(save, addedCard);
+                TrainersPocketMonCapture.Warn("Capture reversed: target no longer eligible after Level copy. " + TrainersPocketMonCapture.TargetDebug(args));
                 yield break;
             }
 
@@ -110,7 +150,14 @@ namespace HexTrolls.Plugin.code
             IEnumerator action = null;
             try
             {
-                action = silentDespawn.ApplyEffect(state, args, coreGameManagers, systemManagers);
+                var selected = new CardEffectParams {
+                    selectedRoom = captured.Unit.GetCurrentRoom().GetRoomIndex(),
+                    targets = new List<CharacterState> { captured.Unit }
+                };
+                // The same isolated native-removal context as Wisp fusion.
+                if (!TrainersPocketMonCapture.SetMember(selected, "selfTarget", captured.Unit))
+                    throw new InvalidOperationException("Unable to set native despawn target.");
+                action = silentDespawn.GetCardEffect().ApplyEffect(silentDespawn, selected, coreGameManagers, systemManagers);
             }
             catch (Exception ex)
             {
@@ -126,6 +173,15 @@ namespace HexTrolls.Plugin.code
                 yield break;
             }
             yield return action;
+
+            // Coroutine completion is not proof of removal. Check live room
+            // membership, not transient Unity scene objects. Allow cleanup frames.
+            for (int frame = 0; frame < 3 && TrainersPocketMonCapture.StillPresent(captured.Unit); ++frame)
+                yield return null;
+            if (TrainersPocketMonCapture.StillPresent(captured.Unit))
+                TrainersPocketMonCapture.Warn("DESPAWN FAILED: captured enemy still alive in its room: " + captured.CharacterName + ". Permanent card retained; no death effect invoked.");
+            else
+                TrainersPocketMonCapture.Log("Post-despawn live-room check: enemy no longer detected as a living room member: " + captured.CharacterName);
 
             // Check the *permanent SaveManager deck* (which is what the player
             // requested). Do not roll back based on transient scene objects.
@@ -165,6 +221,7 @@ namespace HexTrolls.Plugin.code
 
     internal sealed class CaptureTarget
     {
+        public int Threshold;
         internal CharacterState Unit;
         internal CharacterData Character;
         internal CardData Card;
@@ -176,18 +233,13 @@ namespace HexTrolls.Plugin.code
     internal static class TrainersPocketMonCapture
     {
         private const string Prefix = "TrainersPocketMon";
-        private const int MaxEligibleHP = 9; // Less than 10 CURRENT HP.
+
         private const string LevelStatusId = "hextrolls.plugin_level";
         // Safety limit: do not create unbounded card-upgrade lists from a bad stack value.
         private const int MaxCapturedLevel = 1000;
         private static readonly BindingFlags Flags = BindingFlags.Public |
             BindingFlags.NonPublic | BindingFlags.Instance;
-        private static readonly string[] Lines = {
-            "Cuttlfish:3", "Hyena:2", "BloodWorm:2", "Snapsaurus:3",
-            "Teslasaurus:3", "Garhound:3", "Fireary:1", "Frosset:3",
-            "Umbrabeak:3", "Magmoth:2", "Chilload:1", "DragonMoth:3",
-            "Leafshrew:2", "Manshrimp:3", "Jourmancoil:2", "Vampirant:3"
-        };
+        private static readonly string[] Lines = TrainersPocketMonCatalog.CreatureLines;
         private static readonly Dictionary<string, CardData> CardByCharacterId =
             new Dictionary<string, CardData>(StringComparer.OrdinalIgnoreCase);
         private static readonly Dictionary<string, string> NameByCharacterId =
@@ -197,8 +249,6 @@ namespace HexTrolls.Plugin.code
         private static bool catalogComplete;
         private static bool loggedCatalog;
         private static readonly HashSet<string> Once = new HashSet<string>();
-        private static Type despawnType;
-        private static bool despawnTypeChecked;
 
         internal static void Log(string message) =>
             HexTrolls.Plugin.Plugin.Logger.LogInfo("[TrainersCapture] " + message);
@@ -241,15 +291,25 @@ namespace HexTrolls.Plugin.code
                         NameByCharacterId[id] = character.GetName();
                         LevelUpgradeByCharacterId[id] = Prefix + family +
                             "Form" + form + "LevelStatBonus";
+                        // Capturing the spell-free wild version yields the original
+                        // collectible card, including its friendly activated spell.
+                        CharacterData wild = FindCharacter(characters, charKey + "WildNoAbility");
+                        if (wild != null && !String.IsNullOrEmpty(wild.GetID()))
+                        {
+                            string wildId = wild.GetID();
+                            CardByCharacterId[wildId] = card;
+                            NameByCharacterId[wildId] = character.GetName();
+                            LevelUpgradeByCharacterId[wildId] = LevelUpgradeByCharacterId[id];
+                        }
                         ++found;
                     }
                 }
                 // Never capture a lookalike or an unregistered character.
-                catalogComplete = found == 39;
+                catalogComplete = found == TrainersPocketMonCatalog.AllForms.Count;
                 if (!loggedCatalog)
                 {
                     loggedCatalog = true;
-                    Log("Resolved " + found + "/39 PocketMon character-to-card pairs." +
+                    Log("Resolved " + found + "/" + TrainersPocketMonCatalog.AllForms.Count + " PocketMon character-to-card pairs." +
                         (catalogComplete ? "" : " Retrying when missing registrations become available."));
                 }
                 return CardByCharacterId.Count > 0;
@@ -303,13 +363,11 @@ namespace HexTrolls.Plugin.code
             return desc;
         }
 
-        internal static bool TryResolve(CardEffectParams args, out CaptureTarget result)
+        internal static bool TryResolve(CardEffectParams args, int threshold, out CaptureTarget result)
         {
             result = null;
-            if (args == null || !EnsureCatalog())
-                return false;
             CharacterState unit = ReadSelectedTarget(args);
-            if (unit == null || unit.GetTeamType() != Team.Type.Heroes) return false;
+            if (!IsEligibleUnit(unit, threshold)) return false;
 
             CharacterData character = unit.GetSourceCharacterData();
             if (character == null) return false;
@@ -318,10 +376,8 @@ namespace HexTrolls.Plugin.code
             if (String.IsNullOrEmpty(id) || !CardByCharacterId.TryGetValue(id, out card) || card == null)
                 return false;
 
-            int hp;
-            if (!ReadCurrentHP(unit, out hp) || hp < 1 || hp > MaxEligibleHP)
-                return false;
             result = new CaptureTarget {
+                Threshold = threshold,
                 Unit = unit,
                 Character = character,
                 Card = card,
@@ -332,20 +388,33 @@ namespace HexTrolls.Plugin.code
             return true;
         }
 
+        // Shared rule for aiming, testing and the actual capture. Preview
+        // characters are accepted for read-only tests; execution remains gated
+        // by SaveManager.PreviewMode and the live target presence check.
+        internal static bool IsEligibleUnit(CharacterState unit, int threshold)
+        {
+            if (unit == null || !unit.IsAlive || unit.IsDestroyed || unit.GetTeamType() != Team.Type.Heroes || !EnsureCatalog()) return false;
+            CharacterData source = unit.GetSourceCharacterData();
+            if (source == null || String.IsNullOrEmpty(source.GetID())) return false;
+            CardData card;
+            int hp;
+            return CardByCharacterId.TryGetValue(source.GetID(), out card) && card != null &&
+                ReadCurrentHP(unit, out hp) && hp > 0 && hp < threshold;
+        }
+
         internal static bool StillEligible(CaptureTarget target)
         {
-            if (target == null || target.Unit == null ||
-                target.Unit.GetTeamType() != Team.Type.Heroes || !StillPresent(target.Unit))
+            if (target == null || !IsEligibleUnit(target.Unit, target.Threshold) || !StillPresent(target.Unit))
                 return false;
             var source = target.Unit.GetSourceCharacterData();
             if (source == null || source.GetID() != target.Character.GetID()) return false;
             int hp;
-            return ReadCurrentHP(target.Unit, out hp) && hp > 0 && hp <= MaxEligibleHP;
+            return ReadCurrentHP(target.Unit, out hp) && hp > 0 && hp < target.Threshold;
         }
 
         // Do not capture an arbitrary occupant: use the exact drop-selected target.
         // MT2 exposes the resolved characters as CardEffectParams.targets.
-        private static CharacterState ReadSelectedTarget(CardEffectParams args)
+        internal static CharacterState ReadSelectedTarget(CardEffectParams args)
         {
             if (args == null) return null;
             if (args.targets != null)
@@ -424,45 +493,49 @@ namespace HexTrolls.Plugin.code
 
         internal static bool StillPresent(CharacterState unit)
         {
-            if (unit == null) return false;
+            if (unit == null || !unit.IsAlive || unit.IsDestroyed) return false;
             try
             {
-                foreach (var live in UnityEngine.Object.FindObjectsOfType<CharacterState>())
-                    if (object.ReferenceEquals(live, unit)) return true;
+                var room = unit.GetCurrentRoom();
+                if (room == null) return false;
+                var enemies = new List<CharacterState>();
+                room.AddCharactersToList(enemies, Team.Type.Heroes);
+                return enemies.Contains(unit);
             }
-            catch { return true; }
+            catch (Exception ex) { Warn("Could not verify live room target: " + ex); return false; }
+        }
+
+        // Match the existing native removal state construction in Wisp fusion.
+        internal static bool SetMember(object obj, string name, object value)
+        {
+            if (obj == null) return false;
+            string wanted = name.Replace("_", "");
+            for (var type = obj.GetType(); type != null; type = type.BaseType)
+            {
+                foreach (var f in type.GetFields(Flags | BindingFlags.DeclaredOnly))
+                    if (f.Name.Replace("_", "").Equals(wanted, StringComparison.OrdinalIgnoreCase) &&
+                        (value == null || f.FieldType.IsInstanceOfType(value)))
+                    { f.SetValue(obj, value); return true; }
+                foreach (var p in type.GetProperties(Flags | BindingFlags.DeclaredOnly))
+                    if (p.Name.Replace("_", "").Equals(wanted, StringComparison.OrdinalIgnoreCase) && p.CanWrite &&
+                        p.GetIndexParameters().Length == 0 && (value == null || p.PropertyType.IsInstanceOfType(value)))
+                    { p.SetValue(obj, value, null); return true; }
+            }
             return false;
         }
 
-        internal static bool HasSilentDespawn()
+        internal static CardEffectState MakeSilentDespawn()
         {
-            if (!despawnTypeChecked)
+            try
             {
-                despawnTypeChecked = true;
-                foreach (Assembly assembly in AppDomain.CurrentDomain.GetAssemblies())
-                {
-                    try
-                    {
-                        var candidate = assembly.GetType("CardEffectDespawnCharacter");
-                        if (candidate != null && typeof(CardEffectBase).IsAssignableFrom(candidate))
-                        {
-                            despawnType = candidate;
-                            break;
-                        }
-                    }
-                    catch { }
-                }
-                if (despawnType == null)
-                    Warn("Native CardEffectDespawnCharacter type not found. Capture disabled safely.");
+                var data = Activator.CreateInstance(typeof(CardEffectData), true) as CardEffectData;
+                if (data == null || !SetMember(data, "effectStateName", "CardEffectDespawnCharacter") ||
+                    !SetMember(data, "paramInt", 1)) return null;
+                var native = new CardEffectState();
+                native.Setup(data, null);
+                return native.GetCardEffect() == null ? null : native;
             }
-            return despawnType != null;
-        }
-
-        internal static CardEffectBase MakeSilentDespawn()
-        {
-            if (!HasSilentDespawn()) return null;
-            try { return Activator.CreateInstance(despawnType) as CardEffectBase; }
-            catch (Exception ex) { WarnOnce("Constructing native despawn", ex); return null; }
+            catch (Exception ex) { Warn("Cannot initialize native despawn: " + ex); return null; }
         }
 
         // SaveManager's native deck method is used directly (same signature as

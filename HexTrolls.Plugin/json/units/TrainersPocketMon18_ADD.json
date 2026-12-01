@@ -4,7 +4,7 @@
     {
       "id": "TrainersPocketMonParriotForm1Card",
       "names": {
-        "english": "Parriot"
+        "english": "040 Parriot"
       },
       "cost": 1,
       "card_type": "monster",
@@ -30,7 +30,7 @@
     {
       "id": "TrainersPocketMonChameleonForm1Card",
       "names": {
-        "english": "Chameleon"
+        "english": "041 Chameleon"
       },
       "cost": 3,
       "card_type": "monster",
@@ -56,7 +56,7 @@
     {
       "id": "TrainersPocketMonChameleonForm2Card",
       "names": {
-        "english": "Chameleon 2"
+        "english": "042 Chameleon 2"
       },
       "cost": 3,
       "card_type": "monster",
@@ -79,7 +79,7 @@
     {
       "id": "TrainersPocketMonChameleonForm3Card",
       "names": {
-        "english": "Chameleon 3"
+        "english": "043 Chameleon 3"
       },
       "cost": 3,
       "card_type": "monster",
@@ -102,7 +102,7 @@
     {
       "id": "TrainersPocketMonYetiForm1Card",
       "names": {
-        "english": "Yeti"
+        "english": "044 Notyeti"
       },
       "cost": 3,
       "card_type": "monster",
@@ -125,7 +125,7 @@
     {
       "id": "TrainersPocketMonYetiForm2Card",
       "names": {
-        "english": "Yeti 2"
+        "english": "045 Ryeti"
       },
       "cost": 3,
       "card_type": "monster",
@@ -145,7 +145,7 @@
     {
       "id": "TrainersPocketMonYetiForm3Card",
       "names": {
-        "english": "Yeti 3"
+        "english": "046 Alyeti"
       },
       "cost": 3,
       "card_type": "monster",
@@ -165,7 +165,7 @@
     {
       "id": "TrainersPocketMonForgeSnailForm1Card",
       "names": {
-        "english": "Smeltrails"
+        "english": "047 Smelt Snail"
       },
       "cost": 3,
       "card_type": "monster",
@@ -188,7 +188,7 @@
     {
       "id": "TrainersPocketMonForgeSnailForm2Card",
       "names": {
-        "english": "Tempersnail"
+        "english": "048 Temper Snail"
       },
       "cost": 3,
       "card_type": "monster",
@@ -208,7 +208,7 @@
     {
       "id": "TrainersPocketMonForgeSnailForm3Card",
       "names": {
-        "english": "Forgewhelk"
+        "english": "049 Forgewhelk"
       },
       "cost": 3,
       "card_type": "monster",
@@ -228,7 +228,7 @@
     {
       "id": "TrainersPocketMonDragonWhelpForm1Card",
       "names": {
-        "english": "Dragon Whelp"
+        "english": "050 Dragon Whelp"
       },
       "cost": 3,
       "card_type": "monster",
@@ -251,7 +251,7 @@
     {
       "id": "TrainersPocketMonDragonFireForm1Card",
       "names": {
-        "english": "DragonFire"
+        "english": "051 Cindarus"
       },
       "cost": 3,
       "card_type": "monster",
@@ -274,7 +274,7 @@
     {
       "id": "TrainersPocketMonDragonIceForm1Card",
       "names": {
-        "english": "DragonIce"
+        "english": "052 Cryomight"
       },
       "cost": 3,
       "card_type": "monster",
@@ -297,7 +297,7 @@
     {
       "id": "TrainersPocketMonDragonElectricForm1Card",
       "names": {
-        "english": "DragonElectric"
+        "english": "053 Ryujin"
       },
       "cost": 3,
       "card_type": "monster",
@@ -320,7 +320,7 @@
     {
       "id": "TrainersPocketMonDragonWaterForm1Card",
       "names": {
-        "english": "DragonWater"
+        "english": "054 Aquarion"
       },
       "cost": 3,
       "card_type": "monster",
@@ -343,7 +343,7 @@
     {
       "id": "TrainersPocketMonDragonPlantForm1Card",
       "names": {
-        "english": "DragonPlant"
+        "english": "055 DragonPlant"
       },
       "cost": 3,
       "card_type": "monster",
@@ -366,7 +366,7 @@
     {
       "id": "TrainersPocketMonDragonShadowForm1Card",
       "names": {
-        "english": "DragonShadow"
+        "english": "056 Fellfnir"
       },
       "cost": 3,
       "card_type": "monster",
@@ -389,7 +389,7 @@
     {
       "id": "TrainersPocketMonDragonLightForm1Card",
       "names": {
-        "english": "DragonLight"
+        "english": "057 Lumicia"
       },
       "cost": 3,
       "card_type": "monster",
@@ -702,7 +702,7 @@
     {
       "id": "TrainersPocketMonParriotForm1Character",
       "names": {
-        "english": "Parriot"
+        "english": "040 Parriot"
       },
       "character_art": "@TrainersPocketMonParriotForm1CharacterArt",
       "size": 1,
@@ -733,10 +733,10 @@
     {
       "id": "TrainersPocketMonChameleonForm1Character",
       "names": {
-        "english": "Chameleon"
+        "english": "041 Chameleon"
       },
       "character_art": "@TrainersPocketMonChameleonForm1CharacterArt",
-      "size": 3,
+      "size": 2,
       "health": 4,
       "attack_damage": 5,
       "can_attack": true,
@@ -746,12 +746,12 @@
           "count": 1
         },
         {
-          "status": "stealth",
-          "count": 3
-        },
-        {
           "status": "@trainer_damage_electric",
           "count": 1
+        },
+        {
+          "status": "stealth",
+          "count": 3
         }
       ],
       "triggers": [
@@ -768,7 +768,7 @@
     {
       "id": "TrainersPocketMonChameleonForm2Character",
       "names": {
-        "english": "Chameleon 2"
+        "english": "042 Chameleon 2"
       },
       "character_art": "@TrainersPocketMonChameleonForm2CharacterArt",
       "size": 3,
@@ -781,12 +781,12 @@
           "count": 1
         },
         {
-          "status": "stealth",
-          "count": 4
-        },
-        {
           "status": "@trainer_damage_electric",
           "count": 1
+        },
+        {
+          "status": "stealth",
+          "count": 4
         }
       ],
       "triggers": [
@@ -803,7 +803,7 @@
     {
       "id": "TrainersPocketMonChameleonForm3Character",
       "names": {
-        "english": "Chameleon 3"
+        "english": "043 Chameleon 3"
       },
       "character_art": "@TrainersPocketMonChameleonForm3CharacterArt",
       "size": 3,
@@ -816,12 +816,12 @@
           "count": 1
         },
         {
-          "status": "stealth",
-          "count": 4
-        },
-        {
           "status": "@trainer_damage_electric",
           "count": 1
+        },
+        {
+          "status": "stealth",
+          "count": 4
         }
       ],
       "triggers": [
@@ -839,10 +839,10 @@
     {
       "id": "TrainersPocketMonYetiForm1Character",
       "names": {
-        "english": "Yeti"
+        "english": "044 Notyeti"
       },
       "character_art": "@TrainersPocketMonYetiForm1CharacterArt",
-      "size": 3,
+      "size": 2,
       "health": 6,
       "attack_damage": 6,
       "can_attack": true,
@@ -869,7 +869,7 @@
     {
       "id": "TrainersPocketMonYetiForm2Character",
       "names": {
-        "english": "Yeti 2"
+        "english": "045 Ryeti"
       },
       "character_art": "@TrainersPocketMonYetiForm2CharacterArt",
       "size": 3,
@@ -899,7 +899,7 @@
     {
       "id": "TrainersPocketMonYetiForm3Character",
       "names": {
-        "english": "Yeti 3"
+        "english": "046 Alyeti"
       },
       "character_art": "@TrainersPocketMonYetiForm3CharacterArt",
       "size": 3,
@@ -929,10 +929,10 @@
     {
       "id": "TrainersPocketMonForgeSnailForm1Character",
       "names": {
-        "english": "Smeltrails"
+        "english": "047 Smelt Snail"
       },
       "character_art": "@TrainersPocketMonForgeSnailForm1CharacterArt",
-      "size": 3,
+      "size": 2,
       "health": 5,
       "attack_damage": 3,
       "can_attack": true,
@@ -961,7 +961,7 @@
     {
       "id": "TrainersPocketMonForgeSnailForm2Character",
       "names": {
-        "english": "Tempersnail"
+        "english": "048 Temper Snail"
       },
       "character_art": "@TrainersPocketMonForgeSnailForm2CharacterArt",
       "size": 3,
@@ -993,7 +993,7 @@
     {
       "id": "TrainersPocketMonForgeSnailForm3Character",
       "names": {
-        "english": "Forgewhelk"
+        "english": "049 Forgewhelk"
       },
       "character_art": "@TrainersPocketMonForgeSnailForm3CharacterArt",
       "size": 3,
@@ -1025,7 +1025,7 @@
     {
       "id": "TrainersPocketMonDragonWhelpForm1Character",
       "names": {
-        "english": "Dragon Whelp"
+        "english": "050 Dragon Whelp"
       },
       "character_art": "@TrainersPocketMonDragonWhelpForm1CharacterArt",
       "size": 3,
@@ -1055,7 +1055,7 @@
     {
       "id": "TrainersPocketMonDragonFireForm1Character",
       "names": {
-        "english": "DragonFire"
+        "english": "051 Cindarus"
       },
       "character_art": "@TrainersPocketMonDragonFireForm1CharacterArt",
       "size": 3,
@@ -1086,7 +1086,7 @@
     {
       "id": "TrainersPocketMonDragonIceForm1Character",
       "names": {
-        "english": "DragonIce"
+        "english": "052 Cryomight"
       },
       "character_art": "@TrainersPocketMonDragonIceForm1CharacterArt",
       "size": 3,
@@ -1099,12 +1099,12 @@
           "count": 1
         },
         {
-          "status": "armor",
-          "count": 15
-        },
-        {
           "status": "@trainer_damage_ice",
           "count": 1
+        },
+        {
+          "status": "armor",
+          "count": 15
         }
       ],
       "triggers": [
@@ -1121,7 +1121,7 @@
     {
       "id": "TrainersPocketMonDragonElectricForm1Character",
       "names": {
-        "english": "DragonElectric"
+        "english": "053 Ryujin"
       },
       "character_art": "@TrainersPocketMonDragonElectricForm1CharacterArt",
       "size": 3,
@@ -1134,11 +1134,11 @@
           "count": 1
         },
         {
-          "status": "ambush",
+          "status": "@trainer_damage_electric",
           "count": 1
         },
         {
-          "status": "@trainer_damage_electric",
+          "status": "ambush",
           "count": 1
         }
       ],
@@ -1156,7 +1156,7 @@
     {
       "id": "TrainersPocketMonDragonWaterForm1Character",
       "names": {
-        "english": "DragonWater"
+        "english": "054 Aquarion"
       },
       "character_art": "@TrainersPocketMonDragonWaterForm1CharacterArt",
       "size": 3,
@@ -1187,7 +1187,7 @@
     {
       "id": "TrainersPocketMonDragonPlantForm1Character",
       "names": {
-        "english": "DragonPlant"
+        "english": "055 DragonPlant"
       },
       "character_art": "@TrainersPocketMonDragonPlantForm1CharacterArt",
       "size": 3,
@@ -1200,12 +1200,12 @@
           "count": 1
         },
         {
-          "status": "spikes",
-          "count": 15
-        },
-        {
           "status": "@trainer_damage_plant",
           "count": 1
+        },
+        {
+          "status": "spikes",
+          "count": 15
         }
       ],
       "triggers": [
@@ -1222,7 +1222,7 @@
     {
       "id": "TrainersPocketMonDragonShadowForm1Character",
       "names": {
-        "english": "DragonShadow"
+        "english": "056 Fellfnir"
       },
       "character_art": "@TrainersPocketMonDragonShadowForm1CharacterArt",
       "size": 3,
@@ -1235,11 +1235,11 @@
           "count": 1
         },
         {
-          "status": "stealth",
+          "status": "@trainer_damage_shadow",
           "count": 1
         },
         {
-          "status": "@trainer_damage_shadow",
+          "status": "stealth",
           "count": 1
         }
       ],
@@ -1257,7 +1257,7 @@
     {
       "id": "TrainersPocketMonDragonLightForm1Character",
       "names": {
-        "english": "DragonLight"
+        "english": "057 Lumicia"
       },
       "character_art": "@TrainersPocketMonDragonLightForm1CharacterArt",
       "size": 1,
@@ -1284,6 +1284,517 @@
         "@TrainersPocketMon"
       ],
       "ability": "@TrainersPocketMonDragonLightForm1FlightAbility"
+    },
+    {
+      "id": "TrainersPocketMonParriotForm1CharacterWildNoAbility",
+      "names": {
+        "english": "040 Parriot"
+      },
+      "character_art": "@TrainersPocketMonParriotForm1CharacterArt",
+      "size": 1,
+      "health": 1,
+      "attack_damage": 1,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_normal",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_normal",
+          "count": 1
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonParriotForm1ReconcileSpawn",
+        "@TrainersPocketMonParriotForm1EarnEXP",
+        "@TrainersPocketMonParriotForm1ReconcileCelebrate",
+        "@TrainersPocketMonParriotForm1RestoreElementSpawn"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "hide_in_logbook": true,
+      "prevent_abilities_from_equipment": true
+    },
+    {
+      "id": "TrainersPocketMonChameleonForm1CharacterWildNoAbility",
+      "names": {
+        "english": "041 Chameleon"
+      },
+      "character_art": "@TrainersPocketMonChameleonForm1CharacterArt",
+      "size": 2,
+      "health": 4,
+      "attack_damage": 5,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_electric",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_electric",
+          "count": 1
+        },
+        {
+          "status": "stealth",
+          "count": 3
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonChameleonForm1ReconcileSpawn",
+        "@TrainersPocketMonChameleonForm1EarnEXP",
+        "@TrainersPocketMonChameleonForm1ReconcileCelebrate",
+        "@TrainersPocketMonChameleonForm1ResolveCharge"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "hide_in_logbook": true,
+      "prevent_abilities_from_equipment": true
+    },
+    {
+      "id": "TrainersPocketMonChameleonForm2CharacterWildNoAbility",
+      "names": {
+        "english": "042 Chameleon 2"
+      },
+      "character_art": "@TrainersPocketMonChameleonForm2CharacterArt",
+      "size": 3,
+      "health": 6,
+      "attack_damage": 7,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_electric",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_electric",
+          "count": 1
+        },
+        {
+          "status": "stealth",
+          "count": 4
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonChameleonForm2ReconcileSpawn",
+        "@TrainersPocketMonChameleonForm2EarnEXP",
+        "@TrainersPocketMonChameleonForm2ReconcileCelebrate",
+        "@TrainersPocketMonChameleonForm2ResolveCharge"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "hide_in_logbook": true,
+      "prevent_abilities_from_equipment": true
+    },
+    {
+      "id": "TrainersPocketMonChameleonForm3CharacterWildNoAbility",
+      "names": {
+        "english": "043 Chameleon 3"
+      },
+      "character_art": "@TrainersPocketMonChameleonForm3CharacterArt",
+      "size": 3,
+      "health": 8,
+      "attack_damage": 9,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_electric",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_electric",
+          "count": 1
+        },
+        {
+          "status": "stealth",
+          "count": 4
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonChameleonForm3ReconcileSpawn",
+        "@TrainersPocketMonChameleonForm3EarnEXP",
+        "@TrainersPocketMonChameleonForm3ReconcileCelebrate",
+        "@TrainersPocketMonChameleonForm3ResolveCharge",
+        "@TrainersPocketMonChameleonForm3Extinguish"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "hide_in_logbook": true,
+      "prevent_abilities_from_equipment": true
+    },
+    {
+      "id": "TrainersPocketMonForgeSnailForm1CharacterWildNoAbility",
+      "names": {
+        "english": "047 Smelt Snail"
+      },
+      "character_art": "@TrainersPocketMonForgeSnailForm1CharacterArt",
+      "size": 2,
+      "health": 5,
+      "attack_damage": 3,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_fire",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_fire",
+          "count": 1
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonForgeSnailForm1ReconcileSpawn",
+        "@TrainersPocketMonForgeSnailForm1EarnEXP",
+        "@TrainersPocketMonForgeSnailForm1ReconcileCelebrate",
+        "@TrainersPocketMonForgeSnailForm1Resolve",
+        "@TrainersPocketMonForgeSnailForm1Shift"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "hide_in_logbook": true,
+      "prevent_abilities_from_equipment": true
+    },
+    {
+      "id": "TrainersPocketMonForgeSnailForm2CharacterWildNoAbility",
+      "names": {
+        "english": "048 Temper Snail"
+      },
+      "character_art": "@TrainersPocketMonForgeSnailForm2CharacterArt",
+      "size": 3,
+      "health": 7,
+      "attack_damage": 5,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_fire",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_fire",
+          "count": 1
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonForgeSnailForm2ReconcileSpawn",
+        "@TrainersPocketMonForgeSnailForm2EarnEXP",
+        "@TrainersPocketMonForgeSnailForm2ReconcileCelebrate",
+        "@TrainersPocketMonForgeSnailForm2Resolve",
+        "@TrainersPocketMonForgeSnailForm2Shift"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "hide_in_logbook": true,
+      "prevent_abilities_from_equipment": true
+    },
+    {
+      "id": "TrainersPocketMonForgeSnailForm3CharacterWildNoAbility",
+      "names": {
+        "english": "049 Forgewhelk"
+      },
+      "character_art": "@TrainersPocketMonForgeSnailForm3CharacterArt",
+      "size": 3,
+      "health": 9,
+      "attack_damage": 7,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_fire",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_fire",
+          "count": 1
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonForgeSnailForm3ReconcileSpawn",
+        "@TrainersPocketMonForgeSnailForm3EarnEXP",
+        "@TrainersPocketMonForgeSnailForm3ReconcileCelebrate",
+        "@TrainersPocketMonForgeSnailForm3Resolve",
+        "@TrainersPocketMonForgeSnailForm3Shift"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "hide_in_logbook": true,
+      "prevent_abilities_from_equipment": true
+    },
+    {
+      "id": "TrainersPocketMonDragonWhelpForm1CharacterWildNoAbility",
+      "names": {
+        "english": "050 Dragon Whelp"
+      },
+      "character_art": "@TrainersPocketMonDragonWhelpForm1CharacterArt",
+      "size": 3,
+      "health": 5,
+      "attack_damage": 5,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_normal",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_normal",
+          "count": 1
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonDragonWhelpForm1ReconcileSpawn",
+        "@TrainersPocketMonDragonWhelpForm1EarnEXP",
+        "@TrainersPocketMonDragonWhelpForm1ReconcileCelebrate"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "hide_in_logbook": true,
+      "prevent_abilities_from_equipment": true
+    },
+    {
+      "id": "TrainersPocketMonDragonFireForm1CharacterWildNoAbility",
+      "names": {
+        "english": "051 Cindarus"
+      },
+      "character_art": "@TrainersPocketMonDragonFireForm1CharacterArt",
+      "size": 3,
+      "health": 5,
+      "attack_damage": 7,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_fire",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_fire",
+          "count": 1
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonDragonFireForm1ReconcileSpawn",
+        "@TrainersPocketMonDragonFireForm1EarnEXP",
+        "@TrainersPocketMonDragonFireForm1ReconcileCelebrate",
+        "@TrainersPocketMonDragonFireForm1EntrySummon"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "hide_in_logbook": true,
+      "prevent_abilities_from_equipment": true
+    },
+    {
+      "id": "TrainersPocketMonDragonIceForm1CharacterWildNoAbility",
+      "names": {
+        "english": "052 Cryomight"
+      },
+      "character_art": "@TrainersPocketMonDragonIceForm1CharacterArt",
+      "size": 3,
+      "health": 5,
+      "attack_damage": 5,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_ice",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_ice",
+          "count": 1
+        },
+        {
+          "status": "armor",
+          "count": 15
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonDragonIceForm1ReconcileSpawn",
+        "@TrainersPocketMonDragonIceForm1EarnEXP",
+        "@TrainersPocketMonDragonIceForm1ReconcileCelebrate",
+        "@TrainersPocketMonDragonIceForm1EntrySummon"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "hide_in_logbook": true,
+      "prevent_abilities_from_equipment": true
+    },
+    {
+      "id": "TrainersPocketMonDragonElectricForm1CharacterWildNoAbility",
+      "names": {
+        "english": "053 Ryujin"
+      },
+      "character_art": "@TrainersPocketMonDragonElectricForm1CharacterArt",
+      "size": 3,
+      "health": 5,
+      "attack_damage": 5,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_electric",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_electric",
+          "count": 1
+        },
+        {
+          "status": "ambush",
+          "count": 1
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonDragonElectricForm1ReconcileSpawn",
+        "@TrainersPocketMonDragonElectricForm1EarnEXP",
+        "@TrainersPocketMonDragonElectricForm1ReconcileCelebrate",
+        "@TrainersPocketMonDragonElectricForm1EntrySummon"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "hide_in_logbook": true,
+      "prevent_abilities_from_equipment": true
+    },
+    {
+      "id": "TrainersPocketMonDragonWaterForm1CharacterWildNoAbility",
+      "names": {
+        "english": "054 Aquarion"
+      },
+      "character_art": "@TrainersPocketMonDragonWaterForm1CharacterArt",
+      "size": 3,
+      "health": 7,
+      "attack_damage": 5,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_water",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_water",
+          "count": 1
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonDragonWaterForm1ReconcileSpawn",
+        "@TrainersPocketMonDragonWaterForm1EarnEXP",
+        "@TrainersPocketMonDragonWaterForm1ReconcileCelebrate",
+        "@TrainersPocketMonDragonWaterForm1EntrySummon"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "hide_in_logbook": true,
+      "prevent_abilities_from_equipment": true
+    },
+    {
+      "id": "TrainersPocketMonDragonPlantForm1CharacterWildNoAbility",
+      "names": {
+        "english": "055 DragonPlant"
+      },
+      "character_art": "@TrainersPocketMonDragonPlantForm1CharacterArt",
+      "size": 3,
+      "health": 5,
+      "attack_damage": 5,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_plant",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_plant",
+          "count": 1
+        },
+        {
+          "status": "spikes",
+          "count": 15
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonDragonPlantForm1ReconcileSpawn",
+        "@TrainersPocketMonDragonPlantForm1EarnEXP",
+        "@TrainersPocketMonDragonPlantForm1ReconcileCelebrate",
+        "@TrainersPocketMonDragonPlantForm1EntrySummon"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "hide_in_logbook": true,
+      "prevent_abilities_from_equipment": true
+    },
+    {
+      "id": "TrainersPocketMonDragonShadowForm1CharacterWildNoAbility",
+      "names": {
+        "english": "056 Fellfnir"
+      },
+      "character_art": "@TrainersPocketMonDragonShadowForm1CharacterArt",
+      "size": 3,
+      "health": 5,
+      "attack_damage": 5,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_shadow",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_shadow",
+          "count": 1
+        },
+        {
+          "status": "stealth",
+          "count": 1
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonDragonShadowForm1ReconcileSpawn",
+        "@TrainersPocketMonDragonShadowForm1EarnEXP",
+        "@TrainersPocketMonDragonShadowForm1ReconcileCelebrate",
+        "@TrainersPocketMonDragonShadowForm1EntrySummon"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "hide_in_logbook": true,
+      "prevent_abilities_from_equipment": true
+    },
+    {
+      "id": "TrainersPocketMonDragonLightForm1CharacterWildNoAbility",
+      "names": {
+        "english": "057 Lumicia"
+      },
+      "character_art": "@TrainersPocketMonDragonLightForm1CharacterArt",
+      "size": 1,
+      "health": 5,
+      "attack_damage": 5,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_light",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_light",
+          "count": 1
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonDragonLightForm1ReconcileSpawn",
+        "@TrainersPocketMonDragonLightForm1EarnEXP",
+        "@TrainersPocketMonDragonLightForm1ReconcileCelebrate",
+        "@TrainersPocketMonDragonLightForm1EntrySummon"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "hide_in_logbook": true,
+      "prevent_abilities_from_equipment": true
     }
   ],
   "character_triggers": [
@@ -2619,7 +3130,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonParriotForm1Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_NormalBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_ParriotForm1CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2628,7 +3159,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonParriotForm1Sprite"
+          "sprite": "@TrainersAnim_Parriot_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Parriot_F1_Idle1",
+                "@TrainersAnim_Parriot_F1_Idle2",
+                "@TrainersAnim_Parriot_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Parriot_F1_Attack1",
+                "@TrainersAnim_Parriot_F1_Attack2",
+                "@TrainersAnim_Parriot_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Parriot_F1_Hurt1",
+                "@TrainersAnim_Parriot_F1_Hurt2",
+                "@TrainersAnim_Parriot_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.625,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.671,
+              "y": 3.671,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2637,7 +3212,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonChameleonForm1Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersApprovedStormShrublandNoRocks",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_ChameleonForm1CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2646,7 +3241,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonChameleonForm1Sprite"
+          "sprite": "@TrainersAnim_Chameleon_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Chameleon_F1_Idle1",
+                "@TrainersAnim_Chameleon_F1_Idle2",
+                "@TrainersAnim_Chameleon_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Chameleon_F1_Attack1",
+                "@TrainersAnim_Chameleon_F1_Attack2",
+                "@TrainersAnim_Chameleon_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Chameleon_F1_Hurt1",
+                "@TrainersAnim_Chameleon_F1_Hurt2",
+                "@TrainersAnim_Chameleon_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.077,
+              "z": 0
+            },
+            "scale": {
+              "x": 4.118,
+              "y": 4.118,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2655,7 +3294,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonChameleonForm2Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersApprovedStormShrublandNoRocks",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_ChameleonForm2CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2664,7 +3323,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonChameleonForm2Sprite"
+          "sprite": "@TrainersAnim_Chameleon_F2_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Chameleon_F2_Idle1",
+                "@TrainersAnim_Chameleon_F2_Idle2",
+                "@TrainersAnim_Chameleon_F2_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Chameleon_F2_Attack1",
+                "@TrainersAnim_Chameleon_F2_Attack2",
+                "@TrainersAnim_Chameleon_F2_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Chameleon_F2_Hurt1",
+                "@TrainersAnim_Chameleon_F2_Hurt2",
+                "@TrainersAnim_Chameleon_F2_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.015,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.889,
+              "y": 3.889,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2673,7 +3376,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonChameleonForm3Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersApprovedStormShrublandNoRocks",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_ChameleonForm3CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2682,7 +3405,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonChameleonForm3Sprite"
+          "sprite": "@TrainersAnim_Chameleon_F3_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Chameleon_F3_Idle1",
+                "@TrainersAnim_Chameleon_F3_Idle2",
+                "@TrainersAnim_Chameleon_F3_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Chameleon_F3_Attack1",
+                "@TrainersAnim_Chameleon_F3_Attack2",
+                "@TrainersAnim_Chameleon_F3_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Chameleon_F3_Hurt1",
+                "@TrainersAnim_Chameleon_F3_Hurt2",
+                "@TrainersAnim_Chameleon_F3_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.84,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.565,
+              "y": 3.565,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2691,7 +3458,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonYetiForm1Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_IceBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_YetiForm1CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2700,7 +3487,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonYetiForm1Sprite"
+          "sprite": "@TrainersAnim_Yeti_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Yeti_F1_Idle1",
+                "@TrainersAnim_Yeti_F1_Idle2",
+                "@TrainersAnim_Yeti_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Yeti_F1_Attack1",
+                "@TrainersAnim_Yeti_F1_Attack2",
+                "@TrainersAnim_Yeti_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Yeti_F1_Hurt1",
+                "@TrainersAnim_Yeti_F1_Hurt2",
+                "@TrainersAnim_Yeti_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.865,
+              "z": 0
+            },
+            "scale": {
+              "x": 2.96,
+              "y": 2.96,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2709,7 +3540,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonYetiForm2Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_IceBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_YetiForm2CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2718,7 +3569,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonYetiForm2Sprite"
+          "sprite": "@TrainersAnim_Yeti_F2_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Yeti_F2_Idle1",
+                "@TrainersAnim_Yeti_F2_Idle2",
+                "@TrainersAnim_Yeti_F2_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Yeti_F2_Attack1",
+                "@TrainersAnim_Yeti_F2_Attack2",
+                "@TrainersAnim_Yeti_F2_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Yeti_F2_Hurt1",
+                "@TrainersAnim_Yeti_F2_Hurt2",
+                "@TrainersAnim_Yeti_F2_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.422,
+              "z": 0
+            },
+            "scale": {
+              "x": 4.067,
+              "y": 4.067,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2727,7 +3622,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonYetiForm3Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_IceBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_YetiForm3CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2736,7 +3651,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonYetiForm3Sprite"
+          "sprite": "@TrainersAnim_Yeti_F3_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_Yeti_F3_Idle1",
+                "@TrainersAnim_Yeti_F3_Idle2",
+                "@TrainersAnim_Yeti_F3_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_Yeti_F3_Attack1",
+                "@TrainersAnim_Yeti_F3_Attack2",
+                "@TrainersAnim_Yeti_F3_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_Yeti_F3_Hurt1",
+                "@TrainersAnim_Yeti_F3_Hurt2",
+                "@TrainersAnim_Yeti_F3_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.82,
+              "z": 0
+            },
+            "scale": {
+              "x": 4.8,
+              "y": 4.8,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2745,7 +3704,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonForgeSnailForm1Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_FireBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim50_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_ForgeSnailForm1CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2754,7 +3733,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonForgeSnailForm1Sprite"
+          "sprite": "@TrainersAnim_ForgeSnail_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_ForgeSnail_F1_Idle1",
+                "@TrainersAnim_ForgeSnail_F1_Idle2",
+                "@TrainersAnim_ForgeSnail_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_ForgeSnail_F1_Attack1",
+                "@TrainersAnim_ForgeSnail_F1_Attack2",
+                "@TrainersAnim_ForgeSnail_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_ForgeSnail_F1_Hurt1",
+                "@TrainersAnim_ForgeSnail_F1_Hurt2",
+                "@TrainersAnim_ForgeSnail_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.895,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.563,
+              "y": 3.563,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2763,7 +3786,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonForgeSnailForm2Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_FireBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim50_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_ForgeSnailForm2CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2772,7 +3815,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonForgeSnailForm2Sprite"
+          "sprite": "@TrainersAnim_ForgeSnail_F2_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_ForgeSnail_F2_Idle1",
+                "@TrainersAnim_ForgeSnail_F2_Idle2",
+                "@TrainersAnim_ForgeSnail_F2_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_ForgeSnail_F2_Attack1",
+                "@TrainersAnim_ForgeSnail_F2_Attack2",
+                "@TrainersAnim_ForgeSnail_F2_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_ForgeSnail_F2_Hurt1",
+                "@TrainersAnim_ForgeSnail_F2_Hurt2",
+                "@TrainersAnim_ForgeSnail_F2_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.134,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.816,
+              "y": 3.816,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2781,7 +3868,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonForgeSnailForm3Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_FireBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim50_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_ForgeSnailForm3CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2790,7 +3897,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonForgeSnailForm3Sprite"
+          "sprite": "@TrainersAnim_ForgeSnail_F3_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_ForgeSnail_F3_Idle1",
+                "@TrainersAnim_ForgeSnail_F3_Idle2",
+                "@TrainersAnim_ForgeSnail_F3_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_ForgeSnail_F3_Attack1",
+                "@TrainersAnim_ForgeSnail_F3_Attack2",
+                "@TrainersAnim_ForgeSnail_F3_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_ForgeSnail_F3_Hurt1",
+                "@TrainersAnim_ForgeSnail_F3_Hurt2",
+                "@TrainersAnim_ForgeSnail_F3_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.224,
+              "z": 0
+            },
+            "scale": {
+              "x": 4.051,
+              "y": 4.051,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2799,7 +3950,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonDragonWhelpForm1Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_NormalBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_DragonWhelpForm1CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2808,7 +3979,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonDragonWhelpForm1Sprite"
+          "sprite": "@TrainersAnim_DragonWhelp_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_DragonWhelp_F1_Idle1",
+                "@TrainersAnim_DragonWhelp_F1_Idle2",
+                "@TrainersAnim_DragonWhelp_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_DragonWhelp_F1_Attack1",
+                "@TrainersAnim_DragonWhelp_F1_Attack2",
+                "@TrainersAnim_DragonWhelp_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_DragonWhelp_F1_Hurt1",
+                "@TrainersAnim_DragonWhelp_F1_Hurt2",
+                "@TrainersAnim_DragonWhelp_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.212,
+              "z": 0
+            },
+            "scale": {
+              "x": 3.7,
+              "y": 3.7,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2817,7 +4032,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonDragonFireForm1Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_FireBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim50_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_DragonFireForm1CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2826,7 +4061,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonDragonFireForm1Sprite"
+          "sprite": "@TrainersAnim_DragonFire_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_DragonFire_F1_Idle1",
+                "@TrainersAnim_DragonFire_F1_Idle2",
+                "@TrainersAnim_DragonFire_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_DragonFire_F1_Attack1",
+                "@TrainersAnim_DragonFire_F1_Attack2",
+                "@TrainersAnim_DragonFire_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_DragonFire_F1_Hurt1",
+                "@TrainersAnim_DragonFire_F1_Hurt2",
+                "@TrainersAnim_DragonFire_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.375,
+              "z": 0
+            },
+            "scale": {
+              "x": 4.721,
+              "y": 4.721,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2835,7 +4114,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonDragonIceForm1Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_IceBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_DragonIceForm1CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2844,7 +4143,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonDragonIceForm1Sprite"
+          "sprite": "@TrainersAnim_DragonIce_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_DragonIce_F1_Idle1",
+                "@TrainersAnim_DragonIce_F1_Idle2",
+                "@TrainersAnim_DragonIce_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_DragonIce_F1_Attack1",
+                "@TrainersAnim_DragonIce_F1_Attack2",
+                "@TrainersAnim_DragonIce_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_DragonIce_F1_Hurt1",
+                "@TrainersAnim_DragonIce_F1_Hurt2",
+                "@TrainersAnim_DragonIce_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.391,
+              "z": 0
+            },
+            "scale": {
+              "x": 5.097,
+              "y": 5.097,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2853,7 +4196,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonDragonElectricForm1Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersApprovedStormShrublandNoRocks",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersApprovedStorm_DragonElectric_Form1_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2862,7 +4225,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonDragonElectricForm1Sprite"
+          "sprite": "@TrainersAnim_DragonElectric_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_DragonElectric_F1_Idle1",
+                "@TrainersAnim_DragonElectric_F1_Idle2",
+                "@TrainersAnim_DragonElectric_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_DragonElectric_F1_Attack1",
+                "@TrainersAnim_DragonElectric_F1_Attack2",
+                "@TrainersAnim_DragonElectric_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_DragonElectric_F1_Hurt1",
+                "@TrainersAnim_DragonElectric_F1_Hurt2",
+                "@TrainersAnim_DragonElectric_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.399,
+              "z": 0
+            },
+            "scale": {
+              "x": 4.966,
+              "y": 4.966,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2871,7 +4278,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonDragonWaterForm1Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_WaterBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_DragonWaterForm1CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2880,7 +4307,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonDragonWaterForm1Sprite"
+          "sprite": "@TrainersAnim_DragonWater_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_DragonWater_F1_Idle1",
+                "@TrainersAnim_DragonWater_F1_Idle2",
+                "@TrainersAnim_DragonWater_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_DragonWater_F1_Attack1",
+                "@TrainersAnim_DragonWater_F1_Attack2",
+                "@TrainersAnim_DragonWater_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_DragonWater_F1_Hurt1",
+                "@TrainersAnim_DragonWater_F1_Hurt2",
+                "@TrainersAnim_DragonWater_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.244,
+              "z": 0
+            },
+            "scale": {
+              "x": 5.075,
+              "y": 5.075,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2892,11 +4363,17 @@
           "shader": "Shiny Shoe/CardEffects Non-Additive",
           "base_layer": {
             "type": "texture",
-            "texture": "@TrainersDragonPlantForestBackground",
+            "texture": "@TrainersVampirantForestBackground",
             "additive": false,
             "stretch": true
           },
           "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_2",
+              "additive": false,
+              "stretch": true
+            },
             {
               "type": "texture",
               "texture": "@TrainersDragonPlantForm1Centered",
@@ -2928,7 +4405,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonDragonPlantForm1Sprite"
+          "sprite": "@TrainersAnim_DragonPlant_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_DragonPlant_F1_Idle1",
+                "@TrainersAnim_DragonPlant_F1_Idle2",
+                "@TrainersAnim_DragonPlant_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_DragonPlant_F1_Attack1",
+                "@TrainersAnim_DragonPlant_F1_Attack2",
+                "@TrainersAnim_DragonPlant_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_DragonPlant_F1_Hurt1",
+                "@TrainersAnim_DragonPlant_F1_Hurt2",
+                "@TrainersAnim_DragonPlant_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.041,
+              "z": 0
+            },
+            "scale": {
+              "x": 4.881,
+              "y": 4.881,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2937,7 +4458,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonDragonShadowForm1Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_ShadowBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_DragonShadowForm1CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2946,7 +4487,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonDragonShadowForm1Sprite"
+          "sprite": "@TrainersAnim_DragonShadow_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_DragonShadow_F1_Idle1",
+                "@TrainersAnim_DragonShadow_F1_Idle2",
+                "@TrainersAnim_DragonShadow_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_DragonShadow_F1_Attack1",
+                "@TrainersAnim_DragonShadow_F1_Attack2",
+                "@TrainersAnim_DragonShadow_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_DragonShadow_F1_Hurt1",
+                "@TrainersAnim_DragonShadow_F1_Hurt2",
+                "@TrainersAnim_DragonShadow_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.254,
+              "z": 0
+            },
+            "scale": {
+              "x": 4.84,
+              "y": 4.84,
+              "z": 1
+            }
+          }
         }
       }
     },
@@ -2955,7 +4540,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersPocketMonDragonLightForm1Sprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_LightBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_2",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_DragonLightForm1CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -2964,7 +4569,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersPocketMonDragonLightForm1Sprite"
+          "sprite": "@TrainersAnim_DragonLight_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_DragonLight_F1_Idle1",
+                "@TrainersAnim_DragonLight_F1_Idle2",
+                "@TrainersAnim_DragonLight_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_DragonLight_F1_Attack1",
+                "@TrainersAnim_DragonLight_F1_Attack2",
+                "@TrainersAnim_DragonLight_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_DragonLight_F1_Hurt1",
+                "@TrainersAnim_DragonLight_F1_Hurt2",
+                "@TrainersAnim_DragonLight_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 1.257,
+              "z": 0
+            },
+            "scale": {
+              "x": 4.8,
+              "y": 4.8,
+              "z": 1
+            }
+          }
         }
       }
     }
@@ -3053,6 +4702,730 @@
     {
       "id": "TrainersDragonPlantForm1Centered",
       "path": "textures/card_art/TrainersDragonPlantForm1Centered.png"
+    },
+    {
+      "id": "TrainersAnim_Parriot_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_Parriot_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_Parriot_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_Parriot_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_Parriot_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_Parriot_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_Parriot_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_Parriot_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_Parriot_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_Parriot_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_Parriot_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_Parriot_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_Parriot_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_Parriot_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_Parriot_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_Parriot_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_Parriot_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_Parriot_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F2_Idle1",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F2_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F2_Idle2",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F2_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F2_Idle3",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F2_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F2_Attack1",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F2_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F2_Attack2",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F2_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F2_Attack3",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F2_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F2_Hurt1",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F2_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F2_Hurt2",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F2_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F2_Hurt3",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F2_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F3_Idle1",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F3_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F3_Idle2",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F3_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F3_Idle3",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F3_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F3_Attack1",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F3_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F3_Attack2",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F3_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F3_Attack3",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F3_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F3_Hurt1",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F3_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F3_Hurt2",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F3_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_Chameleon_F3_Hurt3",
+      "path": "textures/character_art/TrainersAnim_Chameleon_F3_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_Yeti_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_Yeti_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_Yeti_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_Yeti_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_Yeti_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_Yeti_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_Yeti_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_Yeti_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_Yeti_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F2_Idle1",
+      "path": "textures/character_art/TrainersAnim_Yeti_F2_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F2_Idle2",
+      "path": "textures/character_art/TrainersAnim_Yeti_F2_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F2_Idle3",
+      "path": "textures/character_art/TrainersAnim_Yeti_F2_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F2_Attack1",
+      "path": "textures/character_art/TrainersAnim_Yeti_F2_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F2_Attack2",
+      "path": "textures/character_art/TrainersAnim_Yeti_F2_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F2_Attack3",
+      "path": "textures/character_art/TrainersAnim_Yeti_F2_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F2_Hurt1",
+      "path": "textures/character_art/TrainersAnim_Yeti_F2_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F2_Hurt2",
+      "path": "textures/character_art/TrainersAnim_Yeti_F2_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F2_Hurt3",
+      "path": "textures/character_art/TrainersAnim_Yeti_F2_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F3_Idle1",
+      "path": "textures/character_art/TrainersAnim_Yeti_F3_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F3_Idle2",
+      "path": "textures/character_art/TrainersAnim_Yeti_F3_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F3_Idle3",
+      "path": "textures/character_art/TrainersAnim_Yeti_F3_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F3_Attack1",
+      "path": "textures/character_art/TrainersAnim_Yeti_F3_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F3_Attack2",
+      "path": "textures/character_art/TrainersAnim_Yeti_F3_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F3_Attack3",
+      "path": "textures/character_art/TrainersAnim_Yeti_F3_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F3_Hurt1",
+      "path": "textures/character_art/TrainersAnim_Yeti_F3_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F3_Hurt2",
+      "path": "textures/character_art/TrainersAnim_Yeti_F3_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_Yeti_F3_Hurt3",
+      "path": "textures/character_art/TrainersAnim_Yeti_F3_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F2_Idle1",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F2_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F2_Idle2",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F2_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F2_Idle3",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F2_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F2_Attack1",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F2_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F2_Attack2",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F2_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F2_Attack3",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F2_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F2_Hurt1",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F2_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F2_Hurt2",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F2_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F2_Hurt3",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F2_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F3_Idle1",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F3_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F3_Idle2",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F3_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F3_Idle3",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F3_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F3_Attack1",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F3_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F3_Attack2",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F3_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F3_Attack3",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F3_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F3_Hurt1",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F3_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F3_Hurt2",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F3_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_ForgeSnail_F3_Hurt3",
+      "path": "textures/character_art/TrainersAnim_ForgeSnail_F3_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWhelp_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_DragonWhelp_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWhelp_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_DragonWhelp_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWhelp_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_DragonWhelp_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWhelp_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_DragonWhelp_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWhelp_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_DragonWhelp_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWhelp_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_DragonWhelp_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWhelp_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_DragonWhelp_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWhelp_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_DragonWhelp_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWhelp_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_DragonWhelp_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonFire_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_DragonFire_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonFire_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_DragonFire_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonFire_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_DragonFire_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonFire_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_DragonFire_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonFire_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_DragonFire_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonFire_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_DragonFire_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonFire_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_DragonFire_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonFire_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_DragonFire_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonFire_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_DragonFire_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonIce_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_DragonIce_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonIce_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_DragonIce_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonIce_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_DragonIce_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonIce_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_DragonIce_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonIce_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_DragonIce_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonIce_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_DragonIce_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonIce_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_DragonIce_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonIce_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_DragonIce_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonIce_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_DragonIce_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonElectric_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_DragonElectric_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonElectric_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_DragonElectric_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonElectric_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_DragonElectric_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonElectric_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_DragonElectric_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonElectric_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_DragonElectric_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonElectric_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_DragonElectric_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonElectric_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_DragonElectric_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonElectric_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_DragonElectric_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonElectric_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_DragonElectric_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWater_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_DragonWater_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWater_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_DragonWater_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWater_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_DragonWater_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWater_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_DragonWater_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWater_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_DragonWater_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWater_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_DragonWater_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWater_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_DragonWater_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWater_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_DragonWater_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonWater_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_DragonWater_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonPlant_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_DragonPlant_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonPlant_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_DragonPlant_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonPlant_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_DragonPlant_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonPlant_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_DragonPlant_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonPlant_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_DragonPlant_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonPlant_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_DragonPlant_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonPlant_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_DragonPlant_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonPlant_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_DragonPlant_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonPlant_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_DragonPlant_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonShadow_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_DragonShadow_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonShadow_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_DragonShadow_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonShadow_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_DragonShadow_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonShadow_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_DragonShadow_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonShadow_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_DragonShadow_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonShadow_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_DragonShadow_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonShadow_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_DragonShadow_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonShadow_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_DragonShadow_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonShadow_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_DragonShadow_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonLight_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_DragonLight_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonLight_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_DragonLight_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonLight_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_DragonLight_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonLight_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_DragonLight_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonLight_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_DragonLight_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonLight_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_DragonLight_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_DragonLight_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_DragonLight_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_DragonLight_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_DragonLight_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_DragonLight_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_DragonLight_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersApprovedStorm_DragonElectric_Form1_Foreground",
+      "path": "textures/card_art/TrainersApprovedStorm_DragonElectric_Form1_Foreground.png"
+    },
+    {
+      "id": "TrainersRecovered_ParriotForm1CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_ParriotForm1CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersRecovered_ChameleonForm1CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_ChameleonForm1CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersRecovered_ChameleonForm2CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_ChameleonForm2CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersRecovered_ChameleonForm3CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_ChameleonForm3CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersRecovered_YetiForm1CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_YetiForm1CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersRecovered_YetiForm2CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_YetiForm2CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersRecovered_YetiForm3CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_YetiForm3CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersRecovered_ForgeSnailForm1CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_ForgeSnailForm1CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersRecovered_ForgeSnailForm2CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_ForgeSnailForm2CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersRecovered_ForgeSnailForm3CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_ForgeSnailForm3CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersRecovered_DragonWhelpForm1CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_DragonWhelpForm1CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersRecovered_DragonFireForm1CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_DragonFireForm1CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersRecovered_DragonIceForm1CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_DragonIceForm1CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersRecovered_DragonWaterForm1CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_DragonWaterForm1CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersRecovered_DragonShadowForm1CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_DragonShadowForm1CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersRecovered_DragonLightForm1CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_DragonLightForm1CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersCardBackgroundDim25_2",
+      "path": "textures/card_art/TrainersCardBackgroundDim25.png"
+    },
+    {
+      "id": "TrainersCardBackgroundDim50_2",
+      "path": "textures/card_art/TrainersCardBackgroundDim50.png"
     }
   ],
   "upgrades": [
@@ -3119,7 +5492,7 @@
     {
       "id": "TrainersPocketMonYetiForm1LevelStatBonus",
       "titles": {
-        "english": "Yeti Training Level Gain"
+        "english": "Notyeti Training Level Gain"
       },
       "bonus_damage": 6,
       "bonus_hp": 6,
@@ -3134,7 +5507,7 @@
     {
       "id": "TrainersPocketMonYetiForm2LevelStatBonus",
       "titles": {
-        "english": "Yeti Training Level Gain"
+        "english": "Ryeti Training Level Gain"
       },
       "bonus_damage": 9,
       "bonus_hp": 9,
@@ -3149,7 +5522,7 @@
     {
       "id": "TrainersPocketMonYetiForm3LevelStatBonus",
       "titles": {
-        "english": "Yeti Training Level Gain"
+        "english": "Alyeti Training Level Gain"
       },
       "bonus_damage": 12,
       "bonus_hp": 12,
@@ -3224,7 +5597,7 @@
     {
       "id": "TrainersPocketMonDragonFireForm1LevelStatBonus",
       "titles": {
-        "english": "DragonFire Training Level Gain"
+        "english": "Cindarus Training Level Gain"
       },
       "bonus_damage": 7,
       "bonus_hp": 5,
@@ -3239,7 +5612,7 @@
     {
       "id": "TrainersPocketMonDragonIceForm1LevelStatBonus",
       "titles": {
-        "english": "DragonIce Training Level Gain"
+        "english": "Cryomight Training Level Gain"
       },
       "bonus_damage": 5,
       "bonus_hp": 5,
@@ -3254,7 +5627,7 @@
     {
       "id": "TrainersPocketMonDragonElectricForm1LevelStatBonus",
       "titles": {
-        "english": "DragonElectric Training Level Gain"
+        "english": "Ryujin Training Level Gain"
       },
       "bonus_damage": 5,
       "bonus_hp": 5,
@@ -3269,7 +5642,7 @@
     {
       "id": "TrainersPocketMonDragonWaterForm1LevelStatBonus",
       "titles": {
-        "english": "DragonWater Training Level Gain"
+        "english": "Aquarion Training Level Gain"
       },
       "bonus_damage": 5,
       "bonus_hp": 7,
@@ -3299,7 +5672,7 @@
     {
       "id": "TrainersPocketMonDragonShadowForm1LevelStatBonus",
       "titles": {
-        "english": "DragonShadow Training Level Gain"
+        "english": "Fellfnir Training Level Gain"
       },
       "bonus_damage": 5,
       "bonus_hp": 5,
@@ -3314,7 +5687,7 @@
     {
       "id": "TrainersPocketMonDragonLightForm1LevelStatBonus",
       "titles": {
-        "english": "DragonLight Training Level Gain"
+        "english": "Lumicia Training Level Gain"
       },
       "bonus_damage": 5,
       "bonus_hp": 5,

@@ -4,7 +4,7 @@
     {
       "id": "TrainersRedChampionCard",
       "names": {
-        "english": "Red"
+        "english": "Blue"
       },
       "card_art": "@TrainersRedCardArt",
       "cost": 0,
@@ -22,7 +22,7 @@
     {
       "id": "TrainersRedChampionCharacter",
       "names": {
-        "english": "Red"
+        "english": "Blue"
       },
       "character_art": "@TrainersRedCharacterArt",
       "size": 2,
@@ -41,7 +41,10 @@
         "english": "Garhound Trainer I"
       },
       "bonus_damage": 10,
-      "bonus_hp": 15
+      "bonus_hp": 15,
+      "descriptions": {
+        "english": "Add 014 Garhound to your deck permanently at Level 5."
+      }
     },
     {
       "id": "TrainersRedPathII",
@@ -65,10 +68,13 @@
     {
       "id": "TrainersRedTeslaPathI",
       "titles": {
-        "english": "Teslasaurus Trainer I"
+        "english": "Snapdino Trainer I"
       },
       "bonus_damage": 10,
-      "bonus_hp": 15
+      "bonus_hp": 15,
+      "descriptions": {
+        "english": "Add 008 Snapdino to your deck permanently at Level 5."
+      }
     },
     {
       "id": "TrainersRedTeslaPathII",
@@ -84,7 +90,7 @@
     {
       "id": "TrainersRedTeslaPathIII",
       "titles": {
-        "english": "Teslasaurus Trainer III"
+        "english": "Snapdino Trainer III"
       },
       "bonus_damage": 45,
       "bonus_hp": 70
@@ -92,10 +98,13 @@
     {
       "id": "TrainersRedFrostPathI",
       "titles": {
-        "english": "Frosset Trainer I"
+        "english": "Cuttlet Trainer I"
       },
       "bonus_damage": 10,
-      "bonus_hp": 15
+      "bonus_hp": 15,
+      "descriptions": {
+        "english": "Add 001 Cuttlet to your deck permanently at Level 5."
+      }
     },
     {
       "id": "TrainersRedFrostPathII",
@@ -111,7 +120,7 @@
     {
       "id": "TrainersRedFrostPathIII",
       "titles": {
-        "english": "Frosset Trainer III"
+        "english": "Cuttlet Trainer III"
       },
       "bonus_damage": 45,
       "bonus_hp": 70
@@ -141,6 +150,54 @@
     {
       "id": "TrainersRedChampionLockedIcon",
       "path": "textures/character_art/RedChampion.png"
+    },
+    {
+      "id": "TrainersAnim_RedChampion_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_RedChampion_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_RedChampion_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_RedChampion_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_RedChampion_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_RedChampion_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_RedChampion_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_RedChampion_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_RedChampion_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_RedChampion_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_RedChampion_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_RedChampion_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_RedChampion_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_RedChampion_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_RedChampion_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_RedChampion_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_RedChampion_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_RedChampion_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersRedTownBackground",
+      "path": "textures/card_art/TrainersChampionTownBackground_468.png"
+    },
+    {
+      "id": "TrainersRedCardForeground",
+      "path": "textures/card_art/TrainersRedChampionForeground_468.png"
+    },
+    {
+      "id": "TrainersCardBackgroundDim25_3",
+      "path": "textures/card_art/TrainersCardBackgroundDim25.png"
     }
   ],
   "game_objects": [
@@ -149,7 +206,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersRedCharacterSprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRedTownBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_3",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRedCardForeground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -158,7 +235,7 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersRedCharacterSprite",
+          "sprite": "@TrainersAnim_RedChampion_F1_Idle1",
           "transform": {
             "position": {
               "x": 0,
@@ -170,7 +247,39 @@
               "y": 4,
               "z": 1
             }
-          }
+          },
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_RedChampion_F1_Idle1",
+                "@TrainersAnim_RedChampion_F1_Idle2",
+                "@TrainersAnim_RedChampion_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_RedChampion_F1_Attack1",
+                "@TrainersAnim_RedChampion_F1_Attack2",
+                "@TrainersAnim_RedChampion_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_RedChampion_F1_Hurt1",
+                "@TrainersAnim_RedChampion_F1_Hurt2",
+                "@TrainersAnim_RedChampion_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ]
         }
       }
     },

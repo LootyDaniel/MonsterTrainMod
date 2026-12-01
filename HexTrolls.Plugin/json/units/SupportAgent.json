@@ -1,97 +1,183 @@
 {
-    "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
-    "cards": [
-      {
-        "names": { "english": "Support Agent" },
-        "id": "SupportAgent",
-        "cost": 1,
-        "card_type": "monster",
-        "rarity": "starter",
-        "class": "@BountyClan",
-        "pools": [
-          "UnitsAllBanner",
-          "@UnitsBountyClanBanner"
-        ],
-        "card_art": "@SupportAgentCardArt",
-        "effects": [
-          "@SpawnSupportAgent"
-        ]
-      }
-    ],
-    "characters": [
-        {
-            "id": "SupportAgentCharacter",
-            "names": {
-                "english": "Support Agent"
-            },
-            "character_art": "@SupportAgentCharacterArt",
-            "size": 1,
-            "attack_damage": 5,
-            "health": 40,
-          "subtypes": [
-            "@Orc",
-            "SubtypesData_BannerUnit"
-          ],
-          "triggers": [ "@SupportAgentMeleeWeakness" ]
-        }
-    ],
-    "character_triggers": [
-        {
-            "id": "SupportAgentMeleeWeakness",
-            "trigger": "@OnMarked",
-          "descriptions": {
-            "english": "Apply <nobr>[meleeweakness] [effect0.status0.power]</nobr> to the front enemy unit."
-          },
-          "effects": [ "@SupportAgentAddMeleeWeakness" ]
-        }
-    ],
-    "effects": [
-        {
-            "id": "SpawnSupportAgent",
-            "name": "CardEffectSpawnMonster",
-            "param_character": "@SupportAgentCharacter"
-        },
-        {
-            "id": "SupportAgentAddMeleeWeakness",
-            "name": "CardEffectAddStatusEffect",
-            "target_mode": "front_in_room",
-            "target_team": "heroes",
-            "param_status_effects": [
-                {
-                    "status": "melee weakness",
-                    "count": 1
-                }
-            ]
-        }
-    ],
-    "game_objects": [
-        {
-            "id": "SupportAgentCardArt",
-            "type": "card_art",
-            "extensions": {
-                "card_art": {
-                    "sprite": "@SupportAgentCardSprite"
-                }
-            }
-        },
-        {
-            "id": "SupportAgentCharacterArt",
-            "type": "character_art",
-            "extensions": {
-                "character_art": {
-                    "sprite": "@SupportAgentCharacterSprite"
-                }
-            }
-        }
-    ],
-    "sprites": [
-      {
-        "id": "SupportAgentCardSprite",
-        "path": "textures/card_art/OrcCrossbowmanCard.png"
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "cards": [
+    {
+      "names": {
+        "english": "Support Agent"
       },
-      {
-        "id": "SupportAgentCharacterSprite",
-        "path": "textures/character_art/OrcCrossbowman.png"
+      "id": "SupportAgent",
+      "cost": 1,
+      "card_type": "monster",
+      "rarity": "starter",
+      "class": "@BountyClan",
+      "pools": [
+        "UnitsAllBanner",
+        "@UnitsBountyClanBanner"
+      ],
+      "card_art": "@SupportAgentCardArt",
+      "effects": [
+        "@SpawnSupportAgent"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "SupportAgentCharacter",
+      "names": {
+        "english": "Support Agent"
+      },
+      "character_art": "@SupportAgentCharacterArt",
+      "size": 1,
+      "attack_damage": 5,
+      "health": 40,
+      "subtypes": [
+        "@Orc",
+        "SubtypesData_BannerUnit"
+      ],
+      "triggers": [
+        "@SupportAgentMeleeWeakness"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "SupportAgentMeleeWeakness",
+      "trigger": "@OnMarked",
+      "descriptions": {
+        "english": "Apply <nobr>[meleeweakness] [effect0.status0.power]</nobr> to the front enemy unit."
+      },
+      "effects": [
+        "@SupportAgentAddMeleeWeakness"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "SpawnSupportAgent",
+      "name": "CardEffectSpawnMonster",
+      "param_character": "@SupportAgentCharacter"
+    },
+    {
+      "id": "SupportAgentAddMeleeWeakness",
+      "name": "CardEffectAddStatusEffect",
+      "target_mode": "front_in_room",
+      "target_team": "heroes",
+      "param_status_effects": [
+        {
+          "status": "melee weakness",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "game_objects": [
+    {
+      "id": "SupportAgentCardArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "sprite": "@SupportAgentCardSprite"
+        }
       }
-    ]
+    },
+    {
+      "id": "SupportAgentCharacterArt",
+      "type": "character_art",
+      "extensions": {
+        "character_art": {
+          "sprite": "@TrainersAnim_SupportAgent_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_SupportAgent_F1_Idle1",
+                "@TrainersAnim_SupportAgent_F1_Idle2",
+                "@TrainersAnim_SupportAgent_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_SupportAgent_F1_Attack1",
+                "@TrainersAnim_SupportAgent_F1_Attack2",
+                "@TrainersAnim_SupportAgent_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_SupportAgent_F1_Hurt1",
+                "@TrainersAnim_SupportAgent_F1_Hurt2",
+                "@TrainersAnim_SupportAgent_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.75,
+              "z": 0
+            },
+            "scale": {
+              "x": 3,
+              "y": 3,
+              "z": 1
+            }
+          }
+        }
+      }
+    }
+  ],
+  "sprites": [
+    {
+      "id": "SupportAgentCardSprite",
+      "path": "textures/card_art/OrcCrossbowmanCard.png"
+    },
+    {
+      "id": "SupportAgentCharacterSprite",
+      "path": "textures/character_art/OrcCrossbowman.png"
+    },
+    {
+      "id": "TrainersAnim_SupportAgent_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_SupportAgent_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_SupportAgent_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_SupportAgent_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_SupportAgent_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_SupportAgent_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_SupportAgent_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_SupportAgent_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_SupportAgent_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_SupportAgent_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_SupportAgent_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_SupportAgent_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_SupportAgent_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_SupportAgent_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_SupportAgent_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_SupportAgent_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_SupportAgent_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_SupportAgent_F1_Hurt3.png"
+    }
+  ]
 }

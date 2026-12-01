@@ -53,6 +53,35 @@ namespace HexTrolls.Plugin.code
         }
     }
 
+    // CardUI objects are pooled and can remain active while their native face
+    // is hidden (notably during rewind/restart). Never show a free-floating badge.
+    public sealed class TrainersRosterCardBadgeGuard : MonoBehaviour
+    {
+        private CardUI card;
+        private bool nativeVisible = true;
+        internal Transform Badge;
+        internal void Bind(CardUI value) { card = value; }
+        internal void SetNativeVisible(bool visible)
+        {
+            nativeVisible = visible;
+            if (!visible) Hide();
+        }
+        private void OnEnable() { nativeVisible = true; }
+        private void OnDisable() { Hide(); }
+        internal void Hide()
+        {
+            if (Badge != null) Badge.gameObject.SetActive(false);
+            var old = transform.Find("TrainersRosterSlotAlwaysVisible");
+            if (old != null) old.gameObject.SetActive(false);
+        }
+        private void LateUpdate()
+        {
+            if (!nativeVisible || card == null || !card.gameObject.activeInHierarchy)
+            { Hide(); return; }
+            TrainersNativeRosterController.RefreshCardBadge(card);
+        }
+    }
+
     public static class TrainersNativeRosterController
     {
         private const int SlotCount = 6;
@@ -74,14 +103,25 @@ namespace HexTrolls.Plugin.code
         // Each roster marker is attached to ONE persistent CardState, not its base card ID.
         // A slot may be called repeatedly while its unit survives (hand/deck/discard/field).
         private static readonly bool[] rosterDead = new bool[SlotCount];
+        private static readonly bool[] fusedThisBattle = new bool[SlotCount];
+        internal static int BattleGeneration { get; private set; }
         private static readonly bool[] actionPending = new bool[SlotCount];
+        private static readonly float[] missingSince = new float[SlotCount];
+        private static readonly int[] recallToken = new int[SlotCount];
+        private static readonly CardState[] lastSavedOwners = new CardState[SlotCount];
+        private static CombatManager lastCombat;
+        private static SaveManager lastSave;
+        private static int lastTurn = -1;
+        private static int lastTransitionFrame = -1;
+        private static readonly MethodInfo cardStateAccessor = AccessTools.Method(typeof(CardUI), "GetCardState");
         private static readonly CardState[] miniCardOwners = new CardState[SlotCount];
         private static readonly GameObject[] miniCardHudOwners = new GameObject[SlotCount];
         private static readonly Image[] miniCardBlackout = new Image[SlotCount];
         private static bool combatWasRunning;
         private static bool deathHookInstalled;
-        private static bool pileApiWarningLogged;
         private static bool cardBadgeHookInstalled;
+        private static bool badgeRefreshWarningLogged;
+        private static bool reconcileWarningLogged;
         private const string CardBadgeObjectName = "TrainersRosterSlotAlwaysVisible";
         private static CardUI canonicalDeckCardPrefab;
         // Registered in json/status_effects/TrainersRosterSlot.json. The stack
@@ -259,24 +299,123 @@ namespace HexTrolls.Plugin.code
             return combat != null && combat.GetIsRunningCombat();
         }
 
+        // A rewind can recreate piles/characters without toggling runningCombat.
+        // Clear only transient UI state; the saved marker upgrades stay intact.
+        internal static void ResetLiveRosterState(string reason)
+        {
+            ++BattleGeneration;
+            for (int i = 0; i < SlotCount; ++i)
+            {
+                rosterDead[i] = false;
+                fusedThisBattle[i] = false;
+                actionPending[i] = false;
+                missingSince[i] = -1f;
+                lastSavedOwners[i] = null;
+                ++recallToken[i];
+            }
+            lastTurn = -1;
+            nextHudRefresh = 0f;
+            nextRosterStatusSync = 0f;
+            Info("Roster reload/rebind: " + reason);
+        }
+
         private static void UpdateBattleTransition()
         {
-            bool active = IsCombatActive();
-            if (active && !combatWasRunning)
-            {
-                Array.Clear(rosterDead, 0, rosterDead.Length);
-                Array.Clear(actionPending, 0, actionPending.Length);
-                pileApiWarningLogged = false;
-                Info("New battle: roster live-card state reset.");
-                RefreshLabels();
-            }
-            if (!active && combatWasRunning)
-                Info("Battle ended; roster assignments can be edited again.");
+            if (lastTransitionFrame == Time.frameCount) return;
+            lastTransitionFrame = Time.frameCount;
+            var all = AllGameManagers.Instance;
+            var combat = all == null ? null : all.GetCombatManager();
+            var save = all == null ? null : all.GetSaveManager();
+            bool active = combat != null && combat.GetIsRunningCombat();
+            // GetTurnCount is also used by the wild PocketMon wave fallback.
+            int turn = -1;
+            if (active && InvokeNoArgs(combat, "GetTurnCount") is int n) turn = n;
+            if (active && (!combatWasRunning || !ReferenceEquals(lastCombat, combat) ||
+                !ReferenceEquals(lastSave, save) || (turn >= 0 && lastTurn >= 0 && turn < lastTurn)))
+                ResetLiveRosterState("combat start, restored manager or turn rewind");
+            else if (!active && combatWasRunning)
+                ResetLiveRosterState("battle ended");
             combatWasRunning = active;
+            lastCombat = combat;
+            lastSave = save;
+            lastTurn = turn;
+        }
+
+        // The native combat state, not a process-local death event, decides if
+        // an exact roster card is available. This also repairs a same-turn redo
+        // and a loaded save where no death callback ran in this process.
+        private static void ReconcileRosterAvailability(SaveManager save)
+        {
+            try { ReconcileRosterAvailabilityCore(save); }
+            catch (Exception ex)
+            {
+                if (!reconcileWarningLogged)
+                {
+                    reconcileWarningLogged = true;
+                    Warn("Roster reload state not ready: " + ex.Message);
+                }
+            }
+        }
+
+        private static void ReconcileRosterAvailabilityCore(SaveManager save)
+        {
+            if (!ready || !combatWasRunning || save == null || save.PreviewMode) return;
+            var all = AllGameManagers.Instance;
+            var cards = all == null ? null : all.GetCardManager();
+            if (cards == null || all.GetRoomManager() == null) return;
+            var hand = TrainersRosterProtocol.LivePile(cards, "GetHand");
+            var draw = TrainersRosterProtocol.LivePile(cards, "GetDrawPile");
+            var discard = TrainersRosterProtocol.LivePile(cards, "GetDiscardPile");
+            var exhausted = TrainersRosterProtocol.FindExhaustedPile(cards);
+            bool pilesReady = hand != null && draw != null && discard != null && exhausted != null &&
+                hand.Count + draw.Count + discard.Count + exhausted.Count > 0;
+            for (int i = 0; i < SlotCount; ++i)
+            {
+                var owner = FindOwner(save, i);
+                if (!ReferenceEquals(lastSavedOwners[i], owner))
+                {
+                    lastSavedOwners[i] = owner;
+                    fusedThisBattle[i] = false;
+                    rosterDead[i] = false;
+                    actionPending[i] = false;
+                    missingSince[i] = -1f;
+                    ++recallToken[i];
+                }
+                if (owner == null) continue;
+                bool deployed = FindDeployedUnit(i, owner) != null;
+                bool inHand = hand != null && hand.Cast<object>().OfType<CardState>().Any(c => IsSameRosterCopy(c, owner, i));
+                bool inDraw = draw != null && draw.Cast<object>().OfType<CardState>().Any(c => IsSameRosterCopy(c, owner, i));
+                bool inDiscard = discard != null && discard.Cast<object>().OfType<CardState>().Any(c => IsSameRosterCopy(c, owner, i));
+                bool inExhaust = exhausted != null && exhausted.Cast<object>().OfType<CardState>().Any(c => IsSameRosterCopy(c, owner, i));
+                // Do not release a native operation because a hand entry becomes visible
+                // mid-coroutine. Only its completion or a battle reset releases the lock.
+                if (fusedThisBattle[i] || (!deployed && inExhaust && TrainersWispFusion.IsComponent(owner)))
+                { rosterDead[i] = true; missingSince[i] = -1f; continue; }
+                if (actionPending[i]) continue;
+                if (deployed || inHand || inDraw || inDiscard)
+                {
+                    if (rosterDead[i]) Info("Restored available PocketMon: slot " + (i + 1));
+                    rosterDead[i] = false;
+                    missingSince[i] = -1f;
+                    continue;
+                }
+                if (!pilesReady) continue;
+                if (inExhaust)
+                {
+                    rosterDead[i] = true;
+                    missingSince[i] = -1f;
+                    continue;
+                }
+                // A killed unit may be removed rather than put in Exhausted.
+                // Wait for a stable absence; a normal spawn/recall may briefly
+                // be in neither a card pile nor a room.
+                if (missingSince[i] < 0f) missingSince[i] = Time.unscaledTime;
+                else if (Time.unscaledTime - missingSince[i] >= 1.5f) rosterDead[i] = true;
+            }
         }
 
         // Between battles an icon edits its assigned unit. During battle it
-        // draws that exact saved card into the real game hand; the player then
+        // draws the exact live battle copy into the real game hand; the player then
         // selects a floor and pays the normal card cost as usual.
         public static void HandleSlotClick(int slot, GameObject clickedHud)
         {
@@ -299,61 +438,129 @@ namespace HexTrolls.Plugin.code
             var save = all == null ? null : all.GetSaveManager();
             var cards = all == null ? null : all.GetCardManager();
             if (save == null || cards == null || save.PreviewMode) return;
+            ReconcileRosterAvailability(save);
             var owner = FindOwner(save, slot);
-            if (owner == null || rosterDead[slot] || actionPending[slot])
+            if (owner == null || rosterDead[slot] || actionPending.Any(x => x) ||
+                TrainersRosterProtocol.HandTransitionPending || TrainersWispFusion.HandCleanupBusy)
             {
                 InvalidRosterClick();
                 return;
             }
             try
             {
-                // First check for the living CharacterState, not card data ID.
-                var deployed = FindDeployedUnit(slot, owner);
-                if (deployed != null)
+                var hand = cards.GetHand(false).Where(c => IsSameRosterCopy(c, owner, slot)).ToList();
+                var draw = cards.GetDrawPile(false).Where(c => IsSameRosterCopy(c, owner, slot)).ToList();
+                var discard = cards.GetDiscardPile(false).Where(c => IsSameRosterCopy(c, owner, slot)).ToList();
+                var deployedUnits = FindDeployedUnits(slot, owner);
+                if (deployedUnits.Count > 1) { Warn("Roster slot " + (slot + 1) + " has multiple deployed units; recall refused."); InvalidRosterClick(); return; }
+                var deployed = deployedUnits.FirstOrDefault();
+                if (hand.Count != 0)
                 {
-                    RecallUnit(slot, deployed);
-                    return;
+                    if (hand.Count > 1 || deployed != null || draw.Count > 0 || discard.Count > 0)
+                        Warn("Roster slot " + (slot + 1) + " has conflicting hand/room/pile state; recall refused. " +
+                             "hand=" + hand.Count + "; draw=" + draw.Count + "; discard=" + discard.Count + "; deployed=" + (deployed != null));
+                    InvalidRosterClick(); return;
                 }
-                if (cards.GetHand(false).Any(c => IsSameRosterCopy(c, owner, slot)))
+                if (deployed != null) { RecallUnit(slot, deployed); return; }
+                if (draw.Count + discard.Count != 1)
                 {
-                    Info("Slot " + (slot + 1) + ": card already in hand.");
-                    InvalidRosterClick();
-                    return;
+                    Warn("Roster slot " + (slot + 1) + ": expected exactly one live draw/discard card, found " + (draw.Count + discard.Count) + ". No card drawn.");
+                    InvalidRosterClick(); return;
                 }
-
-                bool canInspect;
-                bool inDraw = InCombatPile(cards, owner, slot, false, out canInspect);
-                bool discardInspect;
-                bool inDiscard = InCombatPile(cards, owner, slot, true, out discardInspect);
-                if (!canInspect || !discardInspect)
-                {
-                    if (!pileApiWarningLogged)
-                    {
-                        pileApiWarningLogged = true;
-                        Warn("Could not verify both battle card piles; refusing to create a duplicate. " +
-                             "Available CardManager pile methods: " + DescribePileMethods(cards));
-                    }
-                    InvalidRosterClick();
-                    return;
-                }
-                if (!inDraw && !inDiscard)
-                {
-                    Info("Slot " + (slot + 1) + ": card is neither in draw nor discard. " +
-                         "It cannot be called while played, exhausted, or missing.");
-                    InvalidRosterClick();
-                    return;
-                }
-
-                save.DrawSpecificCard(owner); // same upgraded card copy; no new CardState
-                Info("Roster draw from " + (inDraw ? "deck" : "discard") +
-                     ": slot " + (slot + 1) + " -> " + DisplayName(owner));
-                RefreshLabels();
-                SoundManager.PlaySfxSignal?.Dispatch("UI_Hover");
+                var liveCard = draw.Count == 1 ? draw[0] : discard[0];
+                if (cards.IsCardInStandByPile(liveCard)) { InvalidRosterClick(); return; }
+                var exhausted = TrainersRosterProtocol.FindExhaustedPile(cards);
+                if (exhausted == null || exhausted.Cast<object>().OfType<CardState>().Any(c => IsSameRosterCopy(c, owner, slot)))
+                { InvalidRosterClick(); return; }
+                var combat = all.GetCombatManager();
+                if (combat == null) return;
+                actionPending[slot] = true;
+                int token = ++recallToken[slot];
+                combat.StartCoroutine(DrawLiveRosterCard(cards, liveCard, owner, slot, token));
             }
             catch (Exception ex)
             {
+                actionPending[slot] = false;
                 Warn("Roster call failed: " + ex);
                 InvalidRosterClick();
+            }
+        }
+
+        private static bool NativeDrawExact(CardManager cards, CardState card)
+        {
+            // Exact native signature observed in MT2 mods. Resolve the DrawSource
+            // enum from the actual method so builds with a nested enum still compile.
+            var method = cards.GetType().GetMethods(BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic)
+                .FirstOrDefault(m => {
+                    var p = m.GetParameters();
+                    return m.Name == "DrawSpecificCard" && m.ReturnType == typeof(bool) && p.Length == 6 &&
+                        p[0].ParameterType == typeof(CardState) && p[1].ParameterType == typeof(bool) &&
+                        p[2].ParameterType.IsEnum && p[2].ParameterType.Name == "DrawSource" &&
+                        p[3].ParameterType == typeof(CardState) && p[4].ParameterType == typeof(int) && p[5].ParameterType == typeof(int);
+                });
+            if (method == null) { Warn("Native CardManager.DrawSpecificCard signature unavailable; no card generated."); return false; }
+            try { return method.Invoke(cards, new object[] {card, false, Enum.ToObject(method.GetParameters()[2].ParameterType, 0), null, 1, 1}) is bool result && result; }
+            catch (Exception ex) { Warn("Native roster draw exception: " + ex); return false; }
+        }
+
+        private static bool TryDrawFromDiscard(CardManager cards, CardState card)
+        {
+            var discard = TrainersRosterProtocol.LivePile(cards, "GetDiscardPile");
+            var draw = TrainersRosterProtocol.LivePile(cards, "GetDrawPile");
+            int index = TrainersRosterProtocol.ReferenceIndex(discard, card);
+            if (index < 0 || draw == null || ReferenceEquals(discard,draw) ||
+                TrainersRosterProtocol.ReferenceIndex(draw,card) >= 0 ||
+                cards.GetHand(false).Any(c=>ReferenceEquals(c,card)) || cards.IsCardInStandByPile(card)) return false;
+            bool drawn = false;
+            try
+            {
+                discard.RemoveAt(index);
+                var fresh = TrainersRosterProtocol.LivePile(cards,"GetDiscardPile");
+                if (fresh == null || TrainersRosterProtocol.ReferenceIndex(fresh,card) >= 0)
+                    return false;
+                draw.Add(card);
+                if (TrainersRosterProtocol.ReferenceIndex(TrainersRosterProtocol.LivePile(cards,"GetDrawPile"),card) < 0) return false;
+                drawn = NativeDrawExact(cards,card);
+                return drawn;
+            }
+            finally
+            {
+                // A successful native draw owns the card now. Roll back only
+                // if it remains in our temporary draw entry (or never entered).
+                if (!drawn && !cards.GetHand(false).Any(c=>ReferenceEquals(c,card)))
+                {
+                    int temporary = TrainersRosterProtocol.ReferenceIndex(draw,card);
+                    if (temporary >= 0) draw.RemoveAt(temporary);
+                    if (TrainersRosterProtocol.ReferenceIndex(discard,card) < 0)
+                        discard.Insert(Math.Min(index,discard.Count),card);
+                }
+                TrainersRosterProtocol.RefreshCardPileViews(cards);
+            }
+        }
+
+        private static IEnumerator DrawLiveRosterCard(CardManager cards, CardState liveCard, CardState owner, int slot, int token)
+        {
+            try
+            {
+                // The native battle CardManager draw routine consumes the actual pile entry
+                // and performs the hand UI transition. Never draw the permanent save card.
+                // Some builds draw only from the deck. A discard card is
+                // transferred transactionally to the deck first; the hand is
+                // still updated exclusively by the native draw routine.
+                bool drawn = TrainersRosterProtocol.ReferenceIndex(TrainersRosterProtocol.LivePile(cards,"GetDiscardPile"),liveCard) >= 0
+                    ? TryDrawFromDiscard(cards,liveCard) : NativeDrawExact(cards,liveCard);
+                if (!drawn) { Warn("Native draw refused roster slot " + (slot + 1)); InvalidRosterClick(); yield break; }
+                yield return null;
+                if (recallToken[slot] != token || AllGameManagers.Instance?.GetCardManager() != cards) yield break;
+                var hand = cards.GetHand(false).Where(c => IsSameRosterCopy(c, owner, slot)).ToList();
+                Info("Roster native draw: slot " + (slot + 1) + "; hand matches=" + hand.Count + "; exact reference=" + hand.Any(c => ReferenceEquals(c, liveCard)));
+                if (hand.Count != 1) Warn("Roster native draw did not resolve to one hand card; inspect live piles.");
+                TrainersRosterProtocol.CheckHandViews(cards, "roster draw");
+                SoundManager.PlaySfxSignal?.Dispatch("UI_Hover");
+            }
+            finally
+            {
+                if (recallToken[slot] == token) { actionPending[slot] = false; RefreshLabels(); }
             }
         }
 
@@ -364,104 +571,11 @@ namespace HexTrolls.Plugin.code
 
         private static bool IsSameRosterCopy(CardState card, CardState owner, int slot)
         {
-            return card != null && (ReferenceEquals(card, owner) || HasMarker(card, slot));
-        }
-
-        // Inspect ONLY the combat piles, never SaveManager.GetDeckState(): the
-        // permanent deck contains cards even after they have been played.
-        // Monster Train 2's CardManager exposes GetDrawPile(bool) and
-        // GetDiscardPile(bool), NOT parameterless getters. It also exposes
-        // IsCardInDrawPile(CardState) / IsCardInDiscardPile(CardState).
-        // We use both routes so identical PocketMon copies remain distinct.
-        private static bool InCombatPile(object cards, CardState owner, int slot,
-            bool discard, out bool inspected)
-        {
-            inspected = false;
-            string getterName = discard ? "GetDiscardPile" : "GetDrawPile";
-            var getter = cards.GetType().GetMethod(getterName,
-                BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic,
-                null, new[] { typeof(bool) }, null);
-            if (getter != null)
-            {
-                try
-                {
-                    // false means the standard, visible combat pile in this
-                    // game build; it does not shuffle or move any cards.
-                    var pile = getter.Invoke(cards, new object[] { false });
-                    var liveCards = ExtractCards(pile);
-                    if (liveCards != null)
-                    {
-                        inspected = true;
-                        if (liveCards.Any(c => IsSameRosterCopy(c, owner, slot)))
-                            return true;
-                    }
-                }
-                catch (Exception ex)
-                {
-                    Warn("Could not read " + getterName + "(false): " + ex.Message);
-                }
-            }
-
-            // The membership predicates are a second, official card-state
-            // check, and also work when the pile getter returns a custom type.
-            string predicateName = discard ? "IsCardInDiscardPile" : "IsCardInDrawPile";
-            var predicate = cards.GetType().GetMethod(predicateName,
-                BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic,
-                null, new[] { typeof(CardState) }, null);
-            if (predicate != null && predicate.ReturnType == typeof(bool))
-            {
-                try
-                {
-                    var answer = predicate.Invoke(cards, new object[] { owner });
-                    if (answer is bool)
-                    {
-                        inspected = true;
-                        if ((bool)answer) return true;
-                    }
-                }
-                catch (Exception ex)
-                {
-                    Warn("Could not run " + predicateName + ": " + ex.Message);
-                }
-            }
-            return false;
-        }
-
-        private static List<CardState> ExtractCards(object source)
-        {
-            if (source == null || source is string) return null;
-            if (source is IEnumerable enumerable)
-            {
-                var list = new List<CardState>();
-                foreach (var entry in enumerable)
-                {
-                    if (entry is CardState card) list.Add(card);
-                    else if (entry != null) return null; // not a CardState collection
-                }
-                return list;
-            }
-            foreach (var name in new[] { "GetCards", "GetCardStates", "GetCardsInPile" })
-            {
-                var inner = InvokeNoArgs(source, name);
-                if (inner is IEnumerable) return ExtractCards(inner);
-            }
-            foreach (var field in source.GetType().GetFields(BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.Public))
-            {
-                if (!field.Name.ToLowerInvariant().Contains("card")) continue;
-                try { var value = field.GetValue(source); if (value is IEnumerable) return ExtractCards(value); }
-                catch { }
-            }
-            return null;
-        }
-
-        private static string DescribePileMethods(object cards)
-        {
-            return String.Join(", ", cards.GetType().GetMethods(BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic)
-                .Where(m => m.Name.IndexOf("Pile", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                            m.Name.IndexOf("Deck", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                            m.Name.IndexOf("Discard", StringComparison.OrdinalIgnoreCase) >= 0)
-                .Select(m => m.Name + "(" + String.Join(",", m.GetParameters().Select(p => p.ParameterType.Name).ToArray()) + ")")
-                .Distinct().Take(30).ToArray());
+            // GetID() is shared by distinct copies of the same species in MT2.
+            // The permanent marker, plus card data, identifies this roster copy.
+            return card != null && owner != null && slot >= 0 && slot < SlotCount &&
+                UniqueSlotOf(card) == slot && UniqueSlotOf(owner) == slot &&
+                String.Equals(card.GetCardDataID(), owner.GetCardDataID(), StringComparison.Ordinal);
         }
 
         private static object InvokeNoArgs(object source, string methodName)
@@ -477,11 +591,14 @@ namespace HexTrolls.Plugin.code
             catch { return null; }
         }
 
-        private static CharacterState FindDeployedUnit(int slot, CardState owner)
+        private static CharacterState FindDeployedUnit(int slot, CardState owner) => FindDeployedUnits(slot, owner).FirstOrDefault();
+
+        private static List<CharacterState> FindDeployedUnits(int slot, CardState owner)
         {
             var all = AllGameManagers.Instance;
             var roomManager = all == null ? null : all.GetRoomManager();
-            if (roomManager == null) return null;
+            var matches = new List<CharacterState>();
+            if (roomManager == null) return matches;
             for (int roomIndex = 0; roomIndex < 3; ++roomIndex)
             {
                 var room = roomManager.GetRoom(roomIndex);
@@ -490,12 +607,12 @@ namespace HexTrolls.Plugin.code
                 room.AddCharactersToList(units, Team.Type.Monsters);
                 foreach (var unit in units)
                 {
-                    if (unit == null || !unit.IsAlive) continue;
+                    if (unit == null || !unit.IsAlive || unit.PreviewMode) continue;
                     var sourceCard = unit.GetSpawnerCard();
-                    if (IsSameRosterCopy(sourceCard, owner, slot)) return unit;
+                    if (IsSameRosterCopy(sourceCard, owner, slot)) matches.Add(unit);
                 }
             }
-            return null;
+            return matches;
         }
 
         // Invoke the same native return-to-hand operation the base game's
@@ -508,52 +625,12 @@ namespace HexTrolls.Plugin.code
             if (combat == null || unit == null || !unit.IsAlive) return;
             if (rosterDead[slot] || actionPending[slot]) return;
             actionPending[slot] = true;
+            ++recallToken[slot];
             try
             {
-                // If this build exposes a direct recall API, use it.
-                foreach (object target in new object[] { combat, all.GetRoomManager(), unit })
-                {
-                    if (target == null) continue;
-                    foreach (var method in target.GetType().GetMethods(BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic))
-                    {
-                        if (method.Name != "ReturnUnitToHand" && method.Name != "ReturnCharacterToHand" &&
-                            method.Name != "RecallUnit" && method.Name != "ReturnToHand") continue;
-                        var args = method.GetParameters();
-                        if (target != unit && (args.Length < 1 || !args[0].ParameterType.IsAssignableFrom(typeof(CharacterState)))) continue;
-                        if (target == unit && args.Length > 2) continue;
-                        if (target != unit && args.Length > 3) continue;
-                        object[] values = new object[args.Length];
-                        for (int i = 0; i < args.Length; i++)
-                        {
-                            if (target != unit && i == 0) values[i] = unit;
-                            else if (args[i].ParameterType == typeof(bool)) values[i] = false;
-                            else if (args[i].HasDefaultValue) values[i] = args[i].DefaultValue;
-                            else if (!args[i].ParameterType.IsValueType) values[i] = null;
-                            else values[i] = Activator.CreateInstance(args[i].ParameterType);
-                        }
-                        var returned = method.Invoke(target, values);
-                        if (returned is IEnumerator coroutine)
-                            combat.StartCoroutine(FinishRecall(slot, coroutine));
-                        else
-                        {
-                            actionPending[slot] = false;
-                            Info("Roster native recall requested: slot " + (slot + 1));
-                        }
-                        SoundManager.PlaySfxSignal?.Dispatch("UI_Hover");
-                        return;
-                    }
-                }
-                // The base game also exposes recall as CardEffectReturnUnitToHand.
-                // Run it through the same CardEffectState / CardEffectParams
-                // execution path used by other HexTrolls effects.
                 if (TryNativeReturnCardEffect(slot, unit, combat)) return;
                 actionPending[slot] = false;
-                Warn("Native return-to-hand API not found for slot " + (slot + 1) +
-                     ". Keeping the live unit intact. Relevant methods: " +
-                     String.Join(", ", combat.GetType().GetMethods(BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic)
-                         .Where(m => m.Name.IndexOf("Return", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                                     m.Name.IndexOf("Recall", StringComparison.OrdinalIgnoreCase) >= 0)
-                         .Select(m => m.Name).Distinct().ToArray()));
+                Warn("Native return-to-hand effect rejected roster slot " + (slot + 1) + ". Unit left intact.");
                 InvalidRosterClick();
             }
             catch (Exception ex)
@@ -599,17 +676,19 @@ namespace HexTrolls.Plugin.code
                     Warn("CardEffectData's effect state member was not found; cannot recall safely.");
                     return false;
                 }
+                if (!TrainersPocketMonCapture.SetMember(effectData, "paramBool", true))
+                { Warn("Cannot configure native recall temporary-upgrade preservation."); return false; }
                 var state = new CardEffectState();
                 state.Setup(effectData, null);
                 var effect = state.GetCardEffect();
                 if (effect == null) return false;
-                int room = -1;
-                var readRoom = InvokeNoArgs(unit, "GetCurrentRoomIndex");
-                if (readRoom is int index) room = index;
+                var currentRoom = unit.GetCurrentRoom();
+                if (currentRoom == null) return false;
                 var parameters = new CardEffectParams
                 {
-                    selectedRoom = room,
-                    targets = new List<CharacterState> { unit }
+                    selectedRoom = currentRoom.GetRoomIndex(),
+                    targets = new List<CharacterState> { unit },
+                    selfTarget = unit
                 };
                 var core = game.GetCoreManagers();
                 var systems = game.GetSystemManagers();
@@ -619,7 +698,7 @@ namespace HexTrolls.Plugin.code
                     return false;
                 }
                 var task = effect.ApplyEffect(state, parameters, core, systems);
-                combat.StartCoroutine(FinishRecall(slot, task));
+                combat.StartCoroutine(FinishRecall(slot, recallToken[slot], task));
                 Info("Started built-in CardEffectReturnUnitToHand on roster slot " + (slot + 1));
                 SoundManager.PlaySfxSignal?.Dispatch("UI_Hover");
                 return true;
@@ -631,13 +710,26 @@ namespace HexTrolls.Plugin.code
             }
         }
 
-        private static IEnumerator FinishRecall(int slot, IEnumerator coroutine)
+        private static IEnumerator FinishRecall(int slot, int token, IEnumerator coroutine)
         {
-            // The game handles removing the unit and restoring its own CardState.
-            yield return coroutine;
-            actionPending[slot] = false;
-            RefreshLabels();
-            Info("Roster native recall completed: slot " + (slot + 1));
+            try
+            {
+                yield return coroutine;
+                yield return null;
+                if (recallToken[slot] != token) yield break;
+                var game = AllGameManagers.Instance;
+                var owner = FindOwner(game?.GetSaveManager(), slot);
+                var cards = game?.GetCardManager();
+                int handCount = cards == null ? 0 : cards.GetHand(false).Count(c => IsSameRosterCopy(c, owner, slot));
+                bool deployed = owner != null && FindDeployedUnit(slot, owner) != null;
+                Info("Roster native recall result: slot " + (slot + 1) + "; deployed=" + deployed + "; hand matches=" + handCount);
+                if (deployed || handCount != 1) Warn("Roster recall did not complete cleanly; no replacement card will be generated.");
+                if (cards != null) TrainersRosterProtocol.CheckHandViews(cards, "roster recall");
+            }
+            finally
+            {
+                if (recallToken[slot] == token) { actionPending[slot] = false; RefreshLabels(); }
+            }
         }
 
         private static void InstallDeathHook()
@@ -656,9 +748,19 @@ namespace HexTrolls.Plugin.code
             catch (Exception ex) { Warn("Roster death hook could not install: " + ex.Message); }
         }
 
+        internal static void MarkFusedWisp(CardState card)
+        {
+            int slot = UniqueSlotOf(card);
+            if (slot < 0) return;
+            lastSavedOwners[slot] = FindOwner(AllGameManagers.Instance?.GetSaveManager(), slot);
+            fusedThisBattle[slot] = true; rosterDead[slot] = true; actionPending[slot] = false; missingSince[slot] = -1f; ++recallToken[slot];
+            RefreshLabels(false);
+        }
+
         private static void OnRosterUnitDeath(CharacterState __instance, bool __0)
         {
-            if (!__0 || __instance == null || !combatWasRunning) return;
+            if (!__0 || __instance == null || !combatWasRunning ||
+                __instance.PreviewMode || __instance.GetTeamType() != Team.Type.Monsters) return;
             try
             {
                 var save = AllGameManagers.Instance == null ? null : AllGameManagers.Instance.GetSaveManager();
@@ -669,7 +771,7 @@ namespace HexTrolls.Plugin.code
                 if (slot < 0 || actionPending[slot]) return;
                 rosterDead[slot] = true;
                 Info("PocketMon lost during battle: slot " + (slot + 1));
-                RefreshLabels();
+                RefreshLabels(false);
             }
             catch (Exception ex) { Warn("Roster death tracking: " + ex.Message); }
         }
@@ -788,6 +890,13 @@ namespace HexTrolls.Plugin.code
                     .GetMethod(nameof(OnCardUIRendered), BindingFlags.NonPublic | BindingFlags.Static));
                 foreach (var method in methods)
                     harmony.Patch(method, postfix: postfix);
+                var visibilityMethods = typeof(CardUI).GetMethods(BindingFlags.Instance |
+                    BindingFlags.Public | BindingFlags.NonPublic).Where(m =>
+                        m.Name == "SetCardVisibleAndInteractable" && !m.IsGenericMethod &&
+                        m.GetParameters().Length > 0 && m.GetParameters()[0].ParameterType == typeof(bool));
+                var visibility = new HarmonyMethod(typeof(TrainersNativeRosterController)
+                    .GetMethod(nameof(OnCardVisibilityChanged), BindingFlags.NonPublic | BindingFlags.Static));
+                foreach (var method in visibilityMethods) harmony.Patch(method, postfix: visibility);
                 cardBadgeHookInstalled = true;
                 Info("Permanent Roster Slot card badges installed (" + methods.Length +
                      " CardUI ApplyStateToUI overloads).");
@@ -798,28 +907,72 @@ namespace HexTrolls.Plugin.code
             }
         }
 
+        private static void OnCardVisibilityChanged(CardUI __instance, bool __0)
+        {
+            if (__instance == null) return;
+            var guard = __instance.GetComponent<TrainersRosterCardBadgeGuard>();
+            if (guard != null) guard.SetNativeVisible(__0);
+        }
+
         private static void OnCardUIRendered(CardUI __instance, CardState __0)
         {
             if (__instance == null || !ready) return;
             try
             {
-                int slot = SlotOf(__0);
-                var transform = __instance.transform;
-                var badge = transform.Find(CardBadgeObjectName);
-                if (slot < 0)
+                var guard = __instance.GetComponent<TrainersRosterCardBadgeGuard>();
+                if (guard == null && SlotOf(__0) >= 0)
+                    guard = __instance.gameObject.AddComponent<TrainersRosterCardBadgeGuard>();
+                if (guard != null)
                 {
-                    if (badge != null) badge.gameObject.SetActive(false);
+                    guard.Bind(__instance);
+                    guard.Hide();
+                }
+            }
+            catch (Exception ex) { Warn("Roster badge binding failed: " + ex.Message); }
+        }
+
+        internal static void RefreshCardBadge(CardUI __instance)
+        {
+            if (__instance == null || !ready) return;
+            try
+            {
+                var state = cardStateAccessor == null ? null : cardStateAccessor.Invoke(__instance, null) as CardState;
+                int slot = SlotOf(state);
+                // The native title is hidden when the card face is hidden,
+                // even if the parent CardUI GameObject is still active.
+                TMP_Text nativeTitle = null;
+                if (slot >= 0 && state != null)
+                {
+                    string name = DisplayName(state);
+                    foreach (var label in __instance.GetComponentsInChildren<TMP_Text>(true))
+                    {
+                        if (label == null || !label.isActiveAndEnabled || label.color.a <= .01f ||
+                            label.canvasRenderer == null || label.canvasRenderer.cull ||
+                            label.canvasRenderer.GetInheritedAlpha() <= .01f) continue;
+                        string plain = System.Text.RegularExpressions.Regex.Replace(label.text ?? "", "<[^>]+>", "").Trim();
+                        if (String.Equals(plain, name, StringComparison.OrdinalIgnoreCase))
+                        { nativeTitle = label; break; }
+                    }
+                }
+                var guard = __instance.GetComponent<TrainersRosterCardBadgeGuard>();
+                if (guard == null) return;
+                var badge = guard.Badge;
+                if (slot < 0 || nativeTitle == null)
+                {
+                    guard.Hide();
                     return;
                 }
                 if (badge == null)
                 {
                     var obj = new GameObject(CardBadgeObjectName, typeof(RectTransform), typeof(Image));
-                    obj.transform.SetParent(transform, false);
+                    // The badge belongs to the actual native card face, not
+                    // the outer pooled CardUI root, so it follows face movement.
+                    obj.transform.SetParent(nativeTitle.transform, false);
                     var rect = obj.GetComponent<RectTransform>();
                     rect.anchorMin = rect.anchorMax = new Vector2(1f, 1f);
-                    rect.pivot = new Vector2(1f, 1f);
+                    rect.pivot = new Vector2(1f, 0f);
                     rect.sizeDelta = new Vector2(156f, 28f);
-                    rect.anchoredPosition = new Vector2(-9f, -8f);
+                    rect.anchoredPosition = new Vector2(0f, 2f);
                     var background = obj.GetComponent<Image>();
                     background.color = new Color(.12f, .09f, .22f, .94f);
                     background.raycastTarget = false;
@@ -837,26 +990,38 @@ namespace HexTrolls.Plugin.code
                     text.color = Color.white;
                     text.raycastTarget = false;
                     badge = obj.transform;
+                    guard.Badge = badge;
                 }
-                badge.gameObject.SetActive(true);
-                badge.SetAsLastSibling();
-                var label = badge.Find("Label");
-                if (label != null)
+                if (badge.parent != nativeTitle.transform) badge.SetParent(nativeTitle.transform, false);
+                if (!badge.gameObject.activeSelf) badge.gameObject.SetActive(true);
+                if (badge.GetSiblingIndex() != nativeTitle.transform.childCount - 1) badge.SetAsLastSibling();
+                var badgeLabel = badge.Find("Label");
+                if (badgeLabel != null)
                 {
-                    var text = label.GetComponent<TextMeshProUGUI>();
-                    if (text != null) text.text = "ROSTER SLOT " + (slot + 1);
+                    var text = badgeLabel.GetComponent<TextMeshProUGUI>();
+                    string value = "ROSTER SLOT " + (slot + 1);
+                    if (text != null && text.text != value) text.text = value;
                 }
             }
             catch (Exception ex)
             {
-                Warn("Could not render Roster Slot card badge: " + ex.Message);
+                var guard = __instance.GetComponent<TrainersRosterCardBadgeGuard>();
+                if (guard != null) guard.Hide();
+                if (!badgeRefreshWarningLogged)
+                {
+                    badgeRefreshWarningLogged = true;
+                    Warn("Could not render Roster Slot card badge: " + ex.Message);
+                }
             }
         }
 
-        public static void RefreshLabels()
+        public static void RefreshLabels() { RefreshLabels(true); }
+
+        private static void RefreshLabels(bool reconcile)
         {
             var all = AllGameManagers.Instance;
             var save = all == null ? null : all.GetSaveManager();
+            if (reconcile) ReconcileRosterAvailability(save);
             for (int i = 0; i < SlotCount; ++i)
             {
                 var owner = save == null ? null : FindOwner(save, i);
@@ -978,10 +1143,11 @@ namespace HexTrolls.Plugin.code
         {
             var hud = hudObjects[slot];
             if (hud == null) return;
-            if (miniCardOwners[slot] != owner || miniCardHudOwners[slot] != hud)
+            if (miniCardOwners[slot] != owner || miniCardHudOwners[slot] != hud ||
+                (owner != null && (miniCardBlackout[slot] == null || hud.transform.Find("PocketMonMiniCard") == null)))
             {
                 var old = hud.transform.Find("PocketMonMiniCard");
-                if (old != null) UnityEngine.Object.Destroy(old.gameObject);
+                if (old != null) { old.gameObject.SetActive(false); UnityEngine.Object.Destroy(old.gameObject); }
                 miniCardOwners[slot] = owner;
                 miniCardHudOwners[slot] = hud;
                 miniCardBlackout[slot] = null;
@@ -1052,8 +1218,16 @@ namespace HexTrolls.Plugin.code
             }
             if (miniCardBlackout[slot] != null)
             {
-                miniCardBlackout[slot].color = combatWasRunning && rosterDead[slot]
-                    ? new Color(0f, 0f, 0f, .93f) : new Color(0f, 0f, 0f, 0f);
+                bool dead = combatWasRunning && rosterDead[slot];
+                var portrait = miniCardBlackout[slot].transform.parent.Find("PocketMonCombatSprite");
+                var image = portrait == null ? null : portrait.GetComponent<Image>();
+                if (image != null)
+                {
+                    // Darken the entire oversized portrait, not just its centre.
+                    image.color = dead ? new Color(.08f, .08f, .08f, 1f) : Color.white;
+                    miniCardBlackout[slot].color = Color.clear;
+                }
+                else miniCardBlackout[slot].color = dead ? new Color(0f, 0f, 0f, .93f) : Color.clear;
             }
         }
 
@@ -1525,9 +1699,15 @@ namespace HexTrolls.Plugin.code
         }
         private static int SlotOf(CardState card)
         {
-            for (int i = 0; i < SlotCount; ++i)
-                if (HasMarker(card, i)) return i;
+            for (int i = 0; i < SlotCount; ++i) if (HasMarker(card,i)) return i;
             return -1;
+        }
+        private static int UniqueSlotOf(CardState card)
+        {
+            int slot = -1;
+            for (int i = 0; i < SlotCount; ++i)
+                if (HasMarker(card, i)) { if (slot >= 0) return -1; slot = i; }
+            return slot;
         }
 
         // Public only so the Harmony patch below can resolve a SINGLE saved
@@ -1535,6 +1715,14 @@ namespace HexTrolls.Plugin.code
         internal static bool IsRosterAssigned(CardState card)
         {
             return card != null && ready && SlotOf(card) >= 0;
+        }
+        internal static CardState ResolveSavedRosterOwner(SaveManager save, CardState spawner)
+        {
+            if (save == null || spawner == null || !ready) return null;
+            int slot = UniqueSlotOf(spawner);
+            if (slot < 0) return null;
+            var owner = FindOwner(save, slot);
+            return IsSameRosterCopy(spawner, owner, slot) ? owner : null;
         }
         private static bool RemoveMarker(CardState card, int slot)
         {

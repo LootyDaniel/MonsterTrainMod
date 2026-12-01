@@ -1,6 +1,6 @@
 // Trainers champions: three-card PocketMon draft when a Level II path is chosen.
 // VERSION 1, designed for Monster Train 2 + TrainworksReloaded 0.7.34.
-// Works alongside TrainersChampionCompanionRewards.cs v2 (Level I rewards).
+// Works alongside TrainersChampionPathRewards.cs (Level I rewards).
 // One C# handler is shared by all SIX Level II upgrade IDs; Red and Blue
 // retain their distinct HP/Attack bonuses. No changes to the other tiers.
 
@@ -54,8 +54,8 @@ namespace HexTrolls.Plugin.code
         };
 
         // One draft choice from a random set of 3 DISTINCT Form-1 species.
-        // Every Form-1 unit card already starts at Level 5 in the Trainers
-        // roster JSON, using the Level marker + four LevelStatBonus upgrades.
+        // Form-1 templates begin at Level 1. Level II rewards explicitly add
+        // four form-specific LevelStatBonus upgrades to reach Level 5.
         private static readonly string[] PocketMonFamilies =
         {
             "Cuttlfish", "Hyena", "BloodWorm", "Snapsaurus",
@@ -366,6 +366,35 @@ namespace HexTrolls.Plugin.code
                 {
                     if (feedback != null) feedback.text = "Could not add card. Please select again.";
                     Warn("Permanent deck addition failed for " + chosen.GetName());
+                    return;
+                }
+                // The base template has only the Level 1 marker. Apply the
+                // same form-specific Level 5 progression as champion Level I.
+                var container = Railend.GetContainer();
+                var cards = container == null ? null : container.GetInstance<IRegister<CardData>>();
+                var upgrades = container == null ? null : container.GetInstance<IRegister<CardUpgradeData>>();
+                string formBonusKey = null;
+                if (cards != null)
+                {
+                    foreach (var family in PocketMonFamilies)
+                    {
+                        CardData candidate = FindCard(cards, "TrainersPocketMon" + family + "Form1Card");
+                        if (candidate != null && string.Equals(candidate.GetID(), chosen.GetID(),
+                                StringComparison.OrdinalIgnoreCase))
+                        {
+                            formBonusKey = "TrainersPocketMon" + family + "Form1LevelStatBonus";
+                            break;
+                        }
+                    }
+                }
+                bool applied = upgrades != null &&
+                    TrainersChampionPathRewards.ApplyLevelFive(added, upgrades, formBonusKey);
+                if (!applied)
+                {
+                    // Never leave a Level 1 copy after a failed Level 5 grant.
+                    save.GetDeckState().Remove(added);
+                    if (feedback != null) feedback.text = "Could not add Level 5 card. Please select again.";
+                    Warn("Rolled back incomplete Level 5 draft reward: " + chosen.GetName());
                     return;
                 }
                 var ups = added.GetCardStateModifiers();

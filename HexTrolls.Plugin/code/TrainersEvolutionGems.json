@@ -241,27 +241,27 @@
   "sprites": [
     {
       "id": "TrainersFireGemSprite",
-      "path": "textures/cards/FireGem.png"
+      "path": "textures/card_art/FireGem.png"
     },
     {
       "id": "TrainersIceGemSprite",
-      "path": "textures/cards/IceGem.png"
+      "path": "textures/card_art/IceGem.png"
     },
     {
       "id": "TrainersElectricGemSprite",
-      "path": "textures/cards/ElectricGem.png"
+      "path": "textures/card_art/ElectricGem.png"
     },
     {
       "id": "TrainersWaterGemSprite",
-      "path": "textures/cards/WaterGem.png"
+      "path": "textures/card_art/WaterGem.png"
     },
     {
       "id": "TrainersPlantGemSprite",
-      "path": "textures/cards/PlantGem.png"
+      "path": "textures/card_art/PlantGem.png"
     },
     {
       "id": "TrainersMoonGemSprite",
-      "path": "textures/cards/MoonGem.png"
+      "path": "textures/card_art/MoonGem.png"
     }
   ],
   "game_objects": [

@@ -5,20 +5,66 @@
       "id": "HealingPotionCard",
       "cost": 1,
       "names": {
-        "english": "Healing Potion"
+        "english": "Health Potion"
       },
       "descriptions": {
-        "english": "Restore [effect0.power] Health to unit."
+        "english": "Restore 15 Health to unit."
       },
       "rarity": "common",
       "targets_room": true,
       "targetless": false,
-      "class": "@BountyClan",
       "card_art": "@HealingPotionCardArt",
-      "pools": [
-      ],
+      "pools": [],
       "effects": [
-        "@Restore15HealthToUnit"
+        "@Restore15HealthToUnit",
+        "@QuantityUse3"
+      ],
+      "traits": [
+        "@QuantityTrait3"
+      ]
+    },
+    {
+      "id": "GreaterHealthPotionCard",
+      "cost": 1,
+      "names": {
+        "english": "Greater Health Potion"
+      },
+      "descriptions": {
+        "english": "Restore 30 Health to unit."
+      },
+      "rarity": "common",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@HealingPotionCardArt",
+      "pools": [],
+      "effects": [
+        "@Restore30HealthToUnit",
+        "@QuantityUse2"
+      ],
+      "traits": [
+        "@QuantityTrait2"
+      ]
+    },
+    {
+      "id": "EliteHealthPotionCard",
+      "cost": 1,
+      "names": {
+        "english": "Elite Health Potion"
+      },
+      "descriptions": {
+        "english": "Restore 50 Health to unit."
+      },
+      "rarity": "common",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@HealingPotionCardArt",
+      "pools": [],
+      "effects": [
+        "@Restore50HealthToUnit",
+        "@QuantityUse1"
+      ],
+      "traits": [
+        "@QuantityTrait1"
       ]
     }
   ],
@@ -29,6 +75,20 @@
       "target_mode": "drop_target_character",
       "target_team": "both",
       "param_int": 15
+    },
+    {
+      "id": "Restore30HealthToUnit",
+      "name": "CardEffectHeal",
+      "target_mode": "drop_target_character",
+      "target_team": "both",
+      "param_int": 30
+    },
+    {
+      "id": "Restore50HealthToUnit",
+      "name": "CardEffectHeal",
+      "target_mode": "drop_target_character",
+      "target_team": "both",
+      "param_int": 50
     }
   ],
   "game_objects": [
@@ -37,32 +97,7 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          //"shader": "Shiny Shoe/CardEffects",
           "sprite": "@HealingPotionSprite"
-
-          //"base_layer": {
-          //  "type": "texture",
-          //  "texture": "@HealingPotionSprite"
-          //},
-          //"layers": [
-          //  {
-          //    "type": "glow",
-          //    "texture": "@HealingPotionSprite",
-          //    "motion_texture": "@HealingPotionSprite",
-          //    "additive": false
-          //  },
-          //  {
-          //    "type": "texture",
-          //    "texture": "@HealingPotionSprite",
-          //    "additive": false
-          //  },
-          //  {
-          //    "type": "glow",
-          //    "texture": "@HealingPotionSprite",
-          //    "motion_texture": "@HealingPotionSprite",
-          //    "stretch": false
-          //  }
-          //]
         }
       }
     }
@@ -71,6 +106,43 @@
     {
       "id": "HealingPotionSprite",
       "path": "textures/card_art/OrcHealingPotion.png"
+    }
+  ],
+  "traits": [
+    {
+      "id": "QuantityTrait1",
+      "name": "@CardTraitTrainersQuantity",
+      "param_int": 1
+    },
+    {
+      "id": "QuantityTrait2",
+      "name": "@CardTraitTrainersQuantity",
+      "param_int": 2
+    },
+    {
+      "id": "QuantityTrait3",
+      "name": "@CardTraitTrainersQuantity",
+      "param_int": 3
+    }
+  ],
+  "localization_terms": [
+    {
+      "key": "hextrolls.plugin_Quantity_CardText",
+      "texts": {
+        "english": "Quantity {0}"
+      }
+    },
+    {
+      "key": "hextrolls.plugin_Quantity_TooltipTitle",
+      "texts": {
+        "english": "Quantity"
+      }
+    },
+    {
+      "key": "hextrolls.plugin_Quantity_TooltipText",
+      "texts": {
+        "english": "Remaining uses this run: {0}. Each play permanently spends 1 use. When no uses remain, remove this card from your deck."
+      }
     }
   ]
 }

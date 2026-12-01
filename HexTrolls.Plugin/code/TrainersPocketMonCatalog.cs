@@ -1,6 +1,6 @@
 // TrainersPocketMonCatalog.cs
-// Optional catalog for code that needs to enumerate the 39 new cards.
-// Evolutions and base unit data are in TrainersPocketMon39.json; custom abilities require runtime code.
+// Optional catalog for code that needs to enumerate all 57 registered cards.
+// Level evolution routes and unit data are in the active 39/18 unit JSON files; custom abilities require runtime code.
 // Safe to add to your existing project: no Harmony hooks, no asset registrations.
 using System;
 using System.Collections.Generic;
@@ -62,8 +62,41 @@ namespace HexTrolls.Plugin.code
             new Form("Vampirant", 1, "TrainersPocketMonVampirantForm1Card", "TrainersPocketMonVampirantForm2Card", 16),
             new Form("Vampirant", 2, "TrainersPocketMonVampirantForm2Card", "TrainersPocketMonVampirantForm3Card", 32),
             new Form("Vampirant", 3, "TrainersPocketMonVampirantForm3Card", null, 0),
+            new Form("Parriot", 1, "TrainersPocketMonParriotForm1Card", null, 0),
+            new Form("Chameleon", 1, "TrainersPocketMonChameleonForm1Card", null, 0),
+            new Form("Chameleon", 2, "TrainersPocketMonChameleonForm2Card", null, 0),
+            new Form("Chameleon", 3, "TrainersPocketMonChameleonForm3Card", null, 0),
+            new Form("Yeti", 1, "TrainersPocketMonYetiForm1Card", null, 0),
+            new Form("Yeti", 2, "TrainersPocketMonYetiForm2Card", null, 0),
+            new Form("Yeti", 3, "TrainersPocketMonYetiForm3Card", null, 0),
+            new Form("ForgeSnail", 1, "TrainersPocketMonForgeSnailForm1Card", null, 0),
+            new Form("ForgeSnail", 2, "TrainersPocketMonForgeSnailForm2Card", null, 0),
+            new Form("ForgeSnail", 3, "TrainersPocketMonForgeSnailForm3Card", null, 0),
+            new Form("DragonWhelp", 1, "TrainersPocketMonDragonWhelpForm1Card", null, 0),
+            new Form("DragonFire", 1, "TrainersPocketMonDragonFireForm1Card", null, 0),
+            new Form("DragonIce", 1, "TrainersPocketMonDragonIceForm1Card", null, 0),
+            new Form("DragonElectric", 1, "TrainersPocketMonDragonElectricForm1Card", null, 0),
+            new Form("DragonWater", 1, "TrainersPocketMonDragonWaterForm1Card", null, 0),
+            new Form("DragonPlant", 1, "TrainersPocketMonDragonPlantForm1Card", null, 0),
+            new Form("DragonShadow", 1, "TrainersPocketMonDragonShadowForm1Card", null, 0),
+            new Form("DragonLight", 1, "TrainersPocketMonDragonLightForm1Card", null, 0),
+            new Form("ShieldWisp", 1, "TrainersPocketMonShieldWispForm1Card", null, 0),
+            new Form("SpearWisp", 1, "TrainersPocketMonSpearWispForm1Card", null, 0),
+            new Form("GassyWhelp", 1, "TrainersPocketMonGassyWhelpForm1Card", "TrainersPocketMonGassyWhelpForm2Card", 32),
+            new Form("GassyWhelp", 2, "TrainersPocketMonGassyWhelpForm2Card", null, 0),
+            new Form("BladeSpider", 1, "TrainersPocketMonBladeSpiderForm1Card", "TrainersPocketMonBladeSpiderForm2Card", 32),
+            new Form("BladeSpider", 2, "TrainersPocketMonBladeSpiderForm2Card", null, 0),
+            new Form("FavoredImpling", 1, "TrainersPocketMonFavoredImplingForm1Card", "TrainersPocketMonFavoredImplingForm2Card", 32),
+            new Form("FavoredImpling", 2, "TrainersPocketMonFavoredImplingForm2Card", null, 0),
+            new Form("Wax", 1, "TrainersPocketMonWaxForm1Card", "TrainersPocketMonWaxForm2Card", 32),
+            new Form("Wax", 2, "TrainersPocketMonWaxForm2Card", null, 0),
         };
         public static IReadOnlyList<Form> AllForms { get { return AllFormsInternal; } }
+        // All runtime registries use this shared list; Gem routes remain independent.
+        public static readonly string[] CreatureLines = System.Linq.Enumerable.ToArray(
+            System.Linq.Enumerable.Select(
+                System.Linq.Enumerable.GroupBy(AllFormsInternal, f => f.Line),
+                g => g.Key + ":" + System.Linq.Enumerable.Count(g)));
         public static bool TryFind(string shortCardId, out Form form)
         {
             form = null;

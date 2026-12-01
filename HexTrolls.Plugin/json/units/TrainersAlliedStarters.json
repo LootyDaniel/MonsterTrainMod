@@ -1,0 +1,2006 @@
+{
+  "cards": [
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1Card",
+      "names": {
+        "english": "061 Gassy Whelp"
+      },
+      "cost": 1,
+      "card_type": "monster",
+      "rarity": "common",
+      "class": "@TrainersClan",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersPocketMonGassyWhelpForm1CardArt",
+      "pools": [],
+      "effects": [
+        "@TrainersPocketMonGassyWhelpForm1SpawnEffect"
+      ],
+      "initial_upgrades": [
+        "@TrainersLevelBaseMarker"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1IndigestionAbility",
+      "names": {
+        "english": "Indigestion"
+      },
+      "descriptions": {
+        "english": "Sacrifice. Deal 1 damage to enemy units."
+      },
+      "is_an_ability": true,
+      "card_type": "spell",
+      "cost": 0,
+      "cooldown": 1,
+      "initial_cooldown": 0,
+      "targetless": true,
+      "targets_room": true,
+      "effects": [
+        "@TrainersPocketMonGassyWhelpForm1Sacrifice",
+        "@TrainersPocketMonGassyWhelpForm1GasDamage"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2Card",
+      "names": {
+        "english": "062 Gas Dragon"
+      },
+      "cost": 1,
+      "card_type": "monster",
+      "rarity": "common",
+      "class": "@TrainersClan",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersPocketMonGassyWhelpForm2CardArt",
+      "pools": [],
+      "effects": [
+        "@TrainersPocketMonGassyWhelpForm2SpawnEffect"
+      ],
+      "initial_upgrades": [
+        "@TrainersLevelBaseMarker"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm1Card",
+      "names": {
+        "english": "063 Blade Spider"
+      },
+      "cost": 0,
+      "card_type": "monster",
+      "rarity": "common",
+      "class": "@TrainersClan",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersPocketMonBladeSpiderForm1CardArt",
+      "pools": [],
+      "effects": [
+        "@TrainersPocketMonBladeSpiderForm1SpawnEffect"
+      ],
+      "initial_upgrades": [
+        "@TrainersLevelBaseMarker"
+      ]
+    },
+    {
+      "id": "TrainersSpiderScissorHandsCard",
+      "cost": 0,
+      "card_type": "equipment",
+      "names": {
+        "english": "Scissor Hands"
+      },
+      "descriptions": {
+        "english": " "
+      },
+      "rarity": "common",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersSpiderScissorHandsArt",
+      "effects": [
+        "@TrainersSpiderScissorHandsEquip"
+      ],
+      "class": "@TrainersClan",
+      "pools": []
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm2Card",
+      "names": {
+        "english": "064 Reaper Spider"
+      },
+      "cost": 0,
+      "card_type": "monster",
+      "rarity": "common",
+      "class": "@TrainersClan",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersPocketMonBladeSpiderForm2CardArt",
+      "pools": [],
+      "effects": [
+        "@TrainersPocketMonBladeSpiderForm2SpawnEffect"
+      ],
+      "initial_upgrades": [
+        "@TrainersLevelBaseMarker"
+      ]
+    },
+    {
+      "id": "TrainersSpiderReaperBladesCard",
+      "cost": 0,
+      "card_type": "equipment",
+      "names": {
+        "english": "Reaper Blades"
+      },
+      "descriptions": {
+        "english": " "
+      },
+      "rarity": "common",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersSpiderReaperBladesArt",
+      "effects": [
+        "@TrainersSpiderReaperBladesEquip"
+      ],
+      "class": "@TrainersClan",
+      "pools": []
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1Card",
+      "names": {
+        "english": "065 Favored Impling"
+      },
+      "cost": 1,
+      "card_type": "monster",
+      "rarity": "common",
+      "class": "@TrainersClan",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersPocketMonFavoredImplingForm1CardArt",
+      "pools": [],
+      "effects": [
+        "@TrainersPocketMonFavoredImplingForm1SpawnEffect"
+      ],
+      "initial_upgrades": [
+        "@TrainersLevelBaseMarker"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2Card",
+      "names": {
+        "english": "066 Royal Imp"
+      },
+      "cost": 1,
+      "card_type": "monster",
+      "rarity": "common",
+      "class": "@TrainersClan",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersPocketMonFavoredImplingForm2CardArt",
+      "pools": [],
+      "effects": [
+        "@TrainersPocketMonFavoredImplingForm2SpawnEffect"
+      ],
+      "initial_upgrades": [
+        "@TrainersLevelBaseMarker"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonWaxForm1Card",
+      "names": {
+        "english": "067 Wax"
+      },
+      "cost": 0,
+      "card_type": "monster",
+      "rarity": "common",
+      "class": "@TrainersClan",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersPocketMonWaxForm1CardArt",
+      "pools": [],
+      "effects": [
+        "@TrainersPocketMonWaxForm1SpawnEffect"
+      ],
+      "initial_upgrades": [
+        "@TrainersLevelBaseMarker"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonWaxForm2Card",
+      "names": {
+        "english": "068 Waxor"
+      },
+      "cost": 0,
+      "card_type": "monster",
+      "rarity": "common",
+      "class": "@TrainersClan",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersPocketMonWaxForm2CardArt",
+      "pools": [],
+      "effects": [
+        "@TrainersPocketMonWaxForm2SpawnEffect"
+      ],
+      "initial_upgrades": [
+        "@TrainersLevelBaseMarker"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1Character",
+      "names": {
+        "english": "061 Gassy Whelp"
+      },
+      "character_art": "@TrainersPocketMonGassyWhelpForm1CharacterArt",
+      "size": 1,
+      "health": 1,
+      "attack_damage": 4,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_fire",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_fire",
+          "count": 1
+        },
+        {
+          "status": "@evolve",
+          "count": 32
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonGassyWhelpForm1ReconcileSpawn",
+        "@TrainersPocketMonGassyWhelpForm1EarnEXP",
+        "@TrainersPocketMonGassyWhelpForm1ReconcileCelebrate",
+        "@TrainersPocketMonGassyWhelpForm1EvolveCelebrate"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "ability": "@TrainersPocketMonGassyWhelpForm1IndigestionAbility"
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2Character",
+      "names": {
+        "english": "062 Gas Dragon"
+      },
+      "character_art": "@TrainersPocketMonGassyWhelpForm2CharacterArt",
+      "size": 1,
+      "health": 1,
+      "attack_damage": 8,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_fire",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_fire",
+          "count": 1
+        },
+        {
+          "status": "@gas_dragon_aura",
+          "count": 1
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonGassyWhelpForm2ReconcileSpawn",
+        "@TrainersPocketMonGassyWhelpForm2EarnEXP",
+        "@TrainersPocketMonGassyWhelpForm2ReconcileCelebrate"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm1Character",
+      "names": {
+        "english": "063 Blade Spider"
+      },
+      "character_art": "@TrainersPocketMonBladeSpiderForm1CharacterArt",
+      "size": 1,
+      "health": 1,
+      "attack_damage": 0,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_plant",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_plant",
+          "count": 1
+        },
+        {
+          "status": "@evolve",
+          "count": 32
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonBladeSpiderForm1ReconcileSpawn",
+        "@TrainersPocketMonBladeSpiderForm1EarnEXP",
+        "@TrainersPocketMonBladeSpiderForm1ReconcileCelebrate",
+        "@TrainersPocketMonBladeSpiderForm1EvolveCelebrate"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "grafted_equipment": "@TrainersSpiderScissorHandsCard"
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm2Character",
+      "names": {
+        "english": "064 Reaper Spider"
+      },
+      "character_art": "@TrainersPocketMonBladeSpiderForm2CharacterArt",
+      "size": 1,
+      "health": 1,
+      "attack_damage": 0,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_plant",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_plant",
+          "count": 1
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonBladeSpiderForm2ReconcileSpawn",
+        "@TrainersPocketMonBladeSpiderForm2EarnEXP",
+        "@TrainersPocketMonBladeSpiderForm2ReconcileCelebrate"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "grafted_equipment": "@TrainersSpiderReaperBladesCard"
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1Character",
+      "names": {
+        "english": "065 Favored Impling"
+      },
+      "character_art": "@TrainersPocketMonFavoredImplingForm1CharacterArt",
+      "size": 1,
+      "health": 1,
+      "attack_damage": 1,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_fire",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_fire",
+          "count": 1
+        },
+        {
+          "status": "@evolve",
+          "count": 32
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonFavoredImplingForm1ReconcileSpawn",
+        "@TrainersPocketMonFavoredImplingForm1EarnEXP",
+        "@TrainersPocketMonFavoredImplingForm1ReconcileCelebrate",
+        "@TrainersPocketMonFavoredImplingForm1EvolveCelebrate",
+        "@TrainersPocketMonFavoredImplingForm1SummonStrike"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2Character",
+      "names": {
+        "english": "066 Royal Imp"
+      },
+      "character_art": "@TrainersPocketMonFavoredImplingForm2CharacterArt",
+      "size": 1,
+      "health": 1,
+      "attack_damage": 1,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_fire",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_fire",
+          "count": 1
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonFavoredImplingForm2ReconcileSpawn",
+        "@TrainersPocketMonFavoredImplingForm2EarnEXP",
+        "@TrainersPocketMonFavoredImplingForm2ReconcileCelebrate",
+        "@TrainersPocketMonFavoredImplingForm2SummonStrike"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonWaxForm1Character",
+      "names": {
+        "english": "067 Wax"
+      },
+      "character_art": "@TrainersPocketMonWaxForm1CharacterArt",
+      "size": 1,
+      "health": 3,
+      "attack_damage": 12,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_fire",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_fire",
+          "count": 1
+        },
+        {
+          "status": "@evolve",
+          "count": 32
+        },
+        {
+          "status": "ephemeral",
+          "count": 2
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonWaxForm1ReconcileSpawn",
+        "@TrainersPocketMonWaxForm1EarnEXP",
+        "@TrainersPocketMonWaxForm1ReconcileCelebrate",
+        "@TrainersPocketMonWaxForm1EvolveCelebrate"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonWaxForm2Character",
+      "names": {
+        "english": "068 Waxor"
+      },
+      "character_art": "@TrainersPocketMonWaxForm2CharacterArt",
+      "size": 1,
+      "health": 3,
+      "attack_damage": 12,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_fire",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_fire",
+          "count": 1
+        },
+        {
+          "status": "ephemeral",
+          "count": 2
+        },
+        {
+          "status": "@waxor_burst",
+          "count": 1
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonWaxForm2ReconcileSpawn",
+        "@TrainersPocketMonWaxForm2EarnEXP",
+        "@TrainersPocketMonWaxForm2ReconcileCelebrate"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1ReconcileSpawn",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonGassyWhelpForm1ReconcileSpawnEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1EarnEXP",
+      "trigger": "on_any_hero_death_on_floor",
+      "effects": [
+        "@TrainersPocketMonGassyWhelpForm1EarnEXPEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1ReconcileCelebrate",
+      "trigger": "on_encounter_complete",
+      "effects": [
+        "@TrainersPocketMonGassyWhelpForm1ReconcileCelebrateEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1EvolveCelebrate",
+      "trigger": "on_encounter_complete",
+      "effects": [
+        "@TrainersPocketMonGassyWhelpForm1EvolveEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2ReconcileSpawn",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonGassyWhelpForm2ReconcileSpawnEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2EarnEXP",
+      "trigger": "on_any_hero_death_on_floor",
+      "effects": [
+        "@TrainersPocketMonGassyWhelpForm2EarnEXPEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2ReconcileCelebrate",
+      "trigger": "on_encounter_complete",
+      "effects": [
+        "@TrainersPocketMonGassyWhelpForm2ReconcileCelebrateEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm1ReconcileSpawn",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonBladeSpiderForm1ReconcileSpawnEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm1EarnEXP",
+      "trigger": "on_any_hero_death_on_floor",
+      "effects": [
+        "@TrainersPocketMonBladeSpiderForm1EarnEXPEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm1ReconcileCelebrate",
+      "trigger": "on_encounter_complete",
+      "effects": [
+        "@TrainersPocketMonBladeSpiderForm1ReconcileCelebrateEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm1EvolveCelebrate",
+      "trigger": "on_encounter_complete",
+      "effects": [
+        "@TrainersPocketMonBladeSpiderForm1EvolveEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm2ReconcileSpawn",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonBladeSpiderForm2ReconcileSpawnEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm2EarnEXP",
+      "trigger": "on_any_hero_death_on_floor",
+      "effects": [
+        "@TrainersPocketMonBladeSpiderForm2EarnEXPEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm2ReconcileCelebrate",
+      "trigger": "on_encounter_complete",
+      "effects": [
+        "@TrainersPocketMonBladeSpiderForm2ReconcileCelebrateEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1ReconcileSpawn",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonFavoredImplingForm1ReconcileSpawnEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1EarnEXP",
+      "trigger": "on_any_hero_death_on_floor",
+      "effects": [
+        "@TrainersPocketMonFavoredImplingForm1EarnEXPEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1ReconcileCelebrate",
+      "trigger": "on_encounter_complete",
+      "effects": [
+        "@TrainersPocketMonFavoredImplingForm1ReconcileCelebrateEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1EvolveCelebrate",
+      "trigger": "on_encounter_complete",
+      "effects": [
+        "@TrainersPocketMonFavoredImplingForm1EvolveEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1SummonStrike",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonFavoredImplingForm1SummonDamage1"
+      ],
+      "descriptions": {
+        "english": "Deal 16 damage to the front enemy."
+      }
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2ReconcileSpawn",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonFavoredImplingForm2ReconcileSpawnEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2EarnEXP",
+      "trigger": "on_any_hero_death_on_floor",
+      "effects": [
+        "@TrainersPocketMonFavoredImplingForm2EarnEXPEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2ReconcileCelebrate",
+      "trigger": "on_encounter_complete",
+      "effects": [
+        "@TrainersPocketMonFavoredImplingForm2ReconcileCelebrateEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2SummonStrike",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonFavoredImplingForm2SummonDamage1",
+        "@TrainersPocketMonFavoredImplingForm2SummonDamage2"
+      ],
+      "descriptions": {
+        "english": "Deal 16 damage to all enemies twice."
+      }
+    },
+    {
+      "id": "TrainersPocketMonWaxForm1ReconcileSpawn",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonWaxForm1ReconcileSpawnEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonWaxForm1EarnEXP",
+      "trigger": "on_any_hero_death_on_floor",
+      "effects": [
+        "@TrainersPocketMonWaxForm1EarnEXPEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonWaxForm1ReconcileCelebrate",
+      "trigger": "on_encounter_complete",
+      "effects": [
+        "@TrainersPocketMonWaxForm1ReconcileCelebrateEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonWaxForm1EvolveCelebrate",
+      "trigger": "on_encounter_complete",
+      "effects": [
+        "@TrainersPocketMonWaxForm1EvolveEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonWaxForm2ReconcileSpawn",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonWaxForm2ReconcileSpawnEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonWaxForm2EarnEXP",
+      "trigger": "on_any_hero_death_on_floor",
+      "effects": [
+        "@TrainersPocketMonWaxForm2EarnEXPEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonWaxForm2ReconcileCelebrate",
+      "trigger": "on_encounter_complete",
+      "effects": [
+        "@TrainersPocketMonWaxForm2ReconcileCelebrateEffect"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1SpawnEffect",
+      "name": "CardEffectSpawnMonster",
+      "target_mode": "room",
+      "param_character": "@TrainersPocketMonGassyWhelpForm1Character"
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1ReconcileSpawnEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonGassyWhelpForm1LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1EarnEXPEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonGassyWhelpForm1LevelStatBonus",
+      "param_int": 0
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1ReconcileCelebrateEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonGassyWhelpForm1LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1EvolveEffect",
+      "name": "@CardEffectTrainersEvolveOnCelebrate",
+      "target_mode": "self",
+      "target_team": "monsters",
+      "param_card": "@TrainersPocketMonGassyWhelpForm2Card"
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1Sacrifice",
+      "name": "CardEffectSacrifice",
+      "target_mode": "self",
+      "target_team": "monsters",
+      "param_bool": true
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1GasDamage",
+      "name": "CardEffectDamage",
+      "target_mode": "room",
+      "target_team": "heroes",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2SpawnEffect",
+      "name": "CardEffectSpawnMonster",
+      "target_mode": "room",
+      "param_character": "@TrainersPocketMonGassyWhelpForm2Character"
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2ReconcileSpawnEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonGassyWhelpForm2LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2EarnEXPEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonGassyWhelpForm2LevelStatBonus",
+      "param_int": 0
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2ReconcileCelebrateEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonGassyWhelpForm2LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm1SpawnEffect",
+      "name": "CardEffectSpawnMonster",
+      "target_mode": "room",
+      "param_character": "@TrainersPocketMonBladeSpiderForm1Character"
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm1ReconcileSpawnEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonBladeSpiderForm1LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm1EarnEXPEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonBladeSpiderForm1LevelStatBonus",
+      "param_int": 0
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm1ReconcileCelebrateEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonBladeSpiderForm1LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm1EvolveEffect",
+      "name": "@CardEffectTrainersEvolveOnCelebrate",
+      "target_mode": "self",
+      "target_team": "monsters",
+      "param_card": "@TrainersPocketMonBladeSpiderForm2Card"
+    },
+    {
+      "id": "TrainersSpiderScissorHandsEquip",
+      "name": "CardEffectAttachEquipment",
+      "target_mode": "drop_target_character",
+      "target_team": "monsters",
+      "param_upgrade": "@TrainersSpiderScissorHandsUpgrade"
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm2SpawnEffect",
+      "name": "CardEffectSpawnMonster",
+      "target_mode": "room",
+      "param_character": "@TrainersPocketMonBladeSpiderForm2Character"
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm2ReconcileSpawnEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonBladeSpiderForm2LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm2EarnEXPEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonBladeSpiderForm2LevelStatBonus",
+      "param_int": 0
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm2ReconcileCelebrateEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonBladeSpiderForm2LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersSpiderReaperBladesEquip",
+      "name": "CardEffectAttachEquipment",
+      "target_mode": "drop_target_character",
+      "target_team": "monsters",
+      "param_upgrade": "@TrainersSpiderReaperBladesUpgrade"
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1SpawnEffect",
+      "name": "CardEffectSpawnMonster",
+      "target_mode": "room",
+      "param_character": "@TrainersPocketMonFavoredImplingForm1Character"
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1ReconcileSpawnEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonFavoredImplingForm1LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1EarnEXPEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonFavoredImplingForm1LevelStatBonus",
+      "param_int": 0
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1ReconcileCelebrateEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonFavoredImplingForm1LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1EvolveEffect",
+      "name": "@CardEffectTrainersEvolveOnCelebrate",
+      "target_mode": "self",
+      "target_team": "monsters",
+      "param_card": "@TrainersPocketMonFavoredImplingForm2Card"
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1SummonDamage1",
+      "name": "CardEffectDamage",
+      "target_mode": "front_in_room",
+      "target_team": "heroes",
+      "param_int": 16
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2SpawnEffect",
+      "name": "CardEffectSpawnMonster",
+      "target_mode": "room",
+      "param_character": "@TrainersPocketMonFavoredImplingForm2Character"
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2ReconcileSpawnEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonFavoredImplingForm2LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2EarnEXPEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonFavoredImplingForm2LevelStatBonus",
+      "param_int": 0
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2ReconcileCelebrateEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonFavoredImplingForm2LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2SummonDamage1",
+      "name": "CardEffectDamage",
+      "target_mode": "room",
+      "target_team": "heroes",
+      "param_int": 16
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2SummonDamage2",
+      "name": "CardEffectDamage",
+      "target_mode": "room",
+      "target_team": "heroes",
+      "param_int": 16
+    },
+    {
+      "id": "TrainersPocketMonWaxForm1SpawnEffect",
+      "name": "CardEffectSpawnMonster",
+      "target_mode": "room",
+      "param_character": "@TrainersPocketMonWaxForm1Character"
+    },
+    {
+      "id": "TrainersPocketMonWaxForm1ReconcileSpawnEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonWaxForm1LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonWaxForm1EarnEXPEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonWaxForm1LevelStatBonus",
+      "param_int": 0
+    },
+    {
+      "id": "TrainersPocketMonWaxForm1ReconcileCelebrateEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonWaxForm1LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonWaxForm1EvolveEffect",
+      "name": "@CardEffectTrainersEvolveOnCelebrate",
+      "target_mode": "self",
+      "target_team": "monsters",
+      "param_card": "@TrainersPocketMonWaxForm2Card"
+    },
+    {
+      "id": "TrainersPocketMonWaxForm2SpawnEffect",
+      "name": "CardEffectSpawnMonster",
+      "target_mode": "room",
+      "param_character": "@TrainersPocketMonWaxForm2Character"
+    },
+    {
+      "id": "TrainersPocketMonWaxForm2ReconcileSpawnEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonWaxForm2LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonWaxForm2EarnEXPEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonWaxForm2LevelStatBonus",
+      "param_int": 0
+    },
+    {
+      "id": "TrainersPocketMonWaxForm2ReconcileCelebrateEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonWaxForm2LevelStatBonus",
+      "param_int": 1
+    }
+  ],
+  "game_objects": [
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1CardArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_FireBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_1",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_GassyWhelpForm1CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1CharacterArt",
+      "type": "character_art",
+      "extensions": {
+        "character_art": {
+          "sprite": "@TrainersAnim_GassyWhelp_F1_Idle1",
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.6,
+              "z": 0
+            },
+            "scale": {
+              "x": 2,
+              "y": 2,
+              "z": 1
+            }
+          },
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_GassyWhelp_F1_Idle1",
+                "@TrainersAnim_GassyWhelp_F1_Idle2",
+                "@TrainersAnim_GassyWhelp_F1_Idle3",
+                "@TrainersAnim_GassyWhelp_F1_Idle4",
+                "@TrainersAnim_GassyWhelp_F1_Idle5",
+                "@TrainersAnim_GassyWhelp_F1_Idle6",
+                "@TrainersAnim_GassyWhelp_F1_Idle7",
+                "@TrainersAnim_GassyWhelp_F1_Idle8",
+                "@TrainersAnim_GassyWhelp_F1_Idle9"
+              ],
+              "framerate": 7,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_GassyWhelp_F1_Attack1",
+                "@TrainersAnim_GassyWhelp_F1_Attack2",
+                "@TrainersAnim_GassyWhelp_F1_Attack3",
+                "@TrainersAnim_GassyWhelp_F1_Attack4",
+                "@TrainersAnim_GassyWhelp_F1_Attack5",
+                "@TrainersAnim_GassyWhelp_F1_Attack6",
+                "@TrainersAnim_GassyWhelp_F1_Attack7",
+                "@TrainersAnim_GassyWhelp_F1_Attack8",
+                "@TrainersAnim_GassyWhelp_F1_Attack9"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_GassyWhelp_F1_Hurt1",
+                "@TrainersAnim_GassyWhelp_F1_Hurt2",
+                "@TrainersAnim_GassyWhelp_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            },
+            {
+              "animation": "spell",
+              "frames": [
+                "@TrainersAnim_GassyWhelp_F1_Cast1",
+                "@TrainersAnim_GassyWhelp_F1_Cast2",
+                "@TrainersAnim_GassyWhelp_F1_Cast3",
+                "@TrainersAnim_GassyWhelp_F1_Cast4",
+                "@TrainersAnim_GassyWhelp_F1_Cast5",
+                "@TrainersAnim_GassyWhelp_F1_Cast6",
+                "@TrainersAnim_GassyWhelp_F1_Cast7",
+                "@TrainersAnim_GassyWhelp_F1_Cast8",
+                "@TrainersAnim_GassyWhelp_F1_Cast9"
+              ],
+              "framerate": 9,
+              "loop": false
+            },
+            {
+              "animation": "death",
+              "frames": [
+                "@TrainersAnim_GassyWhelp_F1_Death1",
+                "@TrainersAnim_GassyWhelp_F1_Death2",
+                "@TrainersAnim_GassyWhelp_F1_Death3",
+                "@TrainersAnim_GassyWhelp_F1_Death4",
+                "@TrainersAnim_GassyWhelp_F1_Death5",
+                "@TrainersAnim_GassyWhelp_F1_Death6",
+                "@TrainersAnim_GassyWhelp_F1_Death7",
+                "@TrainersAnim_GassyWhelp_F1_Death8",
+                "@TrainersAnim_GassyWhelp_F1_Death9"
+              ],
+              "framerate": 9,
+              "loop": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2CardArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_FireBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_1",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_GassyWhelpForm2CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2CharacterArt",
+      "type": "character_art",
+      "extensions": {
+        "character_art": {
+          "sprite": "@TrainersAnim_GassyWhelp_F2_Idle1",
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.6,
+              "z": 0
+            },
+            "scale": {
+              "x": 2,
+              "y": 2,
+              "z": 1
+            }
+          },
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_GassyWhelp_F2_Idle1",
+                "@TrainersAnim_GassyWhelp_F2_Idle2",
+                "@TrainersAnim_GassyWhelp_F2_Idle3",
+                "@TrainersAnim_GassyWhelp_F2_Idle4",
+                "@TrainersAnim_GassyWhelp_F2_Idle5",
+                "@TrainersAnim_GassyWhelp_F2_Idle6",
+                "@TrainersAnim_GassyWhelp_F2_Idle7",
+                "@TrainersAnim_GassyWhelp_F2_Idle8",
+                "@TrainersAnim_GassyWhelp_F2_Idle9"
+              ],
+              "framerate": 7,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_GassyWhelp_F2_Attack1",
+                "@TrainersAnim_GassyWhelp_F2_Attack2",
+                "@TrainersAnim_GassyWhelp_F2_Attack3",
+                "@TrainersAnim_GassyWhelp_F2_Attack4",
+                "@TrainersAnim_GassyWhelp_F2_Attack5",
+                "@TrainersAnim_GassyWhelp_F2_Attack6",
+                "@TrainersAnim_GassyWhelp_F2_Attack7",
+                "@TrainersAnim_GassyWhelp_F2_Attack8",
+                "@TrainersAnim_GassyWhelp_F2_Attack9"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_GassyWhelp_F2_Hurt1",
+                "@TrainersAnim_GassyWhelp_F2_Hurt2",
+                "@TrainersAnim_GassyWhelp_F2_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            },
+            {
+              "animation": "spell",
+              "frames": [
+                "@TrainersAnim_GassyWhelp_F2_Cast1",
+                "@TrainersAnim_GassyWhelp_F2_Cast2",
+                "@TrainersAnim_GassyWhelp_F2_Cast3",
+                "@TrainersAnim_GassyWhelp_F2_Cast4",
+                "@TrainersAnim_GassyWhelp_F2_Cast5",
+                "@TrainersAnim_GassyWhelp_F2_Cast6",
+                "@TrainersAnim_GassyWhelp_F2_Cast7",
+                "@TrainersAnim_GassyWhelp_F2_Cast8",
+                "@TrainersAnim_GassyWhelp_F2_Cast9"
+              ],
+              "framerate": 9,
+              "loop": false
+            },
+            {
+              "animation": "death",
+              "frames": [
+                "@TrainersAnim_GassyWhelp_F2_Death1",
+                "@TrainersAnim_GassyWhelp_F2_Death2",
+                "@TrainersAnim_GassyWhelp_F2_Death3",
+                "@TrainersAnim_GassyWhelp_F2_Death4",
+                "@TrainersAnim_GassyWhelp_F2_Death5",
+                "@TrainersAnim_GassyWhelp_F2_Death6",
+                "@TrainersAnim_GassyWhelp_F2_Death7",
+                "@TrainersAnim_GassyWhelp_F2_Death8",
+                "@TrainersAnim_GassyWhelp_F2_Death9"
+              ],
+              "framerate": 9,
+              "loop": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm1CardArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "sprite": "@TrainersAlliedStarterPlantPlaceholder"
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm1CharacterArt",
+      "type": "character_art",
+      "extensions": {
+        "character_art": {
+          "sprite": "@TrainersAlliedStarterPlantPlaceholder",
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.6,
+              "z": 0
+            },
+            "scale": {
+              "x": 2,
+              "y": 2,
+              "z": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "TrainersSpiderScissorHandsArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "sprite": "@TrainersAlliedStarterPlantPlaceholder"
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm2CardArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "sprite": "@TrainersAlliedStarterPlantPlaceholder"
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm2CharacterArt",
+      "type": "character_art",
+      "extensions": {
+        "character_art": {
+          "sprite": "@TrainersAlliedStarterPlantPlaceholder",
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.6,
+              "z": 0
+            },
+            "scale": {
+              "x": 2,
+              "y": 2,
+              "z": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "TrainersSpiderReaperBladesArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "sprite": "@TrainersAlliedStarterPlantPlaceholder"
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1CardArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "sprite": "@TrainersAlliedStarterFirePlaceholder"
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1CharacterArt",
+      "type": "character_art",
+      "extensions": {
+        "character_art": {
+          "sprite": "@TrainersAlliedStarterFirePlaceholder",
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.6,
+              "z": 0
+            },
+            "scale": {
+              "x": 2,
+              "y": 2,
+              "z": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2CardArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "sprite": "@TrainersAlliedStarterFirePlaceholder"
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2CharacterArt",
+      "type": "character_art",
+      "extensions": {
+        "character_art": {
+          "sprite": "@TrainersAlliedStarterFirePlaceholder",
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.6,
+              "z": 0
+            },
+            "scale": {
+              "x": 2,
+              "y": 2,
+              "z": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonWaxForm1CardArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "sprite": "@TrainersAlliedStarterFirePlaceholder"
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonWaxForm1CharacterArt",
+      "type": "character_art",
+      "extensions": {
+        "character_art": {
+          "sprite": "@TrainersAlliedStarterFirePlaceholder",
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.6,
+              "z": 0
+            },
+            "scale": {
+              "x": 2,
+              "y": 2,
+              "z": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonWaxForm2CardArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "sprite": "@TrainersAlliedStarterFirePlaceholder"
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonWaxForm2CharacterArt",
+      "type": "character_art",
+      "extensions": {
+        "character_art": {
+          "sprite": "@TrainersAlliedStarterFirePlaceholder",
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.6,
+              "z": 0
+            },
+            "scale": {
+              "x": 2,
+              "y": 2,
+              "z": 1
+            }
+          }
+        }
+      }
+    }
+  ],
+  "sprites": [
+    {
+      "id": "TrainersAlliedStarterFirePlaceholder",
+      "path": "textures/icons/Element_Fire.png"
+    },
+    {
+      "id": "TrainersAlliedStarterPlantPlaceholder",
+      "path": "textures/icons/Element_Plant.png"
+    },
+    {
+      "id": "TrainersAlliedStarterFireIcon",
+      "path": "textures/icons/Element_Damage_Fire.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Idle4",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Idle4.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Idle5",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Idle5.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Idle6",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Idle6.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Idle7",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Idle7.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Idle8",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Idle8.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Idle9",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Idle9.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Attack4",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Attack4.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Attack5",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Attack5.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Attack6",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Attack6.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Attack7",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Attack7.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Attack8",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Attack8.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Attack9",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Attack9.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Cast1",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Cast1.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Cast2",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Cast2.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Cast3",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Cast3.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Cast4",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Cast4.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Cast5",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Cast5.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Cast6",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Cast6.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Cast7",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Cast7.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Cast8",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Cast8.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Cast9",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Cast9.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Death1",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Death1.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Death2",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Death2.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Death3",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Death3.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Death4",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Death4.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Death5",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Death5.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Death6",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Death6.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Death7",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Death7.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Death8",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Death8.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F1_Death9",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F1_Death9.png"
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1Sprite",
+      "path": "textures/units/PocketMon_GassyWhelp_Form1.png"
+    },
+    {
+      "id": "TrainersRecovered_GassyWhelpForm1CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_GassyWhelpForm1CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Idle1",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Idle2",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Idle3",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Idle4",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Idle4.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Idle5",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Idle5.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Idle6",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Idle6.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Idle7",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Idle7.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Idle8",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Idle8.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Idle9",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Idle9.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Attack1",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Attack2",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Attack3",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Attack4",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Attack4.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Attack5",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Attack5.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Attack6",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Attack6.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Attack7",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Attack7.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Attack8",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Attack8.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Attack9",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Attack9.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Hurt1",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Hurt2",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Hurt3",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Cast1",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Cast1.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Cast2",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Cast2.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Cast3",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Cast3.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Cast4",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Cast4.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Cast5",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Cast5.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Cast6",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Cast6.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Cast7",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Cast7.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Cast8",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Cast8.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Cast9",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Cast9.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Death1",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Death1.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Death2",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Death2.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Death3",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Death3.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Death4",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Death4.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Death5",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Death5.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Death6",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Death6.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Death7",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Death7.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Death8",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Death8.png"
+    },
+    {
+      "id": "TrainersAnim_GassyWhelp_F2_Death9",
+      "path": "textures/character_art/TrainersAnim_GassyWhelp_F2_Death9.png"
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2Sprite",
+      "path": "textures/units/PocketMon_GassyWhelp_Form2.png"
+    },
+    {
+      "id": "TrainersRecovered_GassyWhelpForm2CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_GassyWhelpForm2CardArt_Foreground_468.png"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1LevelStatBonus",
+      "titles": {
+        "english": "Gassy Whelp Training Level Gain"
+      },
+      "bonus_damage": 4,
+      "bonus_hp": 1,
+      "status_effect_upgrades": [
+        {
+          "status": "@level",
+          "count": 1,
+          "from_permanent_upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2LevelStatBonus",
+      "titles": {
+        "english": "Gas Dragon Training Level Gain"
+      },
+      "bonus_damage": 8,
+      "bonus_hp": 1,
+      "status_effect_upgrades": [
+        {
+          "status": "@level",
+          "count": 1,
+          "from_permanent_upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm1LevelStatBonus",
+      "titles": {
+        "english": "Blade Spider Training Level Gain"
+      },
+      "bonus_damage": 0,
+      "bonus_hp": 1,
+      "status_effect_upgrades": [
+        {
+          "status": "@level",
+          "count": 1,
+          "from_permanent_upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "TrainersSpiderScissorHandsUpgrade",
+      "bonus_damage": 9,
+      "bonus_hp": 0,
+      "icon": "@TrainersAlliedStarterPlantPlaceholder"
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm2LevelStatBonus",
+      "titles": {
+        "english": "Reaper Spider Training Level Gain"
+      },
+      "bonus_damage": 0,
+      "bonus_hp": 1,
+      "status_effect_upgrades": [
+        {
+          "status": "@level",
+          "count": 1,
+          "from_permanent_upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "TrainersSpiderReaperBladesUpgrade",
+      "bonus_damage": 16,
+      "bonus_hp": 1,
+      "icon": "@TrainersAlliedStarterPlantPlaceholder",
+      "status_effect_upgrades": [
+        {
+          "status": "multistrike",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1LevelStatBonus",
+      "titles": {
+        "english": "Favored Impling Training Level Gain"
+      },
+      "bonus_damage": 1,
+      "bonus_hp": 1,
+      "status_effect_upgrades": [
+        {
+          "status": "@level",
+          "count": 1,
+          "from_permanent_upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2LevelStatBonus",
+      "titles": {
+        "english": "Royal Imp Training Level Gain"
+      },
+      "bonus_damage": 1,
+      "bonus_hp": 1,
+      "status_effect_upgrades": [
+        {
+          "status": "@level",
+          "count": 1,
+          "from_permanent_upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "TrainersPocketMonWaxForm1LevelStatBonus",
+      "titles": {
+        "english": "Wax Training Level Gain"
+      },
+      "bonus_damage": 12,
+      "bonus_hp": 3,
+      "status_effect_upgrades": [
+        {
+          "status": "@level",
+          "count": 1,
+          "from_permanent_upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "TrainersPocketMonWaxForm2LevelStatBonus",
+      "titles": {
+        "english": "Waxor Training Level Gain"
+      },
+      "bonus_damage": 12,
+      "bonus_hp": 3,
+      "status_effect_upgrades": [
+        {
+          "status": "@level",
+          "count": 1,
+          "from_permanent_upgrade": true
+        }
+      ]
+    }
+  ],
+  "status_effects": [
+    {
+      "id": "gas_dragon_aura",
+      "class_name": "@StatusEffectTrainerElementTypeState",
+      "names": {
+        "english": "Fire Aura"
+      },
+      "card_tooltips": {
+        "english": "Friendly Fire Type units on this floor have +10 Attack while this unit is alive."
+      },
+      "character_tooltips": {
+        "english": "Friendly Fire Type units on this floor have +10 Attack while this unit is alive."
+      },
+      "replacement_texts": {
+        "english": "<b>Fire Aura</b>"
+      },
+      "display_category": "persistent",
+      "trigger_stage": "none",
+      "is_stackable": false,
+      "remove_when_triggered": false,
+      "is_propagatable": false,
+      "icon": "@TrainersAlliedStarterFireIcon",
+      "notifications": {
+        "english": "Fire Aura"
+      }
+    },
+    {
+      "id": "waxor_burst",
+      "class_name": "@StatusEffectTrainerElementTypeState",
+      "names": {
+        "english": "Wax Burst"
+      },
+      "card_tooltips": {
+        "english": "Whenever this unit loses Burnout, gain Burst 1."
+      },
+      "character_tooltips": {
+        "english": "Whenever this unit loses Burnout, gain Burst 1."
+      },
+      "replacement_texts": {
+        "english": "<b>Wax Burst</b>"
+      },
+      "display_category": "persistent",
+      "trigger_stage": "none",
+      "is_stackable": false,
+      "remove_when_triggered": false,
+      "is_propagatable": false,
+      "icon": "@TrainersAlliedStarterFireIcon",
+      "notifications": {
+        "english": "Wax Burst"
+      }
+    }
+  ],
+  "atlas_icons": [
+    {
+      "id": "TrainersAlliedStarterFireIcon",
+      "path": "textures/icons/Element_Damage_Fire.png"
+    }
+  ],
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json"
+}

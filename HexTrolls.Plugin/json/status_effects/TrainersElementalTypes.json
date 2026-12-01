@@ -8,10 +8,10 @@
         "english": "Fire Type"
       },
       "card_tooltips": {
-        "english": "Takes double damage from Water and Shadow Damage. Basic attacks gain Fire Damage."
+        "english": "Takes double damage from attacks with Water Damage and Shadow Damage."
       },
       "character_tooltips": {
-        "english": "Takes double damage from Water and Shadow Damage. Basic attacks gain Fire Damage."
+        "english": "Takes double damage from attacks with Water Damage and Shadow Damage."
       },
       "replacement_texts": {
         "english": "<b>Fire Type</b>"
@@ -30,10 +30,10 @@
         "english": "Ice Type"
       },
       "card_tooltips": {
-        "english": "Takes double damage from Fire and Light Damage. Basic attacks gain Ice Damage."
+        "english": "Takes double damage from attacks with Fire Damage and Light Damage."
       },
       "character_tooltips": {
-        "english": "Takes double damage from Fire and Light Damage. Basic attacks gain Ice Damage."
+        "english": "Takes double damage from attacks with Fire Damage and Light Damage."
       },
       "replacement_texts": {
         "english": "<b>Ice Type</b>"
@@ -52,10 +52,10 @@
         "english": "Electric Type"
       },
       "card_tooltips": {
-        "english": "Takes double damage from Shadow Damage. Basic attacks gain Electric Damage."
+        "english": "Takes double damage from attacks with Shadow Damage."
       },
       "character_tooltips": {
-        "english": "Takes double damage from Shadow Damage. Basic attacks gain Electric Damage."
+        "english": "Takes double damage from attacks with Shadow Damage."
       },
       "replacement_texts": {
         "english": "<b>Electric Type</b>"
@@ -74,10 +74,10 @@
         "english": "Water Type"
       },
       "card_tooltips": {
-        "english": "Takes double damage from Ice, Electric, and Plant Damage. Basic attacks gain Water Damage."
+        "english": "Takes double damage from attacks with Ice Damage, Electric Damage, and Plant Damage."
       },
       "character_tooltips": {
-        "english": "Takes double damage from Ice, Electric, and Plant Damage. Basic attacks gain Water Damage."
+        "english": "Takes double damage from attacks with Ice Damage, Electric Damage, and Plant Damage."
       },
       "replacement_texts": {
         "english": "<b>Water Type</b>"
@@ -96,10 +96,10 @@
         "english": "Plant Type"
       },
       "card_tooltips": {
-        "english": "Takes double damage from Fire and Ice Damage. Basic attacks gain Plant Damage."
+        "english": "Takes double damage from attacks with Fire Damage and Ice Damage."
       },
       "character_tooltips": {
-        "english": "Takes double damage from Fire and Ice Damage. Basic attacks gain Plant Damage."
+        "english": "Takes double damage from attacks with Fire Damage and Ice Damage."
       },
       "replacement_texts": {
         "english": "<b>Plant Type</b>"
@@ -118,10 +118,10 @@
         "english": "Shadow Type"
       },
       "card_tooltips": {
-        "english": "Takes double damage from Water and Light Damage. Basic attacks gain Shadow Damage."
+        "english": "Takes double damage from attacks with Water Damage and Light Damage."
       },
       "character_tooltips": {
-        "english": "Takes double damage from Water and Light Damage. Basic attacks gain Shadow Damage."
+        "english": "Takes double damage from attacks with Water Damage and Light Damage."
       },
       "replacement_texts": {
         "english": "<b>Shadow Type</b>"
@@ -140,10 +140,10 @@
         "english": "Light Type"
       },
       "card_tooltips": {
-        "english": "Takes double damage from Plant and Normal Damage. Basic attacks gain Light Damage."
+        "english": "Takes double damage from attacks with Plant Damage and Normal Damage."
       },
       "character_tooltips": {
-        "english": "Takes double damage from Plant and Normal Damage. Basic attacks gain Light Damage."
+        "english": "Takes double damage from attacks with Plant Damage and Normal Damage."
       },
       "replacement_texts": {
         "english": "<b>Light Type</b>"
@@ -162,10 +162,10 @@
         "english": "Normal Type"
       },
       "card_tooltips": {
-        "english": "Takes double damage from Electric Damage. Basic attacks gain Normal Damage."
+        "english": "Takes double damage from attacks with Electric Damage."
       },
       "character_tooltips": {
-        "english": "Takes double damage from Electric Damage. Basic attacks gain Normal Damage."
+        "english": "Takes double damage from attacks with Electric Damage."
       },
       "replacement_texts": {
         "english": "<b>Normal Type</b>"
@@ -186,10 +186,10 @@
         "english": "Plant Damage {0}"
       },
       "card_tooltips": {
-        "english": "Basic attacks from this unit deal Plant Damage."
+        "english": "Deals double damage to units with Water Type and Light Type."
       },
       "character_tooltips": {
-        "english": "Basic attacks from this unit deal Plant Damage."
+        "english": "Deals double damage to units with Water Type and Light Type."
       },
       "replacement_texts": {
         "english": "<b>Plant Damage</b>"
@@ -211,10 +211,10 @@
         "english": "Fire Damage {0}"
       },
       "card_tooltips": {
-        "english": "Basic attacks from this unit deal Fire Damage."
+        "english": "Deals double damage to units with Plant Type and Ice Type."
       },
       "character_tooltips": {
-        "english": "Basic attacks from this unit deal Fire Damage."
+        "english": "Deals double damage to units with Plant Type and Ice Type."
       },
       "replacement_texts": {
         "english": "<b>Fire Damage</b>"
@@ -236,10 +236,10 @@
         "english": "Ice Damage {0}"
       },
       "card_tooltips": {
-        "english": "Basic attacks from this unit deal Ice Damage."
+        "english": "Deals double damage to units with Water Type and Plant Type."
       },
       "character_tooltips": {
-        "english": "Basic attacks from this unit deal Ice Damage."
+        "english": "Deals double damage to units with Water Type and Plant Type."
       },
       "replacement_texts": {
         "english": "<b>Ice Damage</b>"
@@ -261,10 +261,10 @@
         "english": "Electric Damage {0}"
       },
       "card_tooltips": {
-        "english": "Basic attacks from this unit deal Electric Damage."
+        "english": "Deals double damage to units with Water Type and Normal Type."
       },
       "character_tooltips": {
-        "english": "Basic attacks from this unit deal Electric Damage."
+        "english": "Deals double damage to units with Water Type and Normal Type."
       },
       "replacement_texts": {
         "english": "<b>Electric Damage</b>"
@@ -286,10 +286,10 @@
         "english": "Water Damage {0}"
       },
       "card_tooltips": {
-        "english": "Basic attacks from this unit deal Water Damage."
+        "english": "Deals double damage to units with Fire Type and Shadow Type."
       },
       "character_tooltips": {
-        "english": "Basic attacks from this unit deal Water Damage."
+        "english": "Deals double damage to units with Fire Type and Shadow Type."
       },
       "replacement_texts": {
         "english": "<b>Water Damage</b>"
@@ -311,10 +311,10 @@
         "english": "Shadow Damage {0}"
       },
       "card_tooltips": {
-        "english": "Basic attacks from this unit deal Shadow Damage."
+        "english": "Deals double damage to units with Fire Type and Electric Type."
       },
       "character_tooltips": {
-        "english": "Basic attacks from this unit deal Shadow Damage."
+        "english": "Deals double damage to units with Fire Type and Electric Type."
       },
       "replacement_texts": {
         "english": "<b>Shadow Damage</b>"
@@ -336,10 +336,10 @@
         "english": "Light Damage {0}"
       },
       "card_tooltips": {
-        "english": "Basic attacks from this unit deal Light Damage."
+        "english": "Deals double damage to units with Shadow Type and Ice Type."
       },
       "character_tooltips": {
-        "english": "Basic attacks from this unit deal Light Damage."
+        "english": "Deals double damage to units with Shadow Type and Ice Type."
       },
       "replacement_texts": {
         "english": "<b>Light Damage</b>"
@@ -361,10 +361,10 @@
         "english": "Normal Damage {0}"
       },
       "card_tooltips": {
-        "english": "Basic attacks from this unit deal Normal Damage."
+        "english": "Deals double damage to units with Light Type."
       },
       "character_tooltips": {
-        "english": "Basic attacks from this unit deal Normal Damage."
+        "english": "Deals double damage to units with Light Type."
       },
       "replacement_texts": {
         "english": "<b>Normal Damage</b>"

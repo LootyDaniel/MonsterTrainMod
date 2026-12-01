@@ -227,7 +227,8 @@ namespace HexTrolls.Plugin.code
             {
                 CharacterData candidate;
                 var original = __0;
-                if (!TrainersWildPocketMonInvasion.TryChoose(original, out candidate)) return;
+                if (!TrainersWildPocketMonInvasion.TryChoose(original, out candidate) &&
+                    !TrainersWildPocketMonInvasion.TryGetSpellFreeVariant(original, out candidate)) return;
                 if (object.ReferenceEquals(__4, original)) __4 = candidate;
                 __0 = candidate;
                 TrainersWildPocketMonInvasion.RecordSpawn(original, candidate, "CreateHeroState (ref arg)");
@@ -260,7 +261,8 @@ namespace HexTrolls.Plugin.code
             {
                 CharacterData candidate;
                 var original = __0;
-                if (!TrainersWildPocketMonInvasion.TryChoose(original, out candidate)) return;
+                if (!TrainersWildPocketMonInvasion.TryChoose(original, out candidate) &&
+                    !TrainersWildPocketMonInvasion.TryGetSpellFreeVariant(original, out candidate)) return;
                 __0 = candidate;
                 TrainersWildPocketMonInvasion.RecordSpawn(original, candidate, "SpawnHeroInRoom (ref arg)");
             }
@@ -293,12 +295,7 @@ namespace HexTrolls.Plugin.code
         private const string RelicTitle = "Wild PocketMon Invasion";
         private static readonly BindingFlags Flags = BindingFlags.Instance |
             BindingFlags.Public | BindingFlags.NonPublic;
-        private static readonly string[] CreatureLines = {
-            "Cuttlfish:3", "Hyena:2", "BloodWorm:2", "Snapsaurus:3",
-            "Teslasaurus:3", "Garhound:3", "Fireary:1", "Frosset:3",
-            "Umbrabeak:3", "Magmoth:2", "Chilload:1", "DragonMoth:3",
-            "Leafshrew:2", "Manshrimp:3", "Jourmancoil:2", "Vampirant:3"
-        };
+        private static readonly string[] CreatureLines = TrainersPocketMonCatalog.CreatureLines;
         // These assignments are taken verbatim from the user's edited Excel planner.
         // Only enemies with a filled PocketMon pool are eligible for replacement.
         // Bosses and encounters marked Keep are not in this map.
@@ -346,6 +343,58 @@ namespace HexTrolls.Plugin.code
             new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         private static int blockedMappedEnemiesLogged;
         private static readonly List<CharacterData> Candidates = new List<CharacterData>();
+
+        // Registered wild-only definitions share the original art and passive triggers,
+        // but have no native activated card. Do not clone or edit friendly assets.
+        private static readonly HashSet<string> SpellFreeRequired = new HashSet<string>(StringComparer.Ordinal)
+        {
+            "TrainersPocketMonHyenaForm2Character",
+            "TrainersPocketMonBloodWormForm1Character",
+            "TrainersPocketMonBloodWormForm2Character",
+            "TrainersPocketMonSnapsaurusForm2Character",
+            "TrainersPocketMonSnapsaurusForm3Character",
+            "TrainersPocketMonGarhoundForm1Character",
+            "TrainersPocketMonGarhoundForm2Character",
+            "TrainersPocketMonGarhoundForm3Character",
+            "TrainersPocketMonUmbrabeakForm1Character",
+            "TrainersPocketMonUmbrabeakForm2Character",
+            "TrainersPocketMonUmbrabeakForm3Character",
+            "TrainersPocketMonDragonMothForm1Character",
+            "TrainersPocketMonDragonMothForm2Character",
+            "TrainersPocketMonDragonMothForm3Character",
+            "TrainersPocketMonLeafshrewForm1Character",
+            "TrainersPocketMonLeafshrewForm2Character",
+            "TrainersPocketMonJourmancoilForm1Character",
+            "TrainersPocketMonJourmancoilForm2Character",
+            "TrainersPocketMonVampirantForm1Character",
+            "TrainersPocketMonVampirantForm2Character",
+            "TrainersPocketMonVampirantForm3Character",
+            "TrainersPocketMonParriotForm1Character",
+            "TrainersPocketMonChameleonForm1Character",
+            "TrainersPocketMonChameleonForm2Character",
+            "TrainersPocketMonChameleonForm3Character",
+            "TrainersPocketMonForgeSnailForm1Character",
+            "TrainersPocketMonForgeSnailForm2Character",
+            "TrainersPocketMonForgeSnailForm3Character",
+            "TrainersPocketMonDragonWhelpForm1Character",
+            "TrainersPocketMonDragonFireForm1Character",
+            "TrainersPocketMonDragonIceForm1Character",
+            "TrainersPocketMonDragonElectricForm1Character",
+            "TrainersPocketMonDragonWaterForm1Character",
+            "TrainersPocketMonDragonPlantForm1Character",
+            "TrainersPocketMonDragonShadowForm1Character",
+            "TrainersPocketMonDragonLightForm1Character",
+        };
+        private static readonly Dictionary<string, CharacterData> SpellFreeByOriginalId =
+            new Dictionary<string, CharacterData>(StringComparer.OrdinalIgnoreCase);
+
+        internal static bool TryGetSpellFreeVariant(CharacterData original, out CharacterData replacement)
+        {
+            replacement = null;
+            return original != null && EnsureCatalog() &&
+                SpellFreeByOriginalId.TryGetValue(original.GetID(), out replacement) && replacement != null;
+        }
+
         private static bool catalogReady;
         private static bool loggedMissingCatalog;
         private static bool loggedOwnershipError;
@@ -1101,6 +1150,7 @@ namespace HexTrolls.Plugin.code
                 if (registry == null) return false;
                 Candidates.Clear();
                 CandidateByForm.Clear();
+                SpellFreeByOriginalId.Clear();
                 var guid = MyPluginInfo.PLUGIN_GUID;
                 int unresolved = 0;
                 int excludedUnsafe = 0;
@@ -1108,6 +1158,7 @@ namespace HexTrolls.Plugin.code
                 {
                     var spec = line.Split(':');
                     var count = Int32.Parse(spec[1]);
+                    if (TrainersAlliedStarterWatcher.IsStarterLine(spec[0])) continue;
                     for (int i = 1; i <= count; ++i)
                     {
                         var shortId = "TrainersPocketMon" + spec[0] +
@@ -1134,6 +1185,18 @@ namespace HexTrolls.Plugin.code
                                 ++excludedUnsafe;
                                 continue;
                             }
+                            if (SpellFreeRequired.Contains(shortId))
+                            {
+                                CharacterData variant = null;
+                                if (!registry.TryGetValue(guid + "-Character-" + shortId + "WildNoAbility", out variant) || variant == null)
+                                {
+                                    ++unresolved;
+                                    Warn("Missing spell-free wild definition: " + shortId + "; skipping this form instead of spawning its activated spell.");
+                                    continue;
+                                }
+                                SpellFreeByOriginalId[candidate.GetID()] = variant;
+                                candidate = variant;
+                            }
                             if (!Candidates.Any(c => c.GetID() == candidate.GetID()))
                                 Candidates.Add(candidate);
                             CandidateByForm[spec[0] + i] = candidate;
@@ -1143,14 +1206,14 @@ namespace HexTrolls.Plugin.code
                 }
                 catalogReady = Candidates.Count > 0;
                 if (catalogReady)
-                    Log("v9.1 Loaded " + Candidates.Count + "/39 enemy-safe Trainer PocketMon characters" +
+                    Log("v9.1 Loaded " + Candidates.Count + "/" + TrainersPocketMonCatalog.AllForms.Count + " enemy-safe Trainer PocketMon characters (" + SpellFreeByOriginalId.Count + " spell-free wild variants)" +
                         " (skipped " + excludedUnsafe + " Conduit-bearing Cuttlfish forms)" +
                         (unresolved > 0 ? " (missing " + unresolved + "; check unit JSON registration)" : ""));
                 else if (!loggedMissingCatalog)
                 {
                     loggedMissingCatalog = true;
                     Warn("No enemy-safe PocketMon CharacterData IDs resolved. " +
-                         "Ensure TrainersPocketMon39.json is registered. " +
+                         "Ensure both active PocketMon unit JSON files are registered. " +
                          "Expected e.g. " + guid + "-Character-TrainersPocketMonHyenaForm1Character");
                 }
                 return catalogReady;

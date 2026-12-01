@@ -21,6 +21,12 @@ namespace HexTrolls.Plugin.code
     [HarmonyPatch(typeof(CombatManager), "StartCombat")]
     internal static class TrainersRosterProtocolCombatStartPatch
     {
+        [HarmonyPrefix]
+        private static void Prefix()
+        {
+            TrainersNativeRosterController.ResetLiveRosterState("native StartCombat");
+        }
+
         [HarmonyPostfix]
         private static void Postfix()
         {
@@ -99,6 +105,9 @@ namespace HexTrolls.Plugin.code
         private static bool loggedResolvedRelic;
         private static bool loggedFailedOwnershipDetails;
         private static bool warnedNotify;
+        private static bool handTransitionPending;
+        private static int handTransitionGeneration = -1;
+        internal static bool HandTransitionPending => handTransitionPending && handTransitionGeneration == TrainersNativeRosterController.BattleGeneration;
 
         private static void Log(string message)
         {
@@ -184,74 +193,115 @@ namespace HexTrolls.Plugin.code
             if (draw.Count + discard.Count + hand.Count == 0)
                 return false; // battle deck not populated yet
 
-            // Collect exact CardState objects, not species IDs. Do NOT use
-            // the permanent run-deck list as a mutation source.
-            var todo = new List<Tuple<string, IList, CardState>>();
-            foreach (var pile in new[] {
-                Tuple.Create("GetDrawPile", draw),
-                Tuple.Create("GetDiscardPile", discard),
-                Tuple.Create("GetHand", hand) })
-                foreach (object value in pile.Item2)
-                {
-                    var card = value as CardState;
-                    if (card == null || card.GetSpawnCharacterData() == null) continue;
-                    if (TrainersNativeRosterController.IsRosterAssigned(card)) continue;
-                    todo.Add(Tuple.Create(pile.Item1, pile.Item2, card));
-                }
-
-            if (todo.Count > 0)
-                Log("Found " + todo.Count + " unassigned unit card(s) across battle piles.");
+            // Never remove cards straight out of the native hand list. HandUI
+            // keeps its own pooled CardUI list and native discard updates both.
+            int generation = TrainersNativeRosterController.BattleGeneration;
+            if (handTransitionPending && handTransitionGeneration == generation) return false;
+            var unassignedHand = hand.Cast<object>().OfType<CardState>().Where(IsUnassignedUnit).ToList();
             int moved = 0;
-            foreach (var entry in todo)
+            foreach (string getter in new[] { "GetDrawPile", "GetDiscardPile" })
             {
-                string fromGetter = entry.Item1;
-                IList origin = entry.Item2;
-                CardState card = entry.Item3;
-                if (!origin.Contains(card)) continue;
-                int oldIndex = origin.IndexOf(card);
-                try
+                var origin = LivePile(cardManager, getter);
+                if (origin == null) return false;
+                foreach (var card in origin.Cast<object>().OfType<CardState>().Where(IsUnassignedUnit).ToArray())
                 {
-                    // Two direct list edits, no ExhaustCard / ConsumeCard call.
-                    // Thus no OnCardExhausted, Etch, or relic Consume dispatch.
-                    origin.RemoveAt(oldIndex);
-                    // Prove we removed from a LIVE list, not a detached copy.
-                    // If the public getter returns copies, fail closed.
-                    var freshSource = LivePile(cardManager, fromGetter);
-                    if (freshSource == null || freshSource.Contains(card))
-                    {
-                        origin.Insert(oldIndex, card);
-                        Warn(fromGetter + " getter did not expose a live mutable pile; " +
-                             "refusing to create duplicates in Exhausted pile.");
-                        return false;
-                    }
-                    try
-                    {
-                        exhausted.Add(card);
-                        var freshExhausted = FindExhaustedPile(cardManager);
-                        if (freshExhausted == null || !freshExhausted.Contains(card))
-                            throw new InvalidOperationException(
-                                "Exhausted-pile getter returned a detached copy");
-                        moved++;
-                    }
-                    catch
-                    {
-                        exhausted.Remove(card);
-                        origin.Insert(oldIndex, card); // atomic rollback
-                        throw;
-                    }
-                }
-                catch (Exception ex)
-                {
-                    Warn("Could not silently exhaust " + card.GetCardDataID() +
-                         ": " + ex.GetType().Name + " " + ex.Message);
-                    return false; // retry; already moved cards stay exhausted
+                    if (!TryMoveToExhausted(cardManager, getter, card)) return false;
+                    ++moved;
                 }
             }
-            if (moved > 0)
-                RefreshCardPileViews(cardManager);
-            Log("Silently exhausted " + moved +
-                " unassigned unit card(s); roster copies/spells untouched.");
+            if (moved > 0) RefreshCardPileViews(cardManager);
+            if (unassignedHand.Count > 0)
+            {
+                handTransitionPending = true;
+                handTransitionGeneration = generation;
+                combat.StartCoroutine(ExhaustOpeningHand(cardManager, unassignedHand, generation));
+                return false;
+            }
+            Log("Silently exhausted " + moved + " unassigned unit card(s); roster copies/spells untouched.");
             return true;
+        }
+
+        private static bool IsUnassignedUnit(CardState card) => card != null &&
+            card.GetSpawnCharacterData() != null && !TrainersNativeRosterController.IsRosterAssigned(card);
+
+        internal static int ReferenceIndex(IList pile, CardState card)
+        {
+            if (pile == null || card == null) return -1;
+            for (int i = 0; i < pile.Count; ++i) if (ReferenceEquals(pile[i], card)) return i;
+            return -1;
+        }
+
+        internal static bool TryMoveToExhausted(CardManager cards, string getter, CardState card, Func<CardState,bool> sameLogical = null)
+        {
+            // Only non-hand piles are eligible for raw transfers. No Consume events.
+            if (getter == "GetHand") return false;
+            var origin = LivePile(cards, getter);
+            var exhausted = FindExhaustedPile(cards);
+            int index = ReferenceIndex(origin, card);
+            if (index < 0 || exhausted == null || ReferenceEquals(origin, exhausted)) return false;
+            bool added = false;
+            try
+            {
+                origin.RemoveAt(index);
+                var fresh = LivePile(cards, getter);
+                if (fresh == null || ReferenceIndex(fresh, card) >= 0)
+                    throw new InvalidOperationException("source getter did not expose a live pile");
+                bool present = ReferenceIndex(exhausted, card) >= 0 || (sameLogical != null && exhausted.Cast<object>().OfType<CardState>().Any(sameLogical));
+                if (!present) { exhausted.Add(card); added = true; }
+                var freshExhausted = FindExhaustedPile(cards);
+                if (freshExhausted == null || (ReferenceIndex(freshExhausted, card) < 0 &&
+                    (sameLogical == null || !freshExhausted.Cast<object>().OfType<CardState>().Any(sameLogical))))
+                    throw new InvalidOperationException("exhausted getter did not expose a live pile");
+                return true;
+            }
+            catch (Exception ex)
+            {
+                if (added) { int i = ReferenceIndex(exhausted, card); if (i >= 0) exhausted.RemoveAt(i); }
+                if (ReferenceIndex(origin, card) < 0) origin.Insert(Math.Min(index, origin.Count), card);
+                Warn("Battle pile transfer refused: " + ex.Message);
+                return false;
+            }
+        }
+
+        internal static bool SameBattle(CardManager cards, int generation)
+        {
+            var game = AllGameManagers.Instance;
+            return generation == TrainersNativeRosterController.BattleGeneration &&
+                game != null && game.GetCardManager() == cards && game.GetSaveManager() != null &&
+                !game.GetSaveManager().PreviewMode && game.GetCombatManager() != null && game.GetCombatManager().GetIsRunningCombat();
+        }
+
+        internal static IEnumerator MoveHandCardNatively(CardManager cards, CardState card, int generation, Func<CardState,bool> sameLogical = null)
+        {
+            if (!SameBattle(cards, generation) || !cards.GetHand(false).Any(c => ReferenceEquals(c, card))) yield break;
+            // Discard (not Consume) runs the game's normal hand UI removal. The
+            // exact resulting battle card is moved silently from discard to exhaust.
+            yield return cards.DiscardCard(new() { discardCard = card, wasPlayed = false, triggeredByCard = false }, false);
+            if (!SameBattle(cards, generation)) yield break;
+            if (cards.GetHand(false).Any(c => ReferenceEquals(c, card)))
+            { Warn("Native hand removal failed for " + card.GetCardDataID()); yield break; }
+            if (ReferenceIndex(LivePile(cards, "GetDiscardPile"), card) >= 0)
+                TryMoveToExhausted(cards, "GetDiscardPile", card, sameLogical);
+            else if (ReferenceIndex(LivePile(cards, "GetDrawPile"), card) >= 0)
+                TryMoveToExhausted(cards, "GetDrawPile", card, sameLogical);
+            RefreshCardPileViews(cards);
+            yield return null;
+            if (SameBattle(cards,generation)) CheckHandViews(cards, "native roster/fusion hand removal");
+        }
+
+        private static IEnumerator ExhaustOpeningHand(CardManager cards, List<CardState> entries, int generation)
+        {
+            try
+            {
+                // Avoid running within StartCombat's synchronous initialization.
+                yield return null;
+                foreach (var card in entries)
+                {
+                    if (!SameBattle(cards, generation)) yield break;
+                    if (IsUnassignedUnit(card)) yield return MoveHandCardNatively(cards, card, generation);
+                }
+            }
+            finally { if (handTransitionGeneration == generation) handTransitionPending = false; }
         }
 
         private static bool RosterInitialized()
@@ -265,7 +315,7 @@ namespace HexTrolls.Plugin.code
         // The game exposes this signal for direct list modifications (also used
         // by other MT2 mods). It updates pile/hand views; it is not the normal
         // Consume/Exhaust command or Consume trigger dispatcher.
-        private static void RefreshCardPileViews(CardManager cards)
+        internal static void RefreshCardPileViews(CardManager cards)
         {
             try
             {
@@ -282,11 +332,32 @@ namespace HexTrolls.Plugin.code
             {
                 Warn("Pile-view refresh failed: " + ex.GetType().Name + ": " + ex.Message);
             }
+            try { cards.RefreshHandCards(true, false); }
+            catch (Exception ex) { Warn("Native hand refresh failed: " + ex.Message); }
+        }
+
+        internal static void CheckHandViews(CardManager cards, string context)
+        {
+            // Diagnostic only: don't destroy or hide a pooled CardUI to mask a
+            // discrepancy. Log it after the native transition has settled.
+            try
+            {
+                var hand = cards.GetHand(false).ToArray();
+                foreach (var view in UnityEngine.Object.FindObjectsOfType<HandUI>())
+                {
+                    if (view == null || !view.gameObject.activeInHierarchy) continue;
+                    var visible = view.GetCardUIList().Where(ui => ui != null && ui.gameObject.activeInHierarchy).Select(ui=>ui.GetCardState()).Where(c=>c!=null).ToArray();
+                    var orphaned = visible.Where(c=>!hand.Any(x=>ReferenceEquals(x,c))).ToArray();
+                    var duplicates = visible.Where((c,i)=>visible.Take(i).Any(x=>ReferenceEquals(x,c))).ToArray();
+                    Log("Hand audit after " + context + ": model=" + hand.Length + "; visible=" + visible.Length + "; orphaned=" + orphaned.Length + "; repeated UI=" + duplicates.Length);
+                }
+            }
+            catch (Exception ex) { Warn("Hand audit unavailable: " + ex.Message); }
         }
 
         // Getters may return a direct List<CardState>, or a pile object
         // wrapping a List<CardState>. Refuse read-only/copy-only containers.
-        private static IList FindExhaustedPile(object manager)
+        internal static IList FindExhaustedPile(object manager)
         {
             return LivePile(manager, "GetExhaustedPile") ??
                    LivePile(manager, "GetExhaustPile") ??
@@ -308,7 +379,7 @@ namespace HexTrolls.Plugin.code
             }
             return null;
         }
-        private static IList LivePile(object manager, string getter)
+        internal static IList LivePile(object manager, string getter)
         {
             var type = manager.GetType();
             MethodInfo method = type.GetMethod(getter, Flags, null,
@@ -476,7 +547,7 @@ namespace HexTrolls.Plugin.code
             return "<unavailable>";
         }
 
-        private static bool OwnsArtifact(SaveManager save, out bool inspected)
+        internal static bool OwnsArtifact(SaveManager save, out bool inspected)
         {
             inspected = false;
             var relic = ResolveOurRegisteredRelic(save);

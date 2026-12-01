@@ -7,7 +7,7 @@
         "english": "Capture Capsule"
       },
       "descriptions": {
-        "english": "Capture an enemy <b>PocketMon</b> with less than 10 current Health."
+        "english": ""
       },
       "cost": 1,
       "card_type": "spell",
@@ -20,30 +20,136 @@
         "MegaPool"
       ],
       "effects": [
-        "@TrainersPocketMonCaptureSelectTarget",
-        "@TrainersPocketMonCaptureEffect"
+        "@TrainersPocketMonCaptureSelectTarget10"
+      ],
+      "traits": [
+        "@TrainersCaptureTrait10"
+      ]
+    },
+    {
+      "id": "TrainersImprovedCaptureCapsule",
+      "names": {
+        "english": "Improved Capture Capsule"
+      },
+      "descriptions": {
+        "english": ""
+      },
+      "cost": 1,
+      "card_type": "spell",
+      "rarity": "uncommon",
+      "class": "@TrainersClan",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersCaptureCapsuleCardArt",
+      "pools": [
+        "MegaPool"
+      ],
+      "effects": [
+        "@TrainersPocketMonCaptureSelectTarget20"
+      ],
+      "traits": [
+        "@TrainersCaptureTrait20"
+      ]
+    },
+    {
+      "id": "TrainersEliteCaptureCapsule",
+      "names": {
+        "english": "Elite Capture Capsule"
+      },
+      "descriptions": {
+        "english": ""
+      },
+      "cost": 1,
+      "card_type": "spell",
+      "rarity": "uncommon",
+      "class": "@TrainersClan",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersCaptureCapsuleCardArt",
+      "pools": [
+        "MegaPool"
+      ],
+      "effects": [
+        "@TrainersPocketMonCaptureSelectTarget30"
+      ],
+      "traits": [
+        "@TrainersCaptureTrait30"
+      ]
+    },
+    {
+      "id": "TrainersMasterCaptureCapsule",
+      "names": {
+        "english": "Master Capture Capsule"
+      },
+      "descriptions": {
+        "english": ""
+      },
+      "cost": 1,
+      "card_type": "spell",
+      "rarity": "uncommon",
+      "class": "@TrainersClan",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersCaptureCapsuleCardArt",
+      "pools": [
+        "MegaPool"
+      ],
+      "effects": [
+        "@TrainersPocketMonCaptureSelectTarget999"
+      ],
+      "traits": [
+        "@TrainersCaptureTrait999"
       ]
     }
   ],
   "effects": [
     {
-      "id": "TrainersPocketMonCaptureSelectTarget",
-      "name": "CardEffectNULL",
+      "id": "TrainersPocketMonCaptureSelectTarget10",
+      "name": "@CardEffectTrainersCapturePocketMon",
       "target_mode": "drop_target_character",
-      "target_team": "both",
+      "target_team": "heroes",
       "param_bool": false,
       "param_int_2": 1,
       "should_test": true,
-      "should_fail_to_cast_if_test_fails": false
+      "should_fail_to_cast_if_test_fails": true,
+      "target_subtype": "@TrainersPocketMon",
+      "param_int": 10
     },
     {
-      "id": "TrainersPocketMonCaptureEffect",
+      "id": "TrainersPocketMonCaptureSelectTarget20",
       "name": "@CardEffectTrainersCapturePocketMon",
-      "target_mode": "last_targeted_characters",
-      "target_team": "both",
-      "param_int": 1,
-      "should_test": false,
-      "should_fail_to_cast_if_test_fails": false
+      "target_mode": "drop_target_character",
+      "target_team": "heroes",
+      "param_bool": false,
+      "param_int_2": 1,
+      "should_test": true,
+      "should_fail_to_cast_if_test_fails": true,
+      "target_subtype": "@TrainersPocketMon",
+      "param_int": 20
+    },
+    {
+      "id": "TrainersPocketMonCaptureSelectTarget30",
+      "name": "@CardEffectTrainersCapturePocketMon",
+      "target_mode": "drop_target_character",
+      "target_team": "heroes",
+      "param_bool": false,
+      "param_int_2": 1,
+      "should_test": true,
+      "should_fail_to_cast_if_test_fails": true,
+      "target_subtype": "@TrainersPocketMon",
+      "param_int": 30
+    },
+    {
+      "id": "TrainersPocketMonCaptureSelectTarget999",
+      "name": "@CardEffectTrainersCapturePocketMon",
+      "target_mode": "drop_target_character",
+      "target_team": "heroes",
+      "param_bool": false,
+      "param_int_2": 1,
+      "should_test": true,
+      "should_fail_to_cast_if_test_fails": true,
+      "target_subtype": "@TrainersPocketMon",
+      "param_int": 999
     }
   ],
   "sprites": [
@@ -60,6 +166,48 @@
         "card_art": {
           "sprite": "@TrainersCaptureCapsuleSprite"
         }
+      }
+    }
+  ],
+  "traits": [
+    {
+      "id": "TrainersCaptureTrait10",
+      "name": "@CardTraitTrainersCapture",
+      "param_int": 10
+    },
+    {
+      "id": "TrainersCaptureTrait20",
+      "name": "@CardTraitTrainersCapture",
+      "param_int": 20
+    },
+    {
+      "id": "TrainersCaptureTrait30",
+      "name": "@CardTraitTrainersCapture",
+      "param_int": 30
+    },
+    {
+      "id": "TrainersCaptureTrait999",
+      "name": "@CardTraitTrainersCapture",
+      "param_int": 999
+    }
+  ],
+  "localization_terms": [
+    {
+      "key": "hextrolls.plugin_Capture_CardText",
+      "texts": {
+        "english": "Capture {0}"
+      }
+    },
+    {
+      "key": "hextrolls.plugin_Capture_TooltipTitle",
+      "texts": {
+        "english": "Capture"
+      }
+    },
+    {
+      "key": "hextrolls.plugin_Capture_TooltipText",
+      "texts": {
+        "english": "Capture a living enemy PocketMon with less than {0} current Health. Add it to your permanent deck at its current Level and remove it from combat without triggering death effects."
       }
     }
   ]

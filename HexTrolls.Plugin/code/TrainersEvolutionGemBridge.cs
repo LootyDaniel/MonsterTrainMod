@@ -44,7 +44,7 @@ namespace HexTrolls.Plugin.code
             public int UnitIndex;
             public MethodInfo CreateMethod;
             public object MonsterManager;
-            public CardEffectBase SilentDespawn;
+            public CardEffectState SilentDespawn;
             public int Level;
             public int Exp;
             public TrainersElement NewType;
@@ -173,8 +173,7 @@ namespace HexTrolls.Plugin.code
                         // The replacement exists with the correct CharacterData and CardState.
                         // Only NOW remove the original, using the same native silent despawn
                         // effect already tested by Capture Capsule (not Kill or Sacrifice).
-                        IEnumerator silent = MakeDespawnCoroutine(plan.SilentDespawn, effect,
-                            parameters, plan.OldUnit, core, systems);
+                        IEnumerator silent = MakeDespawnCoroutine(plan.SilentDespawn, plan.OldUnit, core, systems);
                         if (silent != null)
                         {
                             yield return silent;
@@ -239,8 +238,7 @@ namespace HexTrolls.Plugin.code
             {
                 if (spawned != null && OnFloor(plan.Room, spawned))
                 {
-                    IEnumerator cleanup = MakeDespawnCoroutine(plan.SilentDespawn,
-                        effect, parameters, spawned, core, systems);
+                    IEnumerator cleanup = MakeDespawnCoroutine(plan.SilentDespawn, spawned, core, systems);
                     if (cleanup != null)
                     {
                         yield return cleanup;
@@ -680,39 +678,25 @@ namespace HexTrolls.Plugin.code
             return units.Any(unit => object.ReferenceEquals(unit, target));
         }
 
-        private static IEnumerator MakeDespawnCoroutine(CardEffectBase native,
-            CardEffectState effect, CardEffectParams parameters, CharacterState target,
-            ICoreGameManagers core, ISystemManagers systems)
+        private static IEnumerator MakeDespawnCoroutine(CardEffectState native,
+            CharacterState target, ICoreGameManagers core, ISystemManagers systems)
         {
-            if (native == null || effect == null || parameters == null ||
-                parameters.targets == null || target == null) return null;
-            CardEffectParams selected = parameters;
-            if (parameters.targets.Count != 1 ||
-                !object.ReferenceEquals(parameters.targets[0], target))
+            if (native == null || target == null) return null;
+            try
             {
-                // The failed tentative replacement needs cleanup without redirecting
-                // the live Gem's remaining effects or changing its selected target.
-                // Create an independent CardEffectParams copy and give it ONLY the clone.
-                try
+                var room = target.GetCurrentRoom();
+                if (room == null) return null;
+                var selected = new CardEffectParams {
+                    selectedRoom = room.GetRoomIndex(),
+                    targets = new List<CharacterState> { target }
+                };
+                if (!TrainersPocketMonCapture.SetMember(selected, "selfTarget", target))
                 {
-                    var memberwise = typeof(object).GetMethod("MemberwiseClone", Flags);
-                    selected = memberwise?.Invoke(parameters, null) as CardEffectParams;
-                    var field = typeof(CardEffectParams).GetField("targets", Flags);
-                    if (selected == null || field == null ||
-                        !field.FieldType.IsAssignableFrom(typeof(List<CharacterState>)))
-                    {
-                        Warn("Cannot construct independent cleanup target; preserving old unit.");
-                        return null;
-                    }
-                    field.SetValue(selected, new List<CharacterState> { target });
-                }
-                catch (Exception ex)
-                {
-                    Warn("Could not redirect created-unit cleanup: " + ex);
+                    Warn("Cannot set exact native despawn target.");
                     return null;
                 }
+                return native.GetCardEffect()?.ApplyEffect(native, selected, core, systems);
             }
-            try { return native.ApplyEffect(effect, selected, core, systems); }
             catch (Exception ex)
             {
                 Warn("Native silent despawn invocation failed: " + ex);

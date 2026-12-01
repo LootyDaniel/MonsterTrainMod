@@ -13,8 +13,7 @@
       "targets_room": true,
       "targetless": false,
       "card_art": "@StunTrapCardArt",
-      "pools": [
-      ],
+      "pools": [],
       "effects": [
         "@SpawnStunTrap"
       ]
@@ -103,16 +102,37 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@StunTrapSprite1",
+          "sprite": "@TrainersAnim_StunTrap_F1_Idle1",
           "animations": [
             {
               "animation": "idle",
               "frames": [
-                "@StunTrapSprite1",
-                "@StunTrapSprite2",
-                "@StunTrapSprite3"
+                "@TrainersAnim_StunTrap_F1_Idle1",
+                "@TrainersAnim_StunTrap_F1_Idle2",
+                "@TrainersAnim_StunTrap_F1_Idle3"
               ],
-              "framerate": 6
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_StunTrap_F1_Attack1",
+                "@TrainersAnim_StunTrap_F1_Attack2",
+                "@TrainersAnim_StunTrap_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_StunTrap_F1_Hurt1",
+                "@TrainersAnim_StunTrap_F1_Hurt2",
+                "@TrainersAnim_StunTrap_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
             }
           ],
           "transform": {
@@ -143,6 +163,42 @@
     {
       "id": "StunTrapSprite3",
       "path": "textures/character_art/BlastTrap3.png"
+    },
+    {
+      "id": "TrainersAnim_StunTrap_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_StunTrap_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_StunTrap_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_StunTrap_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_StunTrap_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_StunTrap_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_StunTrap_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_StunTrap_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_StunTrap_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_StunTrap_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_StunTrap_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_StunTrap_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_StunTrap_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_StunTrap_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_StunTrap_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_StunTrap_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_StunTrap_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_StunTrap_F1_Hurt3.png"
     }
   ]
 }

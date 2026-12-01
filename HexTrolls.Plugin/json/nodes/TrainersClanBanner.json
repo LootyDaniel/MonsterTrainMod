@@ -8,13 +8,16 @@
       "minimap_icon": "@TrainersBannerPlaceholderSprite",
       "prefab": "@TrainersBannerMapIcon",
       "titles": {
-        "english": "Trainers Banner"
+        "english": "Trainer Center"
       },
       "descriptions": {
-        "english": "Unused compatibility node (Trainers has no banner recruits)."
+        "english": "Native map slot for the Trainer Center; converted to EXP training by Trainer’s Roster Protocol."
       },
-      "pools": [],
-      "is_banner_node": false,
+      "pools": [
+        "RandomChosenMainClassUnit",
+        "RandomChosenSubClassUnit"
+      ],
+      "is_banner_node": true,
       "extensions": [
         {
           "reward": {
@@ -40,7 +43,7 @@
             "draft_pool": "@UnitsTrainersBanner",
             "class_type": "main|subclass|nonclass",
             "draft_options_count": 1,
-            "rarity_floor": "uncommon",
+            "rarity_floor": "common",
             "ignore_relic_rarity_override": true,
             "is_service_merchant_reward": true
           }

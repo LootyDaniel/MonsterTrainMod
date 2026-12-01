@@ -4,6 +4,7 @@ using Conductor.Extensions;
 using Conductor.TrackedValues;
 using Conductor.UI;
 using HarmonyLib;
+using SimpleInjector;
 using HexTrolls.Plugin.code;
 using System.Linq;
 using TrainworksReloaded.Base;
@@ -24,15 +25,32 @@ namespace HexTrolls.Plugin
         //var EphemeralCardsPurged;
 
         internal static new ManualLogSource Logger = new(MyPluginInfo.PLUGIN_GUID);
+        // Only one first-tier Trainers path reward handler may run.
+        // Older .cs files can remain after a source ZIP was overlaid onto a project.
+        // Excluding those types prevents obsolete compiled handlers from being patched
+        // even when their stale source files are accidentally left in the build.
+        private static readonly HashSet<string> DisabledLegacyTrainerRewards = new HashSet<string>(StringComparer.Ordinal)
+        {
+            "HexTrolls.Plugin.code.TrainersChampionCompanionRewards",
+            "HexTrolls.Plugin.code.TrainersRedChampionPathRewards"
+        };
+        private static bool allPatchesInstalled;
         internal static int ApplyPatches(Harmony harmony, IEnumerable<Type> types)
         {
             int failures = 0;
             foreach (var type in types)
             {
+                if (type == null) continue;
+                if (DisabledLegacyTrainerRewards.Contains(type.FullName ?? string.Empty))
+                {
+                    Logger.LogWarning("[TrainersChampionPathRewards] Skipping obsolete reward patch: " + type.FullName);
+                    continue;
+                }
                 try { harmony.CreateClassProcessor(type).Patch(); }
                 catch (Exception error)
                 {
                     ++failures;
+                    Logger.LogError("[TrainersPatches] Failed to patch " + type.FullName + ": " + error);
                 }
             }
             return failures;
@@ -42,7 +60,16 @@ namespace HexTrolls.Plugin
         {
             Logger = base.Logger;
 
+            // Register native card-trait tooltip providers once during plugin startup.
+            Conductor.Utilities.SetupTraitTooltips();
+
             gameObject.AddComponent<HexTrolls.Plugin.code.TrainersRosterProtocolBehaviour>();
+            gameObject.AddComponent<HexTrolls.Plugin.code.QuantityWatcher>();
+            gameObject.AddComponent<HexTrolls.Plugin.code.TrainersWispStarterWatcher>();
+            gameObject.AddComponent<HexTrolls.Plugin.code.TrainersAlliedStarterWatcher>();
+            gameObject.AddComponent<HexTrolls.Plugin.code.TrainersAlliedWaxWatcher>();
+            // Hidden enemy-only status; activation checks are patched in the same Harmony pass.
+            gameObject.AddComponent<HexTrolls.Plugin.code.TrainersEnemyAbilityLockWatcher>();
 
             var builder = Railhead.GetBuilder();
             builder.Configure(
@@ -62,6 +89,7 @@ namespace HexTrolls.Plugin
                         //ClanBanners
                         "json/nodes/BountyClanBanner.json",
                         "json/nodes/TrainersClanBanner.json",
+                        "json/nodes/TrainersCenter.json",
 
                         //ClanCardFrames
                         "json/clan/BountyClanCardFrame.json",
@@ -78,6 +106,7 @@ namespace HexTrolls.Plugin
 
                         //Keywords
                         "json/clan/LunarmancerKeywords.json",
+                        "json/clan/TrainersCascade.json",
 
 
                         //status_effects
@@ -94,6 +123,7 @@ namespace HexTrolls.Plugin
                         "json/status_effects/TrainersFrostSkin.json",
                         "json/status_effects/TrainersElementalTypes.json",
                         "json/status_effects/TrainersFinalizedMechanics.json",
+                        "json/status_effects/TrainersEnemyAbilityLock.json",
 
                         //triggers
                         "json/triggers/MarkedTrigger.json",
@@ -103,7 +133,9 @@ namespace HexTrolls.Plugin
                         "json/spells/DuplicateGearSpell.json",
                         "json/spells/HealingPotion.json",
                         "json/spells/QuickGrab.json",
+                        "json/spells/SetupTraps.json",
                         "json/spells/CallForViolence.json",
+                        "json/spells/CascadeSlam.json",
                         "json/spells/SpikeOfProscription.json",
                         "json/spells/RecruitSpell.json",
                         "json/spells/TrainersPocketMonCaptureSpell.json",
@@ -126,6 +158,8 @@ namespace HexTrolls.Plugin
                         "json/units/AttackTrap.json",
                         "json/units/TrainersPocketMon39_Typed_REPLACE.json",
                         "json/units/TrainersPocketMon18_ADD.json",
+                        "json/units/TrainersWisps.json",
+                        "json/units/TrainersAlliedStarters.json",
 
                         //upgrades
                         "json/upgrades/Tremorstone.json",
@@ -133,6 +167,7 @@ namespace HexTrolls.Plugin
 
                         //relics
                         "json/relics/OverflowClause.json",
+                        "json/relics/QuantityArtifacts.json",
                         "json/relics/LibraryOfScrolls.json",
                         "json/relics/TrainersRosterProtocol.json",
                         "json/relics/TrainersWildPocketMonInvasion.json",
@@ -146,9 +181,17 @@ namespace HexTrolls.Plugin
                     );
                 }
             );
+            Railend.ConfigurePreAction(c =>
+                c.Collection.Append<IFactory<MapNodeData>, TrainersCenterNode.Factory>(Lifestyle.Singleton));
             Railend.ConfigurePostAction(
                 c =>
                 {
+                    var nodeRegister = c.GetInstance<IRegister<MapNodeData>>();
+                    if (nodeRegister.TryGetValue(MyPluginInfo.PLUGIN_GUID.GetId("MapNode", "TrainersCenter"), out var center))
+                        TrainersCenterNode.Template = center as TrainersCenterNode;
+                    if (TrainersCenterNode.Template == null)
+                        Logger.LogError("[TrainerCenter] Custom map node failed to register; Banner replacement disabled.");
+
                     var manager = c.GetInstance<IRegister<CharacterTriggerData.Trigger>>();
                     string markId = MyPluginInfo.PLUGIN_GUID.GetId(TemplateConstants.CharacterTriggerEnum, "OnMarked");
                     if (manager.TryGetValue(markId, out var markedTrigger))
@@ -162,26 +205,36 @@ namespace HexTrolls.Plugin
 
                     var cardRegister = c.GetInstance<IRegister<CardData>>();
                     var spriteRegister = c.GetInstance<IRegister<Sprite>>();
+                    spriteRegister.TryGetValue(MyPluginInfo.PLUGIN_GUID.GetId(TemplateConstants.Sprite, "TrainersCenterMapSprite"), out var centerEnabled);
+                    spriteRegister.TryGetValue(MyPluginInfo.PLUGIN_GUID.GetId(TemplateConstants.Sprite, "TrainersCenterInactiveSprite"), out var centerDisabled);
+                    spriteRegister.TryGetValue(MyPluginInfo.PLUGIN_GUID.GetId(TemplateConstants.Sprite, "TrainersCenterFrozenSprite"), out var centerFrozen);
+                    spriteRegister.TryGetValue(MyPluginInfo.PLUGIN_GUID.GetId(TemplateConstants.Sprite, "TrainersCenterVisitedSprite"), out var centerVisited);
+                    TrainersCenterNode.SetCenterSprites(centerEnabled, centerDisabled, centerFrozen, centerVisited);
                     MercenaryHudController.InitializeData(cardRegister, spriteRegister);
                 }
             );
             //MarkedTriggerHandler.Initialize();
             GoldTriggerHandler.Initialize();
 
-            Logger.LogInfo($"Plugin {MyPluginInfo.PLUGIN_GUID} is loaded!");
-
-            int failures = ApplyPatches(new Harmony(MyPluginInfo.PLUGIN_GUID), typeof(Plugin).Assembly.GetTypes());
-            if (failures == 0) Logger.LogInfo($"Plugin {MyPluginInfo.PLUGIN_GUID} is loaded!");
-            else Logger.LogError($"FreeCompany initialized with {failures} failed Harmony patch classes. "
-                + "Some features are unavailable; inspect the errors above before playing.");
-
-            // Uncomment if you need Harmony Patch support.
-            var harmony = new Harmony(MyPluginInfo.PLUGIN_GUID);
-            harmony.PatchAll();
+            // Patch each class ONCE. An additional harmony.PatchAll() pass used
+            // to register conflicting/stale path reward callbacks twice.
+            if (!allPatchesInstalled)
+            {
+                allPatchesInstalled = true;
+                int failures = ApplyPatches(new Harmony(MyPluginInfo.PLUGIN_GUID), typeof(Plugin).Assembly.GetTypes());
+                if (failures == 0)
+                    Logger.LogInfo("[TrainersPatches] Installed one Harmony pass; only TrainersChampionPathRewards may grant Level I companions.");
+                else
+                    Logger.LogError("[TrainersPatches] " + failures + " patch classes failed; inspect log.");
+            }
 
             // Web damage/Root synchronization. Installed once with its own Harmony ID.
             TrainersWebRuntime.Install();
             TrainersFinalizedCombatRuntime.Install();
+            TrainersCascade.Install();
+            TrainersCreatureAudioFixed.Install(this);
+            TrainersAlliedStarterMechanics.Install();
+            TrainersEnemyAbilityExecutionGuard.Install();
 
         }
 

@@ -8,7 +8,7 @@
         "english": "Quick Grab"
       },
       "descriptions": {
-        "english": "Randomly draw either a Healing Potion or Concussive Trap Card. It costs 0 this turn."
+        "english": "50% chance to add a random Health Potion, otherwise add Setup Concussive Trap. It costs 0 this turn."
       },
       "rarity": "starter",
       "targets_room": true,
@@ -21,16 +21,71 @@
       "effects": [
         "@QuickGrabEffect"
       ]
+    },
+    {
+      "id": "GrabBagInternalRewards",
+      "names": {
+        "english": "Grab Bag Internal Rewards"
+      },
+      "card_type": "spell",
+      "cost": 0,
+      "hide_in_logbook": true,
+      "targetless": true,
+      "targets_room": false,
+      "card_art": "@QuickGrabCardArt",
+      "pools": [],
+      "effects": [
+        "@GrabBagNativeReward0",
+        "@GrabBagNativeReward1",
+        "@GrabBagNativeReward2",
+        "@GrabBagNativeReward3"
+      ]
     }
   ],
   "effects": [
     {
       "id": "QuickGrabEffect",
-      "name": "CardEffectAddBattleCard",
+      "name": "@CardEffectBalancedGrabBag",
       "param_int": 3,
       "param_int_2": 1,
       "param_subtype": "SubtypesData_None",
       "param_card_pool": "@MySingleCardPool",
+      "target_mode": "hand"
+    },
+    {
+      "id": "GrabBagNativeReward0",
+      "name": "CardEffectAddBattleCard",
+      "param_int": 3,
+      "param_int_2": 1,
+      "param_subtype": "SubtypesData_None",
+      "param_card_pool": "@GrabBagRewardPool0",
+      "target_mode": "hand"
+    },
+    {
+      "id": "GrabBagNativeReward1",
+      "name": "CardEffectAddBattleCard",
+      "param_int": 3,
+      "param_int_2": 1,
+      "param_subtype": "SubtypesData_None",
+      "param_card_pool": "@GrabBagRewardPool1",
+      "target_mode": "hand"
+    },
+    {
+      "id": "GrabBagNativeReward2",
+      "name": "CardEffectAddBattleCard",
+      "param_int": 3,
+      "param_int_2": 1,
+      "param_subtype": "SubtypesData_None",
+      "param_card_pool": "@GrabBagRewardPool2",
+      "target_mode": "hand"
+    },
+    {
+      "id": "GrabBagNativeReward3",
+      "name": "CardEffectAddBattleCard",
+      "param_int": 3,
+      "param_int_2": 1,
+      "param_subtype": "SubtypesData_None",
+      "param_card_pool": "@GrabBagRewardPool3",
       "target_mode": "hand"
     }
   ],
@@ -39,7 +94,33 @@
       "id": "MySingleCardPool",
       "cards": [
         "@HealingPotionCard",
-        "@ConcussiveTrap"
+        "@GreaterHealthPotionCard",
+        "@EliteHealthPotionCard",
+        "@SetupConcussiveTrapCard"
+      ]
+    },
+    {
+      "id": "GrabBagRewardPool0",
+      "cards": [
+        "@HealingPotionCard"
+      ]
+    },
+    {
+      "id": "GrabBagRewardPool1",
+      "cards": [
+        "@GreaterHealthPotionCard"
+      ]
+    },
+    {
+      "id": "GrabBagRewardPool2",
+      "cards": [
+        "@EliteHealthPotionCard"
+      ]
+    },
+    {
+      "id": "GrabBagRewardPool3",
+      "cards": [
+        "@SetupConcussiveTrapCard"
       ]
     }
   ],

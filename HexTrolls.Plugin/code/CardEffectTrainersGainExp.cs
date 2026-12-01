@@ -37,7 +37,8 @@ namespace HexTrolls.Plugin.code
             CardEffectParams parameters, ICoreGameManagers managers)
         {
             return parameters != null && parameters.selfTarget != null &&
-                !parameters.selfTarget.IsDestroyed && managers != null &&
+                !parameters.selfTarget.IsDestroyed &&
+                parameters.selfTarget.GetTeamType() == Team.Type.Monsters && managers != null &&
                 managers.GetSaveManager() != null &&
                 !managers.GetSaveManager().PreviewMode;
         }
@@ -53,7 +54,8 @@ namespace HexTrolls.Plugin.code
             // Initial permanent upgrades are already transferred by the game,
             // like Multistrike.  Only a real kill can earn EXP and level up.
             if (effect == null || effect.GetParamInt() != 0 ||
-                parameters.dyingCharacter == null)
+                parameters.dyingCharacter == null ||
+                parameters.dyingCharacter.GetTeamType() != Team.Type.Heroes)
                 yield break;
 
             CharacterState unit = parameters.selfTarget;
@@ -213,6 +215,155 @@ namespace HexTrolls.Plugin.code
                  ", level-ups " + (finalLevel - oldLevel));
         }
 
+        // Map reward: use exactly the same saved upgrade IDs, EXP bits, and
+        // 10 * current Level threshold as the combat kill award. No live combat
+        // character is required, and no fake kills or Celebrate triggers fire.
+        private sealed class DeckExpPlan
+        {
+            public CardState Card;
+            public CardStateModifiers Modifiers;
+            public List<CardUpgradeState> Before;
+            public List<CardUpgradeData> ExpTemplates;
+            public CardUpgradeData LevelBonus;
+            public bool NeedsBase;
+            public int NewLevel;
+            public int LevelsGained;
+            public int RemainingExp;
+        }
+
+        internal static bool TryAwardDeckExp(SaveManager save, int earned,
+            CardState visitAnchor, CardUpgradeState visitMarker, out int count)
+        {
+            count = 0;
+            if (save == null || save.PreviewMode || earned <= 0 || visitAnchor == null || visitMarker == null)
+                return false;
+            var deck = save.GetDeckState();
+            if (deck == null || !deck.Contains(visitAnchor)) return false;
+            var anchorModifiers = visitAnchor.GetCardStateModifiers();
+            var anchorUpgrades = GetSavedUpgrades(anchorModifiers);
+            if (anchorUpgrades == null || anchorUpgrades.IsReadOnly) return false;
+            string visitId = visitMarker.GetCardUpgradeDataId();
+            if (string.IsNullOrEmpty(visitId) || CountUpgrade(anchorUpgrades, visitId) != 0) return false;
+            var anchorBefore = new List<CardUpgradeState>(anchorUpgrades);
+            var plans = new List<DeckExpPlan>();
+            bool mutated = false;
+            try
+            {
+                if (!TryBuildUpgradeCatalog(out var catalog, null)) return false;
+                var registry = Railend.GetContainer().GetInstance<IRegister<CardUpgradeData>>();
+                var cards = Railend.GetContainer().GetInstance<IRegister<CardData>>();
+                if (registry == null || cards == null) return false;
+                var levelByCardId = new Dictionary<string, CardUpgradeData>(StringComparer.Ordinal);
+                // Resolve registered runtime CardData IDs rather than display names;
+                // every numbered/evolved form has its own existing stat template.
+                foreach (string spec in PocketMonLines)
+                {
+                    var parts = spec.Split(':');
+                    for (int form = 1; form <= int.Parse(parts[1]); form++)
+                    {
+                        string prefix = "TrainersPocketMon" + parts[0] + "Form" + form;
+                        if (!cards.TryGetValue(MyPluginInfo.PLUGIN_GUID + "-Card-" + prefix + "Card", out var cardData) || cardData == null ||
+                            !registry.TryGetValue(MyPluginInfo.PLUGIN_GUID + "-Upgrade-" + prefix + "LevelStatBonus", out var bonus) || bonus == null)
+                        {
+                            Warn("Trainer Center: missing card/level template for " + prefix);
+                            return false;
+                        }
+                        levelByCardId[cardData.GetID()] = bonus;
+                    }
+                }
+                if (!registry.TryGetValue(MyPluginInfo.PLUGIN_GUID + "-Upgrade-TrainersCenterGenericLevelBonus", out var genericBonus) || genericBonus == null)
+                    return false;
+                // Non-PocketMon do not have authored per-level attack/HP bonuses.
+                // They still receive the requested permanent EXP and Level markers,
+                // but no new stat-growth rule is invented for allied units/champions.
+                var allData = save.GetAllGameData()?.GetAllCardData();
+                if (allData == null) return false;
+                var monsterIds = new HashSet<string>(allData.Where(c => c != null && c.GetCardType() == CardType.Monster && !c.IsUnitAbility()).Select(c => c.GetID()), StringComparer.Ordinal);
+                foreach (var id in levelByCardId.Keys) monsterIds.Add(id);
+                foreach (var card in deck.ToArray())
+                {
+                    if (card == null || (!card.IsChampionCard() && !monsterIds.Contains(card.GetCardDataID()))) continue;
+                    if (!levelByCardId.TryGetValue(card.GetCardDataID(), out var bonus)) bonus = genericBonus;
+                    var modifiers = card.GetCardStateModifiers();
+                    var upgrades = GetSavedUpgrades(modifiers);
+                    if (upgrades == null || upgrades.IsReadOnly) return false;
+                    int oldLevel = Math.Max(1, 1 + CountLevelUpgrades(upgrades, catalog));
+                    int newLevel = oldLevel;
+                    long total = ReadStoredExp(upgrades, catalog) + earned;
+                    while (newLevel < MaxLevel && total >= (long)newLevel * ExpPerLevel)
+                    {
+                        total -= (long)newLevel * ExpPerLevel;
+                        newLevel++;
+                    }
+                    if (total < 0 || total >= (1L << ExpBitCount) ||
+                        !TryResolveExpTemplates((int)total, catalog, out var expTemplates)) return false;
+                    plans.Add(new DeckExpPlan {
+                        Card = card, Modifiers = modifiers, Before = new List<CardUpgradeState>(upgrades),
+                        ExpTemplates = expTemplates, LevelBonus = bonus,
+                        NeedsBase = CountUpgrade(upgrades, catalog.RuntimeIds["TrainersLevelBaseMarker"]) == 0,
+                        NewLevel = newLevel, LevelsGained = newLevel - oldLevel, RemainingExp = (int)total
+                    });
+                }
+                if (plans.Count == 0) return false;
+                // All recipients and templates are validated before the first edit.
+                // Apply the visit marker and progression in the same save operation.
+                mutated = true;
+                foreach (var plan in plans)
+                {
+                    if (!ReplaceExpMarkers(plan.Modifiers, GetSavedUpgrades(plan.Modifiers), plan.ExpTemplates, catalog))
+                        throw new InvalidOperationException("EXP markers failed for " + plan.Card.GetID());
+                    if (plan.NeedsBase)
+                    {
+                        var baseMarker = new CardUpgradeState();
+                        baseMarker.Setup(catalog.Templates["TrainersLevelBaseMarker"], false, false);
+                        plan.Modifiers.AddUpgrade(baseMarker);
+                    }
+                    for (int level = 0; level < plan.LevelsGained; level++)
+                    {
+                        var upgrade = new CardUpgradeState();
+                        upgrade.Setup(plan.LevelBonus, false, false);
+                        plan.Modifiers.AddUpgrade(upgrade);
+                    }
+                    var committed = GetSavedUpgrades(plan.Modifiers);
+                    if (CountUpgrade(committed, catalog.RuntimeIds["TrainersLevelBaseMarker"]) != 1 ||
+                        1 + CountLevelUpgrades(committed, catalog) != plan.NewLevel ||
+                        ReadStoredExp(committed, catalog) != plan.RemainingExp)
+                        throw new InvalidOperationException("Saved progression did not match planned values for " + plan.Card.GetID());
+                }
+                anchorModifiers.AddUpgrade(visitMarker);
+                if (CountUpgrade(GetSavedUpgrades(anchorModifiers), visitId) != 1)
+                    throw new InvalidOperationException("Trainer Center visit marker did not persist.");
+                foreach (var plan in plans) plan.Card.UpdateCardBodyText();
+                save.Save(true, false);
+                count = plans.Count;
+                return true;
+            }
+            catch (Exception ex)
+            {
+                Warn("Trainer Center award failed: " + ex);
+                if (mutated)
+                {
+                    // Restore snapshots, including the champion visit flag, on a
+                    // failed transaction instead of leaving partially trained cards.
+                    foreach (var plan in plans)
+                    {
+                        try { RestoreDeckUpgrades(plan.Modifiers, plan.Before); plan.Card.UpdateCardBodyText(); }
+                        catch (Exception rollback) { Warn("Trainer Center card rollback failed: " + rollback); }
+                    }
+                    try { RestoreDeckUpgrades(anchorModifiers, anchorBefore); visitAnchor.UpdateCardBodyText(); }
+                    catch (Exception rollback) { Warn("Trainer Center visit rollback failed: " + rollback); }
+                }
+                return false;
+            }
+        }
+
+        private static void RestoreDeckUpgrades(CardStateModifiers modifiers, List<CardUpgradeState> before)
+        {
+            var upgrades = GetSavedUpgrades(modifiers);
+            upgrades.Clear();
+            foreach (var upgrade in before) upgrades.Add(upgrade);
+        }
+
         private static int CalculateKillExp(CharacterState unit, CharacterState slain)
         {
             if (slain == null)
@@ -257,12 +408,7 @@ namespace HexTrolls.Plugin.code
         // registered so a later form can still recognize level upgrades inherited
         // from earlier forms.  Missing optional forms are harmless; the Level
         // mechanic must not depend on the old Assistant starter units.
-        private static readonly string[] PocketMonLines = {
-            "Cuttlfish:3", "Hyena:2", "BloodWorm:2", "Snapsaurus:3",
-            "Teslasaurus:3", "Garhound:3", "Fireary:1", "Frosset:3",
-            "Umbrabeak:3", "Magmoth:2", "Chilload:1", "DragonMoth:3",
-            "Leafshrew:2", "Manshrimp:3", "Jourmancoil:2", "Vampirant:3"
-        };
+        private static readonly string[] PocketMonLines = TrainersPocketMonCatalog.CreatureLines;
 
         private static bool TryBuildUpgradeCatalog(out UpgradeIdCatalog catalog,
             CardUpgradeData activeLevelBonus)
@@ -296,6 +442,9 @@ namespace HexTrolls.Plugin.code
                     RegisterOptionalLevelBonus(registry, catalog, upgradeName);
                 }
             }
+
+            foreach (string name in new[] { "TrainersStarterLevelStatBonus", "TrainersBannerLevelStatBonus", "TrainersVeteranLevelStatBonus", "TrainersCenterGenericLevelBonus" })
+                RegisterOptionalLevelBonus(registry, catalog, name);
 
             // Future/non-PocketMon units can use this same Level effect: their
             // configured param_upgrade is itself a recognized Level bonus,
@@ -501,7 +650,17 @@ namespace HexTrolls.Plugin.code
             return canonicalId;
         }
 
-        private static CardState FindSavedSourceCard(CharacterState unit, SaveManager save)
+        // Reuse the exact same saved-level interpretation for Celebrate evolution.
+        internal static bool TryReadSavedLevel(CardState card, out int level)
+        {
+            level = 1;
+            var upgrades = GetSavedUpgrades(card?.GetCardStateModifiers());
+            if (upgrades == null || !TryBuildUpgradeCatalog(out var catalog, null)) return false;
+            level = Math.Max(1, 1 + CountLevelUpgrades(upgrades, catalog));
+            return true;
+        }
+
+        internal static CardState FindSavedSourceCard(CharacterState unit, SaveManager save)
         {
             if (save == null)
             {
@@ -534,8 +693,13 @@ namespace HexTrolls.Plugin.code
             if (direct != null)
                 return direct;
 
+            // A roster marker distinguishes copies even when GetID is shared by species.
+            var slotOwner = TrainersNativeRosterController.ResolveSavedRosterOwner(save, spawner);
+            if (slotOwner != null) return slotOwner;
+
             var matchingId = deck.Where(c => c != null &&
-                object.Equals(c.GetID(), spawner.GetID())).Take(2).ToList();
+                object.Equals(c.GetID(), spawner.GetID()) &&
+                string.Equals(c.GetCardDataID(), spawner.GetCardDataID(), StringComparison.Ordinal)).Take(2).ToList();
             if (matchingId.Count == 1)
                 return matchingId[0];
             if (matchingId.Count > 1)

@@ -1,0 +1,1508 @@
+{
+  "cards": [
+    {
+      "id": "TrainersPocketMonShieldWispForm1Card",
+      "names": {
+        "english": "058 Shield Wisp"
+      },
+      "cost": 1,
+      "card_type": "monster",
+      "rarity": "common",
+      "class": "@TrainersClan",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersPocketMonShieldWispForm1CardArt",
+      "pools": [],
+      "effects": [
+        "@TrainersPocketMonShieldWispForm1SpawnEffect"
+      ],
+      "initial_upgrades": [
+        "@TrainersLevelBaseMarker"
+      ]
+    },
+    {
+      "id": "TrainersLightShieldCard",
+      "cost": 0,
+      "card_type": "equipment",
+      "names": {
+        "english": "Light Shield"
+      },
+      "descriptions": {
+        "english": " "
+      },
+      "rarity": "common",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersLightShieldArt",
+      "effects": [
+        "@TrainersLightShieldEquip"
+      ],
+      "class": "@TrainersClan",
+      "pools": []
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1Card",
+      "names": {
+        "english": "059 Spear Wisp"
+      },
+      "cost": 1,
+      "card_type": "monster",
+      "rarity": "common",
+      "class": "@TrainersClan",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersPocketMonSpearWispForm1CardArt",
+      "pools": [],
+      "effects": [
+        "@TrainersPocketMonSpearWispForm1SpawnEffect"
+      ],
+      "initial_upgrades": [
+        "@TrainersLevelBaseMarker"
+      ]
+    },
+    {
+      "id": "TrainersLightSpearCard",
+      "cost": 0,
+      "card_type": "equipment",
+      "names": {
+        "english": "Light Spear"
+      },
+      "descriptions": {
+        "english": " "
+      },
+      "rarity": "common",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersLightSpearArt",
+      "effects": [
+        "@TrainersLightSpearEquip"
+      ],
+      "class": "@TrainersClan",
+      "pools": []
+    },
+    {
+      "id": "TrainersPocketMonSentryWispForm1Card",
+      "names": {
+        "english": "060 Sentry Wisp"
+      },
+      "cost": 0,
+      "card_type": "monster",
+      "rarity": "common",
+      "class": "@TrainersClan",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersPocketMonSentryWispForm1CardArt",
+      "pools": [],
+      "effects": [
+        "@TrainersPocketMonSentryWispForm1SpawnEffect"
+      ]
+    },
+    {
+      "id": "TrainersLightForceCard",
+      "cost": 0,
+      "card_type": "equipment",
+      "names": {
+        "english": "Light Force"
+      },
+      "descriptions": {
+        "english": " "
+      },
+      "rarity": "common",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@TrainersLightForceArt",
+      "effects": [
+        "@TrainersLightForceEquip"
+      ],
+      "class": "@TrainersClan",
+      "pools": []
+    }
+  ],
+  "characters": [
+    {
+      "id": "TrainersPocketMonShieldWispForm1Character",
+      "names": {
+        "english": "058 Shield Wisp"
+      },
+      "character_art": "@TrainersPocketMonShieldWispForm1CharacterArt",
+      "size": 1,
+      "health": 3,
+      "attack_damage": 1,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_light",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_light",
+          "count": 1
+        },
+        {
+          "status": "@fuse_shield",
+          "count": 1
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonShieldWispForm1ReconcileSpawn",
+        "@TrainersPocketMonShieldWispForm1EarnEXP",
+        "@TrainersPocketMonShieldWispForm1ReconcileCelebrate",
+        "@TrainersPocketMonShieldWispForm1FuseTrigger"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "grafted_equipment": "@TrainersLightShieldCard"
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1Character",
+      "names": {
+        "english": "059 Spear Wisp"
+      },
+      "character_art": "@TrainersPocketMonSpearWispForm1CharacterArt",
+      "size": 1,
+      "health": 1,
+      "attack_damage": 3,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_light",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_light",
+          "count": 1
+        },
+        {
+          "status": "@fuse_spear",
+          "count": 1
+        }
+      ],
+      "triggers": [
+        "@TrainersPocketMonSpearWispForm1ReconcileSpawn",
+        "@TrainersPocketMonSpearWispForm1EarnEXP",
+        "@TrainersPocketMonSpearWispForm1ReconcileCelebrate",
+        "@TrainersPocketMonSpearWispForm1FuseTrigger"
+      ],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "grafted_equipment": "@TrainersLightSpearCard"
+    },
+    {
+      "id": "TrainersPocketMonSentryWispForm1Character",
+      "names": {
+        "english": "060 Sentry Wisp"
+      },
+      "character_art": "@TrainersPocketMonSentryWispForm1CharacterArt",
+      "size": 2,
+      "health": 4,
+      "attack_damage": 4,
+      "can_attack": true,
+      "starting_status_effects": [
+        {
+          "status": "@trainer_type_light",
+          "count": 1
+        },
+        {
+          "status": "@trainer_damage_light",
+          "count": 1
+        }
+      ],
+      "triggers": [],
+      "subtypes": [
+        "@TrainersPocketMon"
+      ],
+      "grafted_equipment": "@TrainersLightForceCard"
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "TrainersPocketMonShieldWispForm1ReconcileSpawn",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonShieldWispForm1ReconcileSpawnEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonShieldWispForm1EarnEXP",
+      "trigger": "on_any_hero_death_on_floor",
+      "effects": [
+        "@TrainersPocketMonShieldWispForm1EarnEXPEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonShieldWispForm1ReconcileCelebrate",
+      "trigger": "on_encounter_complete",
+      "effects": [
+        "@TrainersPocketMonShieldWispForm1ReconcileCelebrateEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonShieldWispForm1FuseTrigger",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonShieldWispForm1FuseEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1ReconcileSpawn",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonSpearWispForm1ReconcileSpawnEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1EarnEXP",
+      "trigger": "on_any_hero_death_on_floor",
+      "effects": [
+        "@TrainersPocketMonSpearWispForm1EarnEXPEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1ReconcileCelebrate",
+      "trigger": "on_encounter_complete",
+      "effects": [
+        "@TrainersPocketMonSpearWispForm1ReconcileCelebrateEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1FuseTrigger",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonSpearWispForm1FuseEffect"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "TrainersPocketMonShieldWispForm1ReconcileSpawnEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonShieldWispForm1LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonShieldWispForm1EarnEXPEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonShieldWispForm1LevelStatBonus",
+      "param_int": 0
+    },
+    {
+      "id": "TrainersPocketMonShieldWispForm1ReconcileCelebrateEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonShieldWispForm1LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonShieldWispForm1FuseEffect",
+      "name": "@CardEffectTrainersFuse",
+      "target_mode": "self",
+      "param_str": "SpearWisp"
+    },
+    {
+      "id": "TrainersPocketMonShieldWispForm1SpawnEffect",
+      "name": "CardEffectSpawnMonster",
+      "target_mode": "room",
+      "param_character": "@TrainersPocketMonShieldWispForm1Character"
+    },
+    {
+      "id": "TrainersLightShieldEquip",
+      "name": "CardEffectAttachEquipment",
+      "target_mode": "drop_target_character",
+      "target_team": "monsters",
+      "param_upgrade": "@TrainersLightShieldUpgrade"
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1ReconcileSpawnEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonSpearWispForm1LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1EarnEXPEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonSpearWispForm1LevelStatBonus",
+      "param_int": 0
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1ReconcileCelebrateEffect",
+      "name": "@CardEffectTrainersGainExp",
+      "target_mode": "self",
+      "param_upgrade": "@TrainersPocketMonSpearWispForm1LevelStatBonus",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1FuseEffect",
+      "name": "@CardEffectTrainersFuse",
+      "target_mode": "self",
+      "param_str": "ShieldWisp"
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1SpawnEffect",
+      "name": "CardEffectSpawnMonster",
+      "target_mode": "room",
+      "param_character": "@TrainersPocketMonSpearWispForm1Character"
+    },
+    {
+      "id": "TrainersLightSpearEquip",
+      "name": "CardEffectAttachEquipment",
+      "target_mode": "drop_target_character",
+      "target_team": "monsters",
+      "param_upgrade": "@TrainersLightSpearUpgrade"
+    },
+    {
+      "id": "TrainersPocketMonSentryWispForm1SpawnEffect",
+      "name": "CardEffectSpawnMonster",
+      "target_mode": "room",
+      "param_character": "@TrainersPocketMonSentryWispForm1Character"
+    },
+    {
+      "id": "TrainersLightForceEquip",
+      "name": "CardEffectAttachEquipment",
+      "target_mode": "drop_target_character",
+      "target_team": "monsters",
+      "param_upgrade": "@TrainersLightForceUpgrade"
+    }
+  ],
+  "game_objects": [
+    {
+      "id": "TrainersPocketMonShieldWispForm1CardArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_LightBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_1",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_ShieldWispForm1CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonShieldWispForm1CharacterArt",
+      "type": "character_art",
+      "extensions": {
+        "character_art": {
+          "sprite": "@TrainersAnim_ShieldWisp_F1_Idle1",
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.6,
+              "z": 0
+            },
+            "scale": {
+              "x": 2,
+              "y": 2,
+              "z": 1
+            }
+          },
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_ShieldWisp_F1_Idle1",
+                "@TrainersAnim_ShieldWisp_F1_Idle2",
+                "@TrainersAnim_ShieldWisp_F1_Idle3",
+                "@TrainersAnim_ShieldWisp_F1_Idle4",
+                "@TrainersAnim_ShieldWisp_F1_Idle5",
+                "@TrainersAnim_ShieldWisp_F1_Idle6",
+                "@TrainersAnim_ShieldWisp_F1_Idle7",
+                "@TrainersAnim_ShieldWisp_F1_Idle8",
+                "@TrainersAnim_ShieldWisp_F1_Idle9"
+              ],
+              "framerate": 7,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_ShieldWisp_F1_Attack1",
+                "@TrainersAnim_ShieldWisp_F1_Attack2",
+                "@TrainersAnim_ShieldWisp_F1_Attack3",
+                "@TrainersAnim_ShieldWisp_F1_Attack4",
+                "@TrainersAnim_ShieldWisp_F1_Attack5",
+                "@TrainersAnim_ShieldWisp_F1_Attack6",
+                "@TrainersAnim_ShieldWisp_F1_Attack7",
+                "@TrainersAnim_ShieldWisp_F1_Attack8",
+                "@TrainersAnim_ShieldWisp_F1_Attack9"
+              ],
+              "framerate": 18,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_ShieldWisp_F1_Hurt1",
+                "@TrainersAnim_ShieldWisp_F1_Hurt2",
+                "@TrainersAnim_ShieldWisp_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            },
+            {
+              "animation": "spell",
+              "frames": [
+                "@TrainersAnim_ShieldWisp_F1_Cast1",
+                "@TrainersAnim_ShieldWisp_F1_Cast2",
+                "@TrainersAnim_ShieldWisp_F1_Cast3",
+                "@TrainersAnim_ShieldWisp_F1_Cast4",
+                "@TrainersAnim_ShieldWisp_F1_Cast5",
+                "@TrainersAnim_ShieldWisp_F1_Cast6",
+                "@TrainersAnim_ShieldWisp_F1_Cast7",
+                "@TrainersAnim_ShieldWisp_F1_Cast8",
+                "@TrainersAnim_ShieldWisp_F1_Cast9"
+              ],
+              "framerate": 9,
+              "loop": false
+            },
+            {
+              "animation": "death",
+              "frames": [
+                "@TrainersAnim_ShieldWisp_F1_Death1",
+                "@TrainersAnim_ShieldWisp_F1_Death2",
+                "@TrainersAnim_ShieldWisp_F1_Death3",
+                "@TrainersAnim_ShieldWisp_F1_Death4",
+                "@TrainersAnim_ShieldWisp_F1_Death5",
+                "@TrainersAnim_ShieldWisp_F1_Death6",
+                "@TrainersAnim_ShieldWisp_F1_Death7",
+                "@TrainersAnim_ShieldWisp_F1_Death8",
+                "@TrainersAnim_ShieldWisp_F1_Death9"
+              ],
+              "framerate": 13,
+              "loop": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "TrainersLightShieldArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_LightBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_1",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersLightShield_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1CardArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_LightBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_1",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_SpearWispForm1CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1CharacterArt",
+      "type": "character_art",
+      "extensions": {
+        "character_art": {
+          "sprite": "@TrainersAnim_SpearWisp_F1_Idle1",
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.6,
+              "z": 0
+            },
+            "scale": {
+              "x": 2,
+              "y": 2,
+              "z": 1
+            }
+          },
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_SpearWisp_F1_Idle1",
+                "@TrainersAnim_SpearWisp_F1_Idle2",
+                "@TrainersAnim_SpearWisp_F1_Idle3",
+                "@TrainersAnim_SpearWisp_F1_Idle4",
+                "@TrainersAnim_SpearWisp_F1_Idle5",
+                "@TrainersAnim_SpearWisp_F1_Idle6",
+                "@TrainersAnim_SpearWisp_F1_Idle7",
+                "@TrainersAnim_SpearWisp_F1_Idle8",
+                "@TrainersAnim_SpearWisp_F1_Idle9"
+              ],
+              "framerate": 7,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_SpearWisp_F1_Attack1",
+                "@TrainersAnim_SpearWisp_F1_Attack2",
+                "@TrainersAnim_SpearWisp_F1_Attack3",
+                "@TrainersAnim_SpearWisp_F1_Attack4",
+                "@TrainersAnim_SpearWisp_F1_Attack5",
+                "@TrainersAnim_SpearWisp_F1_Attack6",
+                "@TrainersAnim_SpearWisp_F1_Attack7",
+                "@TrainersAnim_SpearWisp_F1_Attack8",
+                "@TrainersAnim_SpearWisp_F1_Attack9"
+              ],
+              "framerate": 18,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_SpearWisp_F1_Hurt1",
+                "@TrainersAnim_SpearWisp_F1_Hurt2",
+                "@TrainersAnim_SpearWisp_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            },
+            {
+              "animation": "spell",
+              "frames": [
+                "@TrainersAnim_SpearWisp_F1_Cast1",
+                "@TrainersAnim_SpearWisp_F1_Cast2",
+                "@TrainersAnim_SpearWisp_F1_Cast3",
+                "@TrainersAnim_SpearWisp_F1_Cast4",
+                "@TrainersAnim_SpearWisp_F1_Cast5",
+                "@TrainersAnim_SpearWisp_F1_Cast6",
+                "@TrainersAnim_SpearWisp_F1_Cast7",
+                "@TrainersAnim_SpearWisp_F1_Cast8",
+                "@TrainersAnim_SpearWisp_F1_Cast9"
+              ],
+              "framerate": 9,
+              "loop": false
+            },
+            {
+              "animation": "death",
+              "frames": [
+                "@TrainersAnim_SpearWisp_F1_Death1",
+                "@TrainersAnim_SpearWisp_F1_Death2",
+                "@TrainersAnim_SpearWisp_F1_Death3",
+                "@TrainersAnim_SpearWisp_F1_Death4",
+                "@TrainersAnim_SpearWisp_F1_Death5",
+                "@TrainersAnim_SpearWisp_F1_Death6",
+                "@TrainersAnim_SpearWisp_F1_Death7",
+                "@TrainersAnim_SpearWisp_F1_Death8",
+                "@TrainersAnim_SpearWisp_F1_Death9"
+              ],
+              "framerate": 13,
+              "loop": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "TrainersLightSpearArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_LightBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_1",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersLightSpear_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonSentryWispForm1CardArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_LightBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_1",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersRecovered_SentryWispForm1CardArt_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "TrainersPocketMonSentryWispForm1CharacterArt",
+      "type": "character_art",
+      "extensions": {
+        "character_art": {
+          "sprite": "@TrainersAnim_SentryWisp_F1_Idle1",
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.6,
+              "z": 0
+            },
+            "scale": {
+              "x": 2,
+              "y": 2,
+              "z": 1
+            }
+          },
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_SentryWisp_F1_Idle1",
+                "@TrainersAnim_SentryWisp_F1_Idle2",
+                "@TrainersAnim_SentryWisp_F1_Idle3",
+                "@TrainersAnim_SentryWisp_F1_Idle4",
+                "@TrainersAnim_SentryWisp_F1_Idle5",
+                "@TrainersAnim_SentryWisp_F1_Idle6",
+                "@TrainersAnim_SentryWisp_F1_Idle7",
+                "@TrainersAnim_SentryWisp_F1_Idle8",
+                "@TrainersAnim_SentryWisp_F1_Idle9"
+              ],
+              "framerate": 7,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_SentryWisp_F1_Attack1",
+                "@TrainersAnim_SentryWisp_F1_Attack2",
+                "@TrainersAnim_SentryWisp_F1_Attack3",
+                "@TrainersAnim_SentryWisp_F1_Attack4",
+                "@TrainersAnim_SentryWisp_F1_Attack5",
+                "@TrainersAnim_SentryWisp_F1_Attack6",
+                "@TrainersAnim_SentryWisp_F1_Attack7",
+                "@TrainersAnim_SentryWisp_F1_Attack8",
+                "@TrainersAnim_SentryWisp_F1_Attack9"
+              ],
+              "framerate": 18,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_SentryWisp_F1_Hurt1",
+                "@TrainersAnim_SentryWisp_F1_Hurt2",
+                "@TrainersAnim_SentryWisp_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            },
+            {
+              "animation": "spell",
+              "frames": [
+                "@TrainersAnim_SentryWisp_F1_Cast1",
+                "@TrainersAnim_SentryWisp_F1_Cast2",
+                "@TrainersAnim_SentryWisp_F1_Cast3",
+                "@TrainersAnim_SentryWisp_F1_Cast4",
+                "@TrainersAnim_SentryWisp_F1_Cast5",
+                "@TrainersAnim_SentryWisp_F1_Cast6",
+                "@TrainersAnim_SentryWisp_F1_Cast7",
+                "@TrainersAnim_SentryWisp_F1_Cast8",
+                "@TrainersAnim_SentryWisp_F1_Cast9"
+              ],
+              "framerate": 9,
+              "loop": false
+            },
+            {
+              "animation": "death",
+              "frames": [
+                "@TrainersAnim_SentryWisp_F1_Death1",
+                "@TrainersAnim_SentryWisp_F1_Death2",
+                "@TrainersAnim_SentryWisp_F1_Death3",
+                "@TrainersAnim_SentryWisp_F1_Death4",
+                "@TrainersAnim_SentryWisp_F1_Death5",
+                "@TrainersAnim_SentryWisp_F1_Death6",
+                "@TrainersAnim_SentryWisp_F1_Death7",
+                "@TrainersAnim_SentryWisp_F1_Death8",
+                "@TrainersAnim_SentryWisp_F1_Death9"
+              ],
+              "framerate": 13,
+              "loop": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "TrainersLightForceArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersRecovered_LightBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_1",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersLightForce_Foreground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "sprites": [
+    {
+      "id": "TrainersFuseIcon",
+      "path": "textures/icons/Element_Damage_Light.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Idle4",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Idle4.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Idle5",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Idle5.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Idle6",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Idle6.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Idle7",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Idle7.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Idle8",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Idle8.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Idle9",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Idle9.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Attack4",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Attack4.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Attack5",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Attack5.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Attack6",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Attack6.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Attack7",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Attack7.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Attack8",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Attack8.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Attack9",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Attack9.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Cast1",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Cast1.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Cast2",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Cast2.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Cast3",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Cast3.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Cast4",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Cast4.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Cast5",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Cast5.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Cast6",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Cast6.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Cast7",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Cast7.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Cast8",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Cast8.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Cast9",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Cast9.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Death1",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Death1.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Death2",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Death2.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Death3",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Death3.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Death4",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Death4.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Death5",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Death5.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Death6",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Death6.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Death7",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Death7.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Death8",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Death8.png"
+    },
+    {
+      "id": "TrainersAnim_ShieldWisp_F1_Death9",
+      "path": "textures/character_art/TrainersAnim_ShieldWisp_F1_Death9.png"
+    },
+    {
+      "id": "TrainersRecovered_ShieldWispForm1CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_ShieldWispForm1CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Idle4",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Idle4.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Idle5",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Idle5.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Idle6",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Idle6.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Idle7",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Idle7.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Idle8",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Idle8.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Idle9",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Idle9.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Attack4",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Attack4.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Attack5",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Attack5.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Attack6",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Attack6.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Attack7",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Attack7.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Attack8",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Attack8.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Attack9",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Attack9.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Cast1",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Cast1.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Cast2",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Cast2.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Cast3",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Cast3.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Cast4",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Cast4.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Cast5",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Cast5.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Cast6",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Cast6.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Cast7",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Cast7.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Cast8",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Cast8.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Cast9",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Cast9.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Death1",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Death1.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Death2",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Death2.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Death3",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Death3.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Death4",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Death4.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Death5",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Death5.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Death6",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Death6.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Death7",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Death7.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Death8",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Death8.png"
+    },
+    {
+      "id": "TrainersAnim_SpearWisp_F1_Death9",
+      "path": "textures/character_art/TrainersAnim_SpearWisp_F1_Death9.png"
+    },
+    {
+      "id": "TrainersRecovered_SpearWispForm1CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_SpearWispForm1CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Idle4",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Idle4.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Idle5",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Idle5.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Idle6",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Idle6.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Idle7",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Idle7.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Idle8",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Idle8.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Idle9",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Idle9.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Attack4",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Attack4.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Attack5",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Attack5.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Attack6",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Attack6.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Attack7",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Attack7.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Attack8",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Attack8.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Attack9",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Attack9.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Cast1",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Cast1.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Cast2",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Cast2.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Cast3",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Cast3.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Cast4",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Cast4.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Cast5",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Cast5.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Cast6",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Cast6.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Cast7",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Cast7.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Cast8",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Cast8.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Cast9",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Cast9.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Death1",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Death1.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Death2",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Death2.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Death3",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Death3.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Death4",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Death4.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Death5",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Death5.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Death6",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Death6.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Death7",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Death7.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Death8",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Death8.png"
+    },
+    {
+      "id": "TrainersAnim_SentryWisp_F1_Death9",
+      "path": "textures/character_art/TrainersAnim_SentryWisp_F1_Death9.png"
+    },
+    {
+      "id": "TrainersRecovered_SentryWispForm1CardArt_Foreground",
+      "path": "textures/card_art/TrainersRecovered_SentryWispForm1CardArt_Foreground_468.png"
+    },
+    {
+      "id": "TrainersLightShield_Foreground",
+      "path": "textures/card_art/TrainersLightShield_Foreground_468.png"
+    },
+    {
+      "id": "TrainersLightSpear_Foreground",
+      "path": "textures/card_art/TrainersLightSpear_Foreground_468.png"
+    },
+    {
+      "id": "TrainersLightForce_Foreground",
+      "path": "textures/card_art/TrainersLightForce_Foreground_468.png"
+    },
+    {
+      "id": "TrainersLightShieldUpgradeIcon",
+      "path": "textures/icons/TrainersLightShieldUpgradeIcon.png"
+    },
+    {
+      "id": "TrainersLightSpearUpgradeIcon",
+      "path": "textures/icons/TrainersLightSpearUpgradeIcon.png"
+    },
+    {
+      "id": "TrainersLightForceUpgradeIcon",
+      "path": "textures/icons/TrainersLightForceUpgradeIcon.png"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "TrainersPocketMonShieldWispForm1LevelStatBonus",
+      "titles": {
+        "english": "Shield Wisp Training Level Gain"
+      },
+      "bonus_damage": 1,
+      "bonus_hp": 3,
+      "status_effect_upgrades": [
+        {
+          "status": "@level",
+          "count": 1,
+          "from_permanent_upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "TrainersLightShieldUpgrade",
+      "bonus_damage": 0,
+      "bonus_hp": 8,
+      "icon": "@TrainersLightShieldUpgradeIcon"
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1LevelStatBonus",
+      "titles": {
+        "english": "Spear Wisp Training Level Gain"
+      },
+      "bonus_damage": 3,
+      "bonus_hp": 1,
+      "status_effect_upgrades": [
+        {
+          "status": "@level",
+          "count": 1,
+          "from_permanent_upgrade": true
+        }
+      ]
+    },
+    {
+      "id": "TrainersLightSpearUpgrade",
+      "bonus_damage": 8,
+      "bonus_hp": 0,
+      "icon": "@TrainersLightSpearUpgradeIcon"
+    },
+    {
+      "id": "TrainersLightForceUpgrade",
+      "bonus_damage": 12,
+      "bonus_hp": 12,
+      "icon": "@TrainersLightForceUpgradeIcon",
+      "status_effect_upgrades": [
+        {
+          "status": "@shockwave",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "status_effects": [
+    {
+      "id": "fuse_shield",
+      "class_name": "@StatusEffectTrainerElementTypeState",
+      "names": {
+        "english": "Fuse: Spear Wisp"
+      },
+      "card_tooltips": {
+        "english": "When played on a floor with a friendly Spear Wisp, remove both Wisps from combat and summon Sentry Wisp with their combined Levels, buffs and upgrades until the end of combat. The original Wisps are considered dead and cannot be recalled."
+      },
+      "character_tooltips": {
+        "english": "When played on a floor with a friendly Spear Wisp, remove both Wisps from combat and summon Sentry Wisp with their combined Levels, buffs and upgrades until the end of combat. The original Wisps are considered dead and cannot be recalled."
+      },
+      "replacement_texts": {
+        "english": "<b>Fuse: Spear Wisp</b>"
+      },
+      "display_category": "persistent",
+      "trigger_stage": "none",
+      "is_stackable": false,
+      "remove_when_triggered": false,
+      "is_propagatable": false,
+      "icon": "@TrainersFuseIcon",
+      "notifications": {
+        "english": "Fuse: Spear Wisp"
+      }
+    },
+    {
+      "id": "fuse_spear",
+      "class_name": "@StatusEffectTrainerElementTypeState",
+      "names": {
+        "english": "Fuse: Shield Wisp"
+      },
+      "card_tooltips": {
+        "english": "When played on a floor with a friendly Shield Wisp, remove both Wisps from combat and summon Sentry Wisp with their combined Levels, buffs and upgrades until the end of combat. The original Wisps are considered dead and cannot be recalled."
+      },
+      "character_tooltips": {
+        "english": "When played on a floor with a friendly Shield Wisp, remove both Wisps from combat and summon Sentry Wisp with their combined Levels, buffs and upgrades until the end of combat. The original Wisps are considered dead and cannot be recalled."
+      },
+      "replacement_texts": {
+        "english": "<b>Fuse: Shield Wisp</b>"
+      },
+      "display_category": "persistent",
+      "trigger_stage": "none",
+      "is_stackable": false,
+      "remove_when_triggered": false,
+      "is_propagatable": false,
+      "icon": "@TrainersFuseIcon",
+      "notifications": {
+        "english": "Fuse: Shield Wisp"
+      }
+    }
+  ],
+  "atlas_icons": [
+    {
+      "id": "TrainersFuseIcon",
+      "path": "textures/icons/Element_Damage_Light.png"
+    }
+  ],
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "traits": [
+    {
+      "id": "TrainersFuseSpearPartnerTrait",
+      "name": "@CardTraitTrainersFuse",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersFuseShieldPartnerTrait",
+      "name": "@CardTraitTrainersFuse",
+      "param_int": 2
+    }
+  ],
+  "localization_terms": [
+    {
+      "key": "hextrolls.plugin_Fuse_Spear",
+      "texts": {
+        "english": "Spear Wisp"
+      }
+    },
+    {
+      "key": "hextrolls.plugin_Fuse_Shield",
+      "texts": {
+        "english": "Shield Wisp"
+      }
+    },
+    {
+      "key": "hextrolls.plugin_Fuse_CardText",
+      "texts": {
+        "english": "Fuse: {0}"
+      }
+    },
+    {
+      "key": "hextrolls.plugin_Fuse_TooltipTitle",
+      "texts": {
+        "english": "Fuse"
+      }
+    },
+    {
+      "key": "hextrolls.plugin_Fuse_TooltipText",
+      "texts": {
+        "english": "When played on the same floor as a friendly {0}, remove both units from combat and summon Sentry Wisp with their combined Levels, buffs and upgrades until the end of combat. Both original units are considered dead and cannot be recalled."
+      }
+    }
+  ]
+}

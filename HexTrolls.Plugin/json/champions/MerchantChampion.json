@@ -1,4 +1,4 @@
-﻿{
+{
   "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
   "cards": [
     {
@@ -590,9 +590,9 @@
     {
       "id": "MerchantTrapPool",
       "cards": [
-        "@ConcussiveTrap",
-        "@StunTrapCard",
-        "@AttackTrapCard"
+        "@SetupConcussiveTrapCard",
+        "@SetupBlastTrapCard",
+        "@SetupAmbushTrapCard"
       ]
     },
     {

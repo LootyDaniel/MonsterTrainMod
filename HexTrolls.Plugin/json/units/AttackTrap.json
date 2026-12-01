@@ -13,8 +13,7 @@
       "targets_room": true,
       "targetless": false,
       "card_art": "@AttackTrapCardArt",
-      "pools": [
-      ],
+      "pools": [],
       "effects": [
         "@SpawnAttackTrap"
       ]
@@ -57,7 +56,6 @@
     {
       "id": "AttackTrapMarkTrigger",
       "trigger": "on_attacking",
-
       "effects": [
         "@AttackTrapCheckMarkEffect",
         "@AttackTrapBonusDamageEffect"
@@ -106,22 +104,37 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@AttackTrapSprite1",
+          "sprite": "@TrainersAnim_AttackTrap_F1_Idle1",
           "animations": [
             {
               "animation": "idle",
               "frames": [
-                "@AttackTrapSprite1"
+                "@TrainersAnim_AttackTrap_F1_Idle1",
+                "@TrainersAnim_AttackTrap_F1_Idle2",
+                "@TrainersAnim_AttackTrap_F1_Idle3"
               ],
-              "framerate": 1
+              "framerate": 5,
+              "loop": true
             },
             {
               "animation": "attack",
               "frames": [
-                "@AttackTrapSprite2",
-                "@AttackTrapSprite3"
+                "@TrainersAnim_AttackTrap_F1_Attack1",
+                "@TrainersAnim_AttackTrap_F1_Attack2",
+                "@TrainersAnim_AttackTrap_F1_Attack3"
               ],
-              "framerate": 6
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_AttackTrap_F1_Hurt1",
+                "@TrainersAnim_AttackTrap_F1_Hurt2",
+                "@TrainersAnim_AttackTrap_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
             }
           ],
           "transform": {
@@ -152,6 +165,42 @@
     {
       "id": "AttackTrapSprite3",
       "path": "textures/character_art/AttackTrap3.png"
+    },
+    {
+      "id": "TrainersAnim_AttackTrap_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_AttackTrap_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_AttackTrap_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_AttackTrap_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_AttackTrap_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_AttackTrap_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_AttackTrap_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_AttackTrap_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_AttackTrap_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_AttackTrap_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_AttackTrap_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_AttackTrap_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_AttackTrap_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_AttackTrap_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_AttackTrap_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_AttackTrap_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_AttackTrap_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_AttackTrap_F1_Hurt3.png"
     }
   ]
 }

@@ -1,0 +1,109 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "cards": [
+    {
+      "id": "SetupConcussiveTrapCard",
+      "names": {
+        "english": "Setup Concussive Trap"
+      },
+      "descriptions": {
+        "english": "Summon a Concussive Trap at the front of this floor."
+      },
+      "card_type": "spell",
+      "cost": 0,
+      "rarity": "common",
+      "class": "@BountyClan",
+      "targets_room": true,
+      "targetless": true,
+      "card_art": "@ConcussiveTrapCardArt",
+      "pools": [
+        "MegaPool"
+      ],
+      "effects": [
+        "@SetupConcussiveTrapSpawn",
+        "@QuantityUse1"
+      ],
+      "traits": [
+        "@QuantityTrait1"
+      ]
+    },
+    {
+      "id": "SetupBlastTrapCard",
+      "names": {
+        "english": "Setup Blast Trap"
+      },
+      "descriptions": {
+        "english": "Summon a Blast Trap at the front of this floor."
+      },
+      "card_type": "spell",
+      "cost": 0,
+      "rarity": "common",
+      "class": "@BountyClan",
+      "targets_room": true,
+      "targetless": true,
+      "card_art": "@StunTrapCardArt",
+      "pools": [
+        "MegaPool"
+      ],
+      "effects": [
+        "@SetupBlastTrapSpawn",
+        "@QuantityUse1"
+      ],
+      "traits": [
+        "@QuantityTrait1"
+      ]
+    },
+    {
+      "id": "SetupAmbushTrapCard",
+      "names": {
+        "english": "Setup Ambush Trap"
+      },
+      "descriptions": {
+        "english": "Summon a Ambush Trap at the front of this floor."
+      },
+      "card_type": "spell",
+      "cost": 0,
+      "rarity": "common",
+      "class": "@BountyClan",
+      "targets_room": true,
+      "targetless": true,
+      "card_art": "@AttackTrapCardArt",
+      "pools": [
+        "MegaPool"
+      ],
+      "effects": [
+        "@SetupAmbushTrapSpawn",
+        "@QuantityUse1"
+      ],
+      "traits": [
+        "@QuantityTrait1"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "SetupConcussiveTrapSpawn",
+      "name": "CardEffectSpawnMonster",
+      "target_mode": "room",
+      "target_team": "monsters",
+      "param_character": "@ConcussiveTrapCharacter",
+      "param_bool": true
+    },
+    {
+      "id": "SetupBlastTrapSpawn",
+      "name": "CardEffectSpawnMonster",
+      "target_mode": "room",
+      "target_team": "monsters",
+      "param_character": "@StunTrapCharacter",
+      "param_bool": true
+    },
+    {
+      "id": "SetupAmbushTrapSpawn",
+      "name": "CardEffectSpawnMonster",
+      "target_mode": "room",
+      "target_team": "monsters",
+      "param_character": "@AttackTrapCharacter",
+      "param_bool": true
+    }
+  ]
+}

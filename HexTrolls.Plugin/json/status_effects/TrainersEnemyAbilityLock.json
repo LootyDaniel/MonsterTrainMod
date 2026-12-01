@@ -1,0 +1,19 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "status_effects": [
+    {
+      "id": "enemy_ability_lock",
+      "class_name": "@StatusEffectTrainersEnemyAbilityLockState",
+      "names": { "english": "Enemy Ability Guard" },
+      "hidden": true,
+      "show_stack_count": false,
+      "display_category": "persistent",
+      "trigger_stage": "none",
+      "is_stackable": false,
+      "is_propagatable": false,
+      "remove_when_triggered": false,
+      "remove_at_end_of_turn": false,
+      "remove_stack_at_end_of_turn": false
+    }
+  ]
+}

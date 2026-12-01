@@ -1,0 +1,56 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "cards": [
+    {
+      "id": "CascadeSlamCard",
+      "names": {
+        "english": "Cascade Slam"
+      },
+      "descriptions": {
+        "english": "Deal [effect0.power] damage."
+      },
+      "cost": 1,
+      "card_type": "spell",
+      "rarity": "uncommon",
+      "class": "@BountyClan",
+      "targets_room": true,
+      "targetless": false,
+      "card_art": "@CascadeSlamCardArt",
+      "pools": [
+        "MegaPool"
+      ],
+      "effects": [
+        "@CascadeSlamDamage"
+      ],
+      "traits": [
+        "@TrainersCascadeTrait"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "CascadeSlamDamage",
+      "name": "CardEffectDamage",
+      "target_mode": "drop_target_character",
+      "target_team": "heroes",
+      "param_int": 20
+    }
+  ],
+  "game_objects": [
+    {
+      "id": "CascadeSlamCardArt",
+      "type": "card_art",
+      "extensions": {
+        "card_art": {
+          "sprite": "@CascadeSlamSprite"
+        }
+      }
+    }
+  ],
+  "sprites": [
+    {
+      "id": "CascadeSlamSprite",
+      "path": "textures/card_art/OrcSmashTrapCard.png"
+    }
+  ]
+}

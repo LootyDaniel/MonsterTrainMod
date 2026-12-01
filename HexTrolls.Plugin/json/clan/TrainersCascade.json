@@ -1,0 +1,23 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "traits": [
+    {
+      "id": "TrainersCascadeTrait",
+      "name": "@CardTraitTrainersCascade"
+    }
+  ],
+  "localization_terms": [
+    {
+      "key": "hextrolls.plugin_Cascade_CardText",
+      "texts": { "english": "Cascade" }
+    },
+    {
+      "key": "hextrolls.plugin_Cascade_TooltipTitle",
+      "texts": { "english": "Cascade" }
+    },
+    {
+      "key": "hextrolls.plugin_Cascade_TooltipText",
+      "texts": { "english": "Deal 50% damage to adjacent enemies, then repeat outward in both directions, halving damage with each enemy." }
+    }
+  ]
+}

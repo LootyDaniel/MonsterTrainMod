@@ -180,7 +180,7 @@
       "runtime_binding": "native_activated_ability"
     },
     {
-      "line": "Dinosnap",
+      "line": "Snapdino",
       "stage": 1,
       "attack": 2,
       "health": 4,
@@ -192,11 +192,11 @@
       "rule_events": [
         {
           "trigger": "on_attacked",
-          "description": "Snap: When attacked, if the attacker’s Max Health is strictly less than Dinosnap’s CURRENT Health, kill it, consume Snap 1, and heal by the killed enemy’s Max Health. Consume only when successful.",
+          "description": "Snap: When attacked, if the attacker’s Max Health is strictly less than Snapdino’s CURRENT Health, kill it, consume Snap 1, and heal by the killed enemy’s Max Health. Consume only when successful.",
           "stacks": 5
         }
       ],
-      "description": "Start with Snap 5. Snap: When attacked, if the attacker’s Max Health is strictly less than Dinosnap’s CURRENT Health, kill it, consume Snap 1, and heal by the killed enemy’s Max Health. Consume only when successful.",
+      "description": "Start with Snap 5. Snap: When attacked, if the attacker’s Max Health is strictly less than Snapdino’s CURRENT Health, kill it, consume Snap 1, and heal by the killed enemy’s Max Health. Consume only when successful.",
       "runtime_binding": "description_and_rules_only"
     },
     {

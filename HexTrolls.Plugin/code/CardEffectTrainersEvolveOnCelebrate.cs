@@ -9,8 +9,8 @@ using TrainworksReloaded.Core.Interfaces;
 namespace HexTrolls.Plugin.code
 {
     /// <summary>
-    /// Celebrate: when a surviving Trainer's Assistant has Level >= Evolve,
-    /// replace the exact card that spawned it with Veteran Assistant.
+    /// Celebrate: when a surviving PocketMon reaches its configured Evolve level,
+    /// replace its identified permanent deck card with the next registered form.
     /// Copies permanent card upgrades from the saved deck card.
     /// This changes the run deck at the end of the fight, not the in-battle unit.
     /// </summary>
@@ -18,8 +18,6 @@ namespace HexTrolls.Plugin.code
     {
         private const string LevelId = "hextrolls.plugin_level";
         private const string EvolveId = "hextrolls.plugin_evolve";
-        private const string SourceCardName = "TrainersStarterCard";
-        private const string TargetCardName = "TrainersVeteranAssistantCard";
 
         public override PropDescriptions CreateEditorInspectorDescriptions()
         {
@@ -30,7 +28,8 @@ namespace HexTrolls.Plugin.code
             ICoreGameManagers managers)
         {
             CharacterState unit = parameters != null ? parameters.selfTarget : null;
-            return unit != null && managers != null &&
+            return unit != null && unit.IsAlive && !unit.IsDestroyed &&
+                unit.GetTeamType() == Team.Type.Monsters && managers != null &&
                 managers.GetSaveManager() != null &&
                 !managers.GetSaveManager().PreviewMode;
         }
@@ -39,7 +38,7 @@ namespace HexTrolls.Plugin.code
             ICoreGameManagers managers, ISystemManagers systems)
         {
             CharacterState unit = parameters != null ? parameters.selfTarget : null;
-            if (unit == null)
+            if (!TestEffect(effect, parameters, managers))
                 yield break;
 
             var save = managers != null ? managers.GetSaveManager() : null;
@@ -47,69 +46,35 @@ namespace HexTrolls.Plugin.code
             if (save == null || save.PreviewMode || gameData == null)
                 yield break;
 
-            // The destination is registered by TrainersClan.json. Resolve by
-            // its Trainworks asset name, with a short-name fallback.
-            CardData evolvedData = FindRegisteredCard(gameData, TargetCardName);
-            CardData sourceData = FindRegisteredCard(gameData, SourceCardName);
-            if (evolvedData == null || sourceData == null)
-            {
-                Warn("Destination or source card wasn't registered. Verify TrainersClan.json is loaded.");
+            CardState oldCard = CardEffectTrainersGainExp.FindSavedSourceCard(unit, save);
+            if (oldCard == null) yield break;
+            var spawner = unit.GetSpawnerCard();
+            if (spawner == null || !String.Equals(oldCard.GetCardDataID(), spawner.GetCardDataID(), StringComparison.Ordinal))
                 yield break;
-            }
-
-            CardState spawner = unit.GetSpawnerCard();
-            if (spawner == null)
+            // Match actual registered runtime IDs, not numbered display names.
+            TrainersPocketMonCatalog.Form form = null;
+            foreach (var candidate in TrainersPocketMonCatalog.AllForms)
             {
-                Warn("The unit has no spawner card. Not replacing a random deck copy.");
-                yield break;
-            }
-            if (!string.Equals(spawner.GetCardDataID(), sourceData.GetID(), StringComparison.Ordinal))
-            {
-                Warn("The triggering unit wasn't summoned from the expected source card.");
-                yield break;
-            }
-
-            var deck = save.GetDeckState();
-            if (deck == null)
-                yield break;
-
-            // Match exact identity first. When the game uses a separate combat
-            // CardState, only accept a type-based fallback if ONE copy exists.
-            CardState oldCard = deck.FirstOrDefault(c => c != null &&
-                (object.ReferenceEquals(c, spawner) || object.Equals(c.GetID(), spawner.GetID())));
-            if (oldCard == null)
-            {
-                var matches = deck.Where(c => c != null &&
-                    string.Equals(c.GetCardDataID(), sourceData.GetID(), StringComparison.Ordinal)).ToList();
-                if (matches.Count == 1)
-                    oldCard = matches[0];
-                else
+                if (candidate.EvolveLevel <= 0 || String.IsNullOrEmpty(candidate.NextCardId)) continue;
+                var registered = FindRegisteredCard(gameData, candidate.CardId);
+                if (registered != null && String.Equals(registered.GetID(), oldCard.GetCardDataID(), StringComparison.Ordinal))
                 {
-                    Warn("Couldn't identify one unique saved card copy (matches=" + matches.Count +
-                         "). Evolution skipped to avoid changing another copy.");
-                    yield break;
+                    form = candidate;
+                    break;
                 }
             }
-            if (!string.Equals(oldCard.GetCardDataID(), sourceData.GetID(), StringComparison.Ordinal))
+            if (form == null) yield break; // final forms and Gem-only routes
+            CardData evolvedData = FindRegisteredCard(gameData, form.NextCardId);
+            if (evolvedData == null)
             {
-                Warn("Saved card did not match Trainer's Assistant. Evolution cancelled.");
+                Warn("Evolution destination not registered: " + form.NextCardId);
                 yield break;
             }
-
-            int requirement = unit.GetStatusEffectStacks(EvolveId);
-            if (requirement <= 0)
-            {
-                // Trainer's Assistant is the only supported source in this first
-                // implementation, and its configured Evolve requirement is 16.
-                requirement = 16;
-                Warn("Evolve status was unavailable during Celebrate; using the configured Evolve 16 requirement.");
-            }
-
+            int requirement = form.EvolveLevel;
             int savedLevel;
-            if (!TryReadPermanentLevel(oldCard, out savedLevel))
+            if (!CardEffectTrainersGainExp.TryReadSavedLevel(oldCard, out savedLevel))
             {
-                Warn("Could not read saved Level for " + oldCard.GetID() +
-                     "; evolution cancelled instead of using the stale spawned unit status.");
+                Warn("Could not read saved Level for " + oldCard.GetID() + "; evolution cancelled.");
                 yield break;
             }
             Info("Celebrate: card=" + oldCard.GetID() +
@@ -119,90 +84,64 @@ namespace HexTrolls.Plugin.code
             if (savedLevel < requirement)
                 yield break;
 
-            // A copied upgrade state retains its values (including shop upgrades).
-            // Copy only the saved card's permanent upgrades, not temporary combat buffs.
+            // Copy saved upgrades, including inherited training, EXP bits and shop upgrades.
+            // Defer the roster marker so the HUD never sees two permanent owners during AddCardToDeck.
+            var sourceUpgrades = oldCard.GetCardStateModifiers()?.GetCardUpgrades();
+            if (sourceUpgrades == null) yield break;
             var carriedModifiers = new CardStateModifiers();
-            var sourceModifiers = oldCard.GetCardStateModifiers();
-            if (sourceModifiers != null)
+            var deferredRoster = new List<CardUpgradeState>();
+            var expected = sourceUpgrades.Where(u => u != null).ToList();
+            foreach (var upgrade in expected)
             {
-                var upgrades = sourceModifiers.GetCardUpgrades();
-                if (upgrades != null)
-                {
-                    foreach (CardUpgradeState upgrade in upgrades)
-                        if (upgrade != null)
-                            carriedModifiers.AddUpgrade(upgrade);
-                }
+                string id = upgrade.GetCardUpgradeDataId();
+                if (!String.IsNullOrEmpty(id) && id.StartsWith("HexTrolls.Plugin-Upgrade-TrainersRosterSlot", StringComparison.OrdinalIgnoreCase))
+                    deferredRoster.Add(upgrade);
+                else carriedModifiers.AddUpgrade(upgrade);
             }
-
+            if (deferredRoster.Count > 1) { Warn("Multiple roster markers; evolution cancelled."); yield break; }
+            var deck = save.GetDeckState();
+            if (deck == null || !deck.Any(c => Object.ReferenceEquals(c, oldCard))) yield break;
             CardState newCard = null;
+            bool removedOriginal = false;
             try
             {
-                // Create first, then remove the original. If addition fails,
-                // the existing card remains safely in the deck.
-                newCard = save.AddCardToDeck(
-                    evolvedData, carriedModifiers,
-                    false, 0, false, false, true, false, true);
-                if (newCard == null)
+                newCard = save.AddCardToDeck(evolvedData, carriedModifiers, false, 0, false, false, true, false, true);
+                if (newCard == null || !save.GetDeckState().Any(c => Object.ReferenceEquals(c, newCard)))
+                    throw new InvalidOperationException("Replacement card was not added to the permanent deck.");
+                var newModifiers = newCard.GetCardStateModifiers();
+                var saved = newModifiers?.GetCardUpgrades() as IList<CardUpgradeState>;
+                if (saved == null) throw new InvalidOperationException("Replacement modifiers are unavailable.");
+                // Native additions may append the destination's initial Level 1 marker.
+                var registry = Railend.GetContainer().GetInstance<IRegister<CardUpgradeData>>();
+                if (registry.TryGetValue(MyPluginInfo.PLUGIN_GUID + "-Upgrade-TrainersLevelBaseMarker", out var baseTemplate) && baseTemplate != null)
                 {
-                    Warn("AddCardToDeck returned null, original card preserved.");
+                    var probe = new CardUpgradeState(); probe.Setup(baseTemplate, false, false);
+                    string baseId = probe.GetCardUpgradeDataId();
+                    if (expected.Count(u => u.GetCardUpgradeDataId() == baseId) == 1)
+                    {
+                        while (saved.Count(u => u != null && u.GetCardUpgradeDataId() == baseId) > 1)
+                            saved.RemoveAt(saved.ToList().FindLastIndex(u => u != null && u.GetCardUpgradeDataId() == baseId));
+                    }
                 }
-                else
-                {
-                    save.RemoveCardFromDeck(oldCard);
-                    newCard.UpdateCardBodyText();
-                    global::HexTrolls.Plugin.Plugin.Logger.LogInfo(
-                        "[TrainersEvolve] Trainer's Assistant evolved to Veteran Assistant on Celebrate, " +
-                        "with its saved card upgrades carried over.");
-                }
+                foreach (var group in expected.Where(u => !deferredRoster.Contains(u)).GroupBy(u => u.GetCardUpgradeDataId()))
+                    if (saved.Count(u => u != null && u.GetCardUpgradeDataId() == group.Key) < group.Count())
+                        throw new InvalidOperationException("Replacement lost a saved upgrade: " + group.Key);
+                if (!CardEffectTrainersGainExp.TryReadSavedLevel(newCard, out int copiedLevel) || copiedLevel != savedLevel)
+                    throw new InvalidOperationException("Replacement Level differs from original.");
+                save.RemoveCardFromDeck(oldCard);
+                removedOriginal = !save.GetDeckState().Any(c => Object.ReferenceEquals(c, oldCard));
+                if (!removedOriginal) throw new InvalidOperationException("Original card could not be removed.");
+                foreach (var upgrade in deferredRoster) newModifiers.AddUpgrade(upgrade);
+                newCard.UpdateCardBodyText();
+                Info(form.CardId + " -> " + form.NextCardId + " on Celebrate; saved Level " + savedLevel + ".");
             }
             catch (Exception ex)
             {
+                // Before removal, discard only the speculative card. Never remove the sole remaining card.
+                if (!removedOriginal && newCard != null && save.GetDeckState().Any(c => Object.ReferenceEquals(c, oldCard)))
+                    try { save.RemoveCardFromDeck(newCard); } catch (Exception rollback) { Warn("Rollback: " + rollback); }
                 Warn("Evolution failed: " + ex);
-                // Do not attempt a rollback via the game API here; log the failure.
             }
-        }
-
-        // Same progression definition as CardEffectTrainersGainExp:
-        // Level = 1 + count of persistent stat bonus upgrades. The base marker
-        // contributes Level 1 to the CARD DISPLAY, not another level-up.
-        private static bool TryReadPermanentLevel(CardState card, out int level)
-        {
-            level = 1;
-            if (card == null || card.GetCardStateModifiers() == null)
-                return false;
-            var upgrades = card.GetCardStateModifiers().GetCardUpgrades();
-            if (upgrades == null)
-                return false;
-
-            var registry = Railend.GetContainer().GetInstance<IRegister<CardUpgradeData>>();
-            if (registry == null)
-                return false;
-
-            var levelIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-            string[] names = {
-                "TrainersStarterLevelStatBonus",
-                "TrainersBannerLevelStatBonus",
-                "TrainersVeteranLevelStatBonus"
-            };
-            foreach (string name in names)
-            {
-                CardUpgradeData definition;
-                if (!registry.TryGetValue(MyPluginInfo.PLUGIN_GUID + "-Upgrade-" + name,
-                    out definition) || definition == null)
-                    return false;
-                var probe = new CardUpgradeState();
-                probe.Setup(definition, false, false);
-                string id = probe.GetCardUpgradeDataId();
-                if (string.IsNullOrEmpty(id))
-                    return false;
-                levelIds.Add(id);
-            }
-            foreach (CardUpgradeState saved in upgrades)
-            {
-                if (saved != null && levelIds.Contains(saved.GetCardUpgradeDataId()))
-                    level++;
-            }
-            return true;
         }
 
         private static CardData FindRegisteredCard(AllGameData data, string shortName)

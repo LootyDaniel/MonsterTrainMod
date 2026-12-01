@@ -33,13 +33,13 @@
   "sprites": [
     {
       "id": "TrainersEXPStatusIcon",
-      "path": "textures/icons/OrcCustomMechanic.png"
+      "path": "textures/icons/TrainersEXPProgressIcon.png"
     }
   ],
   "atlas_icons": [
     {
       "id": "TrainersEXPStatusIcon",
-      "path": "textures/icons/OrcCustomMechanic.png"
+      "path": "textures/icons/TrainersEXPProgressIcon.png"
     }
   ]
 }

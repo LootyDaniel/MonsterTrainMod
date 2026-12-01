@@ -8,7 +8,7 @@
         "english": "Trainer's Roster Protocol"
       },
       "descriptions": {
-        "english": "At the start of each battle, silently Consume unassigned unit cards before Deployment. This does not trigger Consume effects."
+        "english": "At the start of each battle, silently Consume unassigned unit cards before Deployment. This does not trigger Consume effects. Replace Unit Banner nodes with Trainer Centers, which grant all units in your deck 50 EXP times the current Ring. Replace Shield Stewards with Level 4 Shield Wisps and Spear Stewards with Level 4 Spear Wisps. Replace Bloated Whelps, Erratic Assistants, Queen\u2019s Implings and Dregs with Gassy Whelps, Blade Spiders, Favored Implings and Wax, respectively."
       },
       "lore_style": "herzal",
       "relic_effects": [],

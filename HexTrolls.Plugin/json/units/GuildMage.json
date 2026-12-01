@@ -30,7 +30,9 @@
       "targetless": true,
       "targets_room": false,
       "card_type": "spell",
-      "effects": [ "@BlastAbility" ]
+      "effects": [
+        "@BlastAbility"
+      ]
     }
   ],
   "characters": [
@@ -48,7 +50,9 @@
         "@Orc",
         "SubtypesData_BannerUnit"
       ],
-      "triggers": [ "@MageOnMarked" ]
+      "triggers": [
+        "@MageOnMarked"
+      ]
     }
   ],
   "character_triggers": [
@@ -93,17 +97,6 @@
       "name": "@RefreshStatsUI",
       "target_mode": "self"
     }
-    //{
-    //  "id": "GuildMageAddMark",
-    //  "name": "CardEffectAddStatusEffect",
-    //  "target_mode": "last_attacked_character",
-    //  "param_status_effects": [
-    //    {
-    //      "status": "@mark",
-    //      "count": 1
-    //    }
-    //  ]
-    //}
   ],
   "game_objects": [
     {
@@ -120,7 +113,51 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@GuildMageCharacterSprite"
+          "sprite": "@TrainersAnim_GuildMage_F1_Idle1",
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_GuildMage_F1_Idle1",
+                "@TrainersAnim_GuildMage_F1_Idle2",
+                "@TrainersAnim_GuildMage_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_GuildMage_F1_Attack1",
+                "@TrainersAnim_GuildMage_F1_Attack2",
+                "@TrainersAnim_GuildMage_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_GuildMage_F1_Hurt1",
+                "@TrainersAnim_GuildMage_F1_Hurt2",
+                "@TrainersAnim_GuildMage_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ],
+          "transform": {
+            "position": {
+              "x": 0,
+              "y": 0.75,
+              "z": 0
+            },
+            "scale": {
+              "x": 3,
+              "y": 3,
+              "z": 1
+            }
+          }
         }
       }
     }
@@ -133,6 +170,42 @@
     {
       "id": "GuildMageCharacterSprite",
       "path": "textures/character_art/OrcBattleMage.png"
+    },
+    {
+      "id": "TrainersAnim_GuildMage_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_GuildMage_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_GuildMage_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_GuildMage_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_GuildMage_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_GuildMage_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_GuildMage_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_GuildMage_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_GuildMage_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_GuildMage_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_GuildMage_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_GuildMage_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_GuildMage_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_GuildMage_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_GuildMage_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_GuildMage_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_GuildMage_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_GuildMage_F1_Hurt3.png"
     }
   ]
 }

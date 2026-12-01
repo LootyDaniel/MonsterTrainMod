@@ -4,7 +4,7 @@
     {
       "id": "TrainersBlueChampionCard",
       "names": {
-        "english": "Blue"
+        "english": "Red"
       },
       "card_art": "@TrainersBlueCardArt",
       "cost": 0,
@@ -22,7 +22,7 @@
     {
       "id": "TrainersBlueChampionCharacter",
       "names": {
-        "english": "Blue"
+        "english": "Red"
       },
       "character_art": "@TrainersBlueCharacterArt",
       "size": 2,
@@ -92,7 +92,7 @@
     {
       "id": "TrainersBlueManshrimpPathI",
       "titles": {
-        "english": "Manshrimp Trainer I"
+        "english": "Traininshrimp Trainer I"
       },
       "bonus_damage": 8,
       "bonus_hp": 20
@@ -111,7 +111,7 @@
     {
       "id": "TrainersBlueManshrimpPathIII",
       "titles": {
-        "english": "Manshrimp Trainer III"
+        "english": "Traininshrimp Trainer III"
       },
       "bonus_damage": 40,
       "bonus_hp": 80
@@ -141,6 +141,54 @@
     {
       "id": "TrainersBlueChampionLockedIcon",
       "path": "textures/character_art/BlueChampion.png"
+    },
+    {
+      "id": "TrainersAnim_BlueChampion_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_BlueChampion_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_BlueChampion_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_BlueChampion_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_BlueChampion_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_BlueChampion_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_BlueChampion_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_BlueChampion_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_BlueChampion_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_BlueChampion_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_BlueChampion_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_BlueChampion_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_BlueChampion_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_BlueChampion_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_BlueChampion_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_BlueChampion_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_BlueChampion_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_BlueChampion_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersBlueTownBackground",
+      "path": "textures/card_art/TrainersChampionTownBackground_468.png"
+    },
+    {
+      "id": "TrainersBlueCardForeground",
+      "path": "textures/card_art/TrainersBlueChampionForeground_468.png"
+    },
+    {
+      "id": "TrainersCardBackgroundDim25_4",
+      "path": "textures/card_art/TrainersCardBackgroundDim25.png"
     }
   ],
   "game_objects": [
@@ -149,7 +197,27 @@
       "type": "card_art",
       "extensions": {
         "card_art": {
-          "sprite": "@TrainersBlueCharacterSprite"
+          "shader": "Shiny Shoe/CardEffects Non-Additive",
+          "base_layer": {
+            "type": "texture",
+            "texture": "@TrainersBlueTownBackground",
+            "additive": false,
+            "stretch": true
+          },
+          "layers": [
+            {
+              "type": "texture",
+              "texture": "@TrainersCardBackgroundDim25_4",
+              "additive": false,
+              "stretch": true
+            },
+            {
+              "type": "texture",
+              "texture": "@TrainersBlueCardForeground",
+              "additive": false,
+              "stretch": true
+            }
+          ]
         }
       }
     },
@@ -158,7 +226,7 @@
       "type": "character_art",
       "extensions": {
         "character_art": {
-          "sprite": "@TrainersBlueCharacterSprite",
+          "sprite": "@TrainersAnim_BlueChampion_F1_Idle1",
           "transform": {
             "position": {
               "x": 0,
@@ -170,7 +238,39 @@
               "y": 4,
               "z": 1
             }
-          }
+          },
+          "animations": [
+            {
+              "animation": "idle",
+              "frames": [
+                "@TrainersAnim_BlueChampion_F1_Idle1",
+                "@TrainersAnim_BlueChampion_F1_Idle2",
+                "@TrainersAnim_BlueChampion_F1_Idle3"
+              ],
+              "framerate": 5,
+              "loop": true
+            },
+            {
+              "animation": "attack",
+              "frames": [
+                "@TrainersAnim_BlueChampion_F1_Attack1",
+                "@TrainersAnim_BlueChampion_F1_Attack2",
+                "@TrainersAnim_BlueChampion_F1_Attack3"
+              ],
+              "framerate": 10,
+              "loop": false
+            },
+            {
+              "animation": "hit_react",
+              "frames": [
+                "@TrainersAnim_BlueChampion_F1_Hurt1",
+                "@TrainersAnim_BlueChampion_F1_Hurt2",
+                "@TrainersAnim_BlueChampion_F1_Hurt3"
+              ],
+              "framerate": 8,
+              "loop": false
+            }
+          ]
         }
       }
     },
