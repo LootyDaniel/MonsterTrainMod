@@ -1,0 +1,269 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "vfxs": [
+    {
+      "id": "TrainersVfxR08_V108",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/CharacterFX/Attacks/EtherealSeelie/FX_EtherealSeelieImpact.prefab",
+        "asset_guid": "b856194664a6e4b4da8f1c47c5a0e765"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V209",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/CharacterFX/Attacks/Molluscmage/FX_MolluscmageProjectile.prefab",
+        "asset_guid": "ccd93bd1e0690514999880e91963cb27"
+      },
+      "spawn_location": "character_side_fwd_center"
+    },
+    {
+      "id": "TrainersVfxR08_V133",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/CharacterFX/Attacks/GenericHit/FX_GenericHitSlash.prefab",
+        "asset_guid": "a0877608eb13bf349bedbdcbae194318"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V131",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/CharacterFX/Attacks/GenericHit/FX_GenericHitBlunt.prefab",
+        "asset_guid": "b406ebbc34725774bad8985dfc3a77a3"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V121",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/DamageFX/FireDamage/FX_FlameImpact_PS.prefab",
+        "asset_guid": "3264e2908c5ba3549a14df8cb8e8e37d"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V177",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/CharacterFX/Attacks/LadyGilda/FX_LadyGildaProjectile.prefab",
+        "asset_guid": "15e4d75e87aaaad498ab94cfe7fc4b5f"
+      },
+      "spawn_location": "character_side_fwd_center"
+    },
+    {
+      "id": "TrainersVfxR08_V090",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/CharacterFX/Attacks/EchoWright/FX_Echowright.prefab",
+        "asset_guid": "30f02ab605907904b8cfeb9db4647d5d"
+      },
+      "spawn_location": "character_side_fwd_center"
+    },
+    {
+      "id": "TrainersVfxR08_V019",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/CharacterFX/Attacks/Astrologer/FX_AstrologerAttackImpact.prefab",
+        "asset_guid": "e403cf7dbfbb9df498327589983ce551"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V005",
+      "vfx_left": {
+        "asset_name": "Assets/FX/FX_AcksoLotalProjectile_PS.prefab",
+        "asset_guid": "60dda73e84b6b544abaf635176d6799c"
+      },
+      "spawn_location": "character_side_fwd_center"
+    },
+    {
+      "id": "TrainersVfxR08_V066",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/StatusFX/Decay/FX_DecayProc.prefab",
+        "asset_guid": "ee20c38e12da5444fb6bb40f2677cc8e"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V309",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/CharacterFX/Attacks/SporeLauncher/FX_SporeLauncherAttack.prefab",
+        "asset_guid": "4a35a925354baff4b8e35792f9b2a15d"
+      },
+      "spawn_location": "character_side_fwd_center"
+    },
+    {
+      "id": "TrainersVfxR08_V340",
+      "vfx_left": {
+        "asset_name": "Assets/FX/FX_VineDamage_PS.prefab",
+        "asset_guid": "aef8b97a4697ca444af7fd6e028dbe41"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V092",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/CharacterFX/Attacks/EelGorgon/FX_EelGorgonProjectile.prefab",
+        "asset_guid": "7e2ae008ae00a6c4c9a005fbee18d3f8"
+      },
+      "spawn_location": "character_side_fwd_center"
+    },
+    {
+      "id": "TrainersVfxR08_V018",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/CharacterFX/Attacks/Astrologer/FX_AstrologerAttack.prefab",
+        "asset_guid": "3ff51f50bdf4381488d19d48af5ecedc"
+      },
+      "spawn_location": "character_side_fwd_center"
+    },
+    {
+      "id": "TrainersVfxR08_V134",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/CharacterFX/Attacks/GenericHit/FX_GenericHitSlashHorizontal.prefab",
+        "asset_guid": "d465da54296b79d4299ab63c1d6eadba"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V307",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/CharacterFX/Attacks/SpikedriverFactory/FX_SpikedriverFactoryProjectile.prefab",
+        "asset_guid": "82ea9898e9bae364a9d1e0f0f7633c7d"
+      },
+      "spawn_location": "character_side_fwd_center"
+    },
+    {
+      "id": "TrainersVfxR08_V099",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/Spells/LazarusLeague/Infusion/FX_EnfeeblingInfusion.prefab",
+        "asset_guid": "655e4fdfd29930f488943bbb56be7422"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V310",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/Spells/LunaCoven/Starstruck/FX_StarStruck.prefab",
+        "asset_guid": "2903b2c84bbd0104399421ccb1457ba8"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V141",
+      "vfx_left": {
+        "asset_name": "Assets/FX/FX_GrabVine_PS.prefab",
+        "asset_guid": "9ba9c0127896b31429a9faa5c2ea2226"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V122",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/Abilities/Flight/FX_Flight.prefab",
+        "asset_guid": "ad2e43302906f5e4b9dca11c8ae1e68e"
+      },
+      "spawn_location": "character_bottom"
+    },
+    {
+      "id": "TrainersVfxR08_V118",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/Abilities/FireBreathing/FX_FirebreathingDamage.prefab",
+        "asset_guid": "93b2cce9098a9cf41a78e1a32a659ebb"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V165",
+      "vfx_left": {
+        "asset_name": "Assets/FX/FX_IceDamage_PS.prefab",
+        "asset_guid": "f4a94428add36c74d895b56763e07ce1"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V119",
+      "vfx_left": {
+        "asset_name": "Assets/FX/FX_FireSpellImpact_PS.prefab",
+        "asset_guid": "8cf67fd667051b649b76811fe44a4577"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V127",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/Equipment/FortifiedPauldrons/FX_FortifiedPauldrons.prefab",
+        "asset_guid": "1644f171d9ed985459778bcac233e2e9"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V095",
+      "vfx_left": {
+        "asset_name": "Assets/FX/FX_EncaseVines_PS.prefab",
+        "asset_guid": "5c17914b9ad92cf4f88666384ae72cb4"
+      },
+      "spawn_location": "character_bottom"
+    },
+    {
+      "id": "TrainersVfxR08_V302",
+      "vfx_left": {
+        "asset_name": "Assets/FX/FX_SmallImpact_PS.prefab",
+        "asset_guid": "83810142b01f4fc40af3a3f4030a2c35"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V008",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/Spells/Wurmkin/AmbientCharge/FX_AmbientCharge.prefab",
+        "asset_guid": "8d678cbe8d45edb4989f5817d2adb51e"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V149",
+      "vfx_left": {
+        "asset_name": "Assets/FX/FX_HealImpactNormal_PS.prefab",
+        "asset_guid": "a1b4834936900f44c97dcde93697e47b"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V082",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/Spells/LunaCoven/Duality/FX_Duality.prefab",
+        "asset_guid": "cc6e5f958800f7b4a8ad0be27f70c327"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V203",
+      "vfx_left": {
+        "asset_name": "Assets/FX/FX_MetalStoneImpact_PS.prefab",
+        "asset_guid": "a73a73d5c9eeb1e4ea72b5831b39bf0b"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V049",
+      "vfx_left": {
+        "asset_name": "Assets/FX/FX_Cleanse_PS.prefab",
+        "asset_guid": "fa43d9994ecafc64a938d8d0656c50e2"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR08_V144",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/Abilities/Grim Flight/FX_GrimFlight.prefab",
+        "asset_guid": "cf8c0337c6cb4a742820f10332766362"
+      },
+      "spawn_location": "character_bottom"
+    },
+    {
+      "id": "TrainersVfxR08_V027",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/Abilities/BloatedWhelp/FX_BloatedWhelpAbility.prefab",
+        "asset_guid": "bc07db97f715e9f4a8c151cc2c8c8293"
+      },
+      "spawn_location": "character_center"
+    }
+  ]
+}

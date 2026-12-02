@@ -1,0 +1,7 @@
+# R10 — Shadow Ball rendering and organic SFX
+
+- 12 Vampirant/Umbrabeak records retain stationary ranged attacks. Custom ball rendered using a noninteractive screen-space overlay. Native direct-hit hook now accepts localized numbered creature names; a native on_attacking trigger targeting the last attacked character is a fallback. Paired route deduplication avoids most double-play. Native Ethereal Seelie impact explicitly assigned to avoid unassigned impact default; no borrowed projectile. Native fallback slash may still occur depending on engine internals.
+- R10 logs first playback route and setup errors. If no direct route is invoked, the strike trigger may occur after the native hit. Test on both friendly and wild variants, lethal hits and multistrike. No Unity compiler or runtime here.
+- Replaced Shield/Spear/Sentry summon, capsule and six gas dragon clips. Airy layered formants and broadband waves, Sentry mixes the two new Wisp cues plus a low choir; capsule uses air movement and mechanical transients; gas clips use irregular pressure/valve pulses and filtered noise. Original three approved Umbrabeak WAVs copied byte-for-byte. No bitcrushing, square-wave chiptune or stepped pitch sequences.
+- Existing sounds/visuals triggers, Wisp fusion and capture VFX, gameplay and sprite art are preserved except for new Shadow Ball visual trigger and explicit impact.
+- Build and in-game playback not verified. Audio is original procedural sound design, not recorded Foley.

@@ -888,6 +888,7 @@
       "targetless": false,
       "effects": [
         "@TrainersPocketMonDragonMothForm1StringShotSelect",
+        "@TrainersPocketMonDragonMothForm1StringShotAbilityR12Visual",
         "@TrainersPocketMonDragonMothForm1StringShotApply"
       ]
     },
@@ -908,6 +909,7 @@
       "targetless": false,
       "effects": [
         "@TrainersPocketMonDragonMothForm2StringShotSelect",
+        "@TrainersPocketMonDragonMothForm2StringShotAbilityR12Visual",
         "@TrainersPocketMonDragonMothForm2StringShotApply"
       ]
     },
@@ -987,6 +989,7 @@
       "targetless": false,
       "targets_room": true,
       "effects": [
+        "@TrainersPocketMonCuttlfishForm2MuteAbilityR12Visual",
         "@TrainersPocketMonCuttlfishForm2MuteEffect"
       ]
     },
@@ -1006,6 +1009,7 @@
       "targetless": false,
       "targets_room": true,
       "effects": [
+        "@TrainersPocketMonCuttlfishForm3MuteAbilityR12Visual",
         "@TrainersPocketMonCuttlfishForm3MuteEffect"
       ]
     },
@@ -1347,7 +1351,10 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V108",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V209"
     },
     {
       "id": "TrainersPocketMonCuttlfishForm2Character",
@@ -1386,7 +1393,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonCuttlfishForm2MuteAbility"
+      "ability": "@TrainersPocketMonCuttlfishForm2MuteAbility",
+      "impact_vfx": "@TrainersVfxR08_V108",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V209"
     },
     {
       "id": "TrainersPocketMonCuttlfishForm3Character",
@@ -1421,7 +1431,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonCuttlfishForm3MuteAbility"
+      "ability": "@TrainersPocketMonCuttlfishForm3MuteAbility",
+      "impact_vfx": "@TrainersVfxR08_V108",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V209"
     },
     {
       "id": "TrainersPocketMonHyenaForm1Character",
@@ -1452,6 +1465,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonHyenaForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonHyenaForm1ReconcileSpawn",
         "@TrainersPocketMonHyenaForm1EarnEXP",
         "@TrainersPocketMonHyenaForm1ReconcileCelebrate",
@@ -1460,7 +1474,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonHyenaForm2Character",
@@ -1487,6 +1503,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonHyenaForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonHyenaForm2ReconcileSpawn",
         "@TrainersPocketMonHyenaForm2EarnEXP",
         "@TrainersPocketMonHyenaForm2ReconcileCelebrate",
@@ -1495,7 +1512,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonHyenaForm2BurstAbility"
+      "ability": "@TrainersPocketMonHyenaForm2BurstAbility",
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonBloodWormForm1Character",
@@ -1522,6 +1541,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonBloodWormForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonBloodWormForm1ReconcileSpawn",
         "@TrainersPocketMonBloodWormForm1EarnEXP",
         "@TrainersPocketMonBloodWormForm1ReconcileCelebrate",
@@ -1530,7 +1550,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonBloodWormForm1HookPullAbility"
+      "ability": "@TrainersPocketMonBloodWormForm1HookPullAbility",
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonBloodWormForm2Character",
@@ -1553,6 +1575,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonBloodWormForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonBloodWormForm2ReconcileSpawn",
         "@TrainersPocketMonBloodWormForm2EarnEXP",
         "@TrainersPocketMonBloodWormForm2ReconcileCelebrate"
@@ -1560,7 +1583,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonBloodWormForm2HookPullAbility"
+      "ability": "@TrainersPocketMonBloodWormForm2HookPullAbility",
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonSnapsaurusForm1Character",
@@ -1591,6 +1616,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonSnapsaurusForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonSnapsaurusForm1ReconcileSpawn",
         "@TrainersPocketMonSnapsaurusForm1EarnEXP",
         "@TrainersPocketMonSnapsaurusForm1ReconcileCelebrate",
@@ -1598,7 +1624,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonSnapsaurusForm2Character",
@@ -1629,6 +1657,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonSnapsaurusForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonSnapsaurusForm2ReconcileSpawn",
         "@TrainersPocketMonSnapsaurusForm2EarnEXP",
         "@TrainersPocketMonSnapsaurusForm2ReconcileCelebrate",
@@ -1637,7 +1666,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonSnapsaurusForm2SnapAbility"
+      "ability": "@TrainersPocketMonSnapsaurusForm2SnapAbility",
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonSnapsaurusForm3Character",
@@ -1664,6 +1695,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonSnapsaurusForm3CharacterR12MeleeSfx",
         "@TrainersPocketMonSnapsaurusForm3ReconcileSpawn",
         "@TrainersPocketMonSnapsaurusForm3EarnEXP",
         "@TrainersPocketMonSnapsaurusForm3ReconcileCelebrate"
@@ -1671,7 +1703,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonSnapsaurusForm3SnapAbility"
+      "ability": "@TrainersPocketMonSnapsaurusForm3SnapAbility",
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonTeslasaurusForm1Character",
@@ -1698,6 +1732,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonTeslasaurusForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonTeslasaurusForm1ReconcileSpawn",
         "@TrainersPocketMonTeslasaurusForm1EarnEXP",
         "@TrainersPocketMonTeslasaurusForm1ReconcileCelebrate",
@@ -1706,7 +1741,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonTeslasaurusForm2Character",
@@ -1733,6 +1770,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonTeslasaurusForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonTeslasaurusForm2ReconcileSpawn",
         "@TrainersPocketMonTeslasaurusForm2EarnEXP",
         "@TrainersPocketMonTeslasaurusForm2ReconcileCelebrate",
@@ -1741,7 +1779,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonTeslasaurusForm3Character",
@@ -1764,6 +1804,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonTeslasaurusForm3CharacterR12MeleeSfx",
         "@TrainersPocketMonTeslasaurusForm3ReconcileSpawn",
         "@TrainersPocketMonTeslasaurusForm3EarnEXP",
         "@TrainersPocketMonTeslasaurusForm3ReconcileCelebrate",
@@ -1771,7 +1812,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonGarhoundForm1Character",
@@ -1810,7 +1853,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonGarhoundForm1FlightAbility"
+      "ability": "@TrainersPocketMonGarhoundForm1FlightAbility",
+      "impact_vfx": "@TrainersVfxR08_V121",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V177"
     },
     {
       "id": "TrainersPocketMonGarhoundForm2Character",
@@ -1849,7 +1895,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonGarhoundForm2FlightAbility"
+      "ability": "@TrainersPocketMonGarhoundForm2FlightAbility",
+      "impact_vfx": "@TrainersVfxR08_V121",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V177"
     },
     {
       "id": "TrainersPocketMonGarhoundForm3Character",
@@ -1883,7 +1932,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonGarhoundForm3FlightAbility"
+      "ability": "@TrainersPocketMonGarhoundForm3FlightAbility",
+      "impact_vfx": "@TrainersVfxR08_V121",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V177"
     },
     {
       "id": "TrainersPocketMonFirearyForm1Character",
@@ -1906,6 +1958,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonFirearyForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonFirearyForm1ReconcileSpawn",
         "@TrainersPocketMonFirearyForm1EarnEXP",
         "@TrainersPocketMonFirearyForm1ReconcileCelebrate",
@@ -1913,7 +1966,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonFrossetForm1Character",
@@ -1940,6 +1995,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonFrossetForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonFrossetForm1ReconcileSpawn",
         "@TrainersPocketMonFrossetForm1EarnEXP",
         "@TrainersPocketMonFrossetForm1ReconcileCelebrate",
@@ -1948,7 +2004,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonFrossetForm2Character",
@@ -1979,6 +2037,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonFrossetForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonFrossetForm2ReconcileSpawn",
         "@TrainersPocketMonFrossetForm2EarnEXP",
         "@TrainersPocketMonFrossetForm2ReconcileCelebrate",
@@ -1987,7 +2046,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonFrossetForm3Character",
@@ -2018,6 +2079,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonFrossetForm3CharacterR12MeleeSfx",
         "@TrainersPocketMonFrossetForm3ReconcileSpawn",
         "@TrainersPocketMonFrossetForm3EarnEXP",
         "@TrainersPocketMonFrossetForm3ReconcileCelebrate",
@@ -2025,7 +2087,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonUmbrabeakForm1Character",
@@ -2056,6 +2120,8 @@
         }
       ],
       "triggers": [
+        "@TrainersShadowBallR10Strike",
+        "@TrainersPocketMonUmbrabeakForm1CharacterR09SfxSummon",
         "@TrainersPocketMonUmbrabeakForm1ReconcileSpawn",
         "@TrainersPocketMonUmbrabeakForm1EarnEXP",
         "@TrainersPocketMonUmbrabeakForm1ReconcileCelebrate",
@@ -2064,7 +2130,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonUmbrabeakForm1ShadowVeilAbility"
+      "ability": "@TrainersPocketMonUmbrabeakForm1ShadowVeilAbility",
+      "attack_teleports_to_defender": false,
+      "impact_vfx": "@TrainersVfxR08_V108"
     },
     {
       "id": "TrainersPocketMonUmbrabeakForm2Character",
@@ -2095,6 +2163,8 @@
         }
       ],
       "triggers": [
+        "@TrainersShadowBallR10Strike",
+        "@TrainersPocketMonUmbrabeakForm2CharacterR09SfxSummon",
         "@TrainersPocketMonUmbrabeakForm2ReconcileSpawn",
         "@TrainersPocketMonUmbrabeakForm2EarnEXP",
         "@TrainersPocketMonUmbrabeakForm2ReconcileCelebrate",
@@ -2103,7 +2173,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonUmbrabeakForm2ShadowVeilAbility"
+      "ability": "@TrainersPocketMonUmbrabeakForm2ShadowVeilAbility",
+      "attack_teleports_to_defender": false,
+      "impact_vfx": "@TrainersVfxR08_V108"
     },
     {
       "id": "TrainersPocketMonUmbrabeakForm3Character",
@@ -2130,6 +2202,8 @@
         }
       ],
       "triggers": [
+        "@TrainersShadowBallR10Strike",
+        "@TrainersPocketMonUmbrabeakForm3CharacterR09SfxSummon",
         "@TrainersPocketMonUmbrabeakForm3ReconcileSpawn",
         "@TrainersPocketMonUmbrabeakForm3EarnEXP",
         "@TrainersPocketMonUmbrabeakForm3ReconcileCelebrate"
@@ -2137,7 +2211,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonUmbrabeakForm3UmbraVeilAbility"
+      "ability": "@TrainersPocketMonUmbrabeakForm3UmbraVeilAbility",
+      "attack_teleports_to_defender": false,
+      "impact_vfx": "@TrainersVfxR08_V108"
     },
     {
       "id": "TrainersPocketMonMagmothForm1Character",
@@ -2176,7 +2252,10 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V121",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V177"
     },
     {
       "id": "TrainersPocketMonMagmothForm2Character",
@@ -2210,7 +2289,10 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V121",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V177"
     },
     {
       "id": "TrainersPocketMonChilloadForm1Character",
@@ -2250,7 +2332,10 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V019",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V005"
     },
     {
       "id": "TrainersPocketMonDragonMothForm1Character",
@@ -2277,6 +2362,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonDragonMothForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonDragonMothForm1ReconcileSpawn",
         "@TrainersPocketMonDragonMothForm1EarnEXP",
         "@TrainersPocketMonDragonMothForm1ReconcileCelebrate",
@@ -2285,7 +2371,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonDragonMothForm1StringShotAbility"
+      "ability": "@TrainersPocketMonDragonMothForm1StringShotAbility",
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonDragonMothForm2Character",
@@ -2316,6 +2404,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonDragonMothForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonDragonMothForm2ReconcileSpawn",
         "@TrainersPocketMonDragonMothForm2EarnEXP",
         "@TrainersPocketMonDragonMothForm2ReconcileCelebrate",
@@ -2325,7 +2414,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonDragonMothForm2StringShotAbility"
+      "ability": "@TrainersPocketMonDragonMothForm2StringShotAbility",
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonDragonMothForm3Character",
@@ -2356,7 +2447,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonDragonMothForm3DeathDustingAbility"
+      "ability": "@TrainersPocketMonDragonMothForm3DeathDustingAbility",
+      "impact_vfx": "@TrainersVfxR08_V066",
+      "projectile_vfx": "@TrainersVfxR08_V309",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonLeafshrewForm1Character",
@@ -2383,6 +2477,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonLeafshrewForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonLeafshrewForm1ReconcileSpawn",
         "@TrainersPocketMonLeafshrewForm1EarnEXP",
         "@TrainersPocketMonLeafshrewForm1ReconcileCelebrate",
@@ -2391,7 +2486,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonLeafshrewForm1SeedingAbility"
+      "ability": "@TrainersPocketMonLeafshrewForm1SeedingAbility",
+      "impact_vfx": "@TrainersVfxR08_V340",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonLeafshrewForm2Character",
@@ -2414,6 +2511,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonLeafshrewForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonLeafshrewForm2ReconcileSpawn",
         "@TrainersPocketMonLeafshrewForm2EarnEXP",
         "@TrainersPocketMonLeafshrewForm2ReconcileCelebrate"
@@ -2421,7 +2519,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonLeafshrewForm2SeedingAbility"
+      "ability": "@TrainersPocketMonLeafshrewForm2SeedingAbility",
+      "impact_vfx": "@TrainersVfxR08_V340",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonManshrimpForm1Character",
@@ -2452,6 +2552,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonManshrimpForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonManshrimpForm1ReconcileSpawn",
         "@TrainersPocketMonManshrimpForm1EarnEXP",
         "@TrainersPocketMonManshrimpForm1ReconcileCelebrate",
@@ -2459,7 +2560,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonManshrimpForm2Character",
@@ -2490,6 +2593,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonManshrimpForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonManshrimpForm2ReconcileSpawn",
         "@TrainersPocketMonManshrimpForm2EarnEXP",
         "@TrainersPocketMonManshrimpForm2ReconcileCelebrate",
@@ -2498,7 +2602,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonManshrimpForm3Character",
@@ -2525,6 +2631,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonManshrimpForm3CharacterR12MeleeSfx",
         "@TrainersPocketMonManshrimpForm3ReconcileSpawn",
         "@TrainersPocketMonManshrimpForm3EarnEXP",
         "@TrainersPocketMonManshrimpForm3ReconcileCelebrate",
@@ -2533,7 +2640,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonJourmancoilForm1Character",
@@ -2568,7 +2677,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonJourmancoilForm1ElectricCoilAbility"
+      "ability": "@TrainersPocketMonJourmancoilForm1ElectricCoilAbility",
+      "impact_vfx": "@TrainersVfxR08_V019",
+      "projectile_vfx": "@TrainersVfxR08_V092",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonJourmancoilForm2Character",
@@ -2599,7 +2711,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonJourmancoilForm2ElectricCoilAbility"
+      "ability": "@TrainersPocketMonJourmancoilForm2ElectricCoilAbility",
+      "impact_vfx": "@TrainersVfxR08_V019",
+      "projectile_vfx": "@TrainersVfxR08_V092",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonVampirantForm1Character",
@@ -2626,6 +2741,7 @@
         }
       ],
       "triggers": [
+        "@TrainersShadowBallR10Strike",
         "@TrainersPocketMonVampirantForm1ReconcileSpawn",
         "@TrainersPocketMonVampirantForm1EarnEXP",
         "@TrainersPocketMonVampirantForm1ReconcileCelebrate",
@@ -2636,7 +2752,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonVampirantForm1BloodbagAbility"
+      "ability": "@TrainersPocketMonVampirantForm1BloodbagAbility",
+      "attack_teleports_to_defender": false,
+      "impact_vfx": "@TrainersVfxR08_V108"
     },
     {
       "id": "TrainersPocketMonVampirantForm2Character",
@@ -2663,6 +2781,7 @@
         }
       ],
       "triggers": [
+        "@TrainersShadowBallR10Strike",
         "@TrainersPocketMonVampirantForm2ReconcileSpawn",
         "@TrainersPocketMonVampirantForm2EarnEXP",
         "@TrainersPocketMonVampirantForm2ReconcileCelebrate",
@@ -2673,7 +2792,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonVampirantForm2BloodbagAbility"
+      "ability": "@TrainersPocketMonVampirantForm2BloodbagAbility",
+      "attack_teleports_to_defender": false,
+      "impact_vfx": "@TrainersVfxR08_V108"
     },
     {
       "id": "TrainersPocketMonVampirantForm3Character",
@@ -2696,6 +2817,7 @@
         }
       ],
       "triggers": [
+        "@TrainersShadowBallR10Strike",
         "@TrainersPocketMonVampirantForm3ReconcileSpawn",
         "@TrainersPocketMonVampirantForm3EarnEXP",
         "@TrainersPocketMonVampirantForm3ReconcileCelebrate",
@@ -2705,7 +2827,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonVampirantForm3BloodbagAbility"
+      "ability": "@TrainersPocketMonVampirantForm3BloodbagAbility",
+      "attack_teleports_to_defender": false,
+      "impact_vfx": "@TrainersVfxR08_V108"
     },
     {
       "id": "TrainersPocketMonHyenaForm2CharacterWildNoAbility",
@@ -2732,6 +2856,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonHyenaForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonHyenaForm2ReconcileSpawn",
         "@TrainersPocketMonHyenaForm2EarnEXP",
         "@TrainersPocketMonHyenaForm2ReconcileCelebrate",
@@ -2741,7 +2866,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonBloodWormForm1CharacterWildNoAbility",
@@ -2768,6 +2895,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonBloodWormForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonBloodWormForm1ReconcileSpawn",
         "@TrainersPocketMonBloodWormForm1EarnEXP",
         "@TrainersPocketMonBloodWormForm1ReconcileCelebrate",
@@ -2777,7 +2905,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonBloodWormForm2CharacterWildNoAbility",
@@ -2800,6 +2930,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonBloodWormForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonBloodWormForm2ReconcileSpawn",
         "@TrainersPocketMonBloodWormForm2EarnEXP",
         "@TrainersPocketMonBloodWormForm2ReconcileCelebrate"
@@ -2808,7 +2939,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonSnapsaurusForm2CharacterWildNoAbility",
@@ -2839,6 +2972,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonSnapsaurusForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonSnapsaurusForm2ReconcileSpawn",
         "@TrainersPocketMonSnapsaurusForm2EarnEXP",
         "@TrainersPocketMonSnapsaurusForm2ReconcileCelebrate",
@@ -2848,7 +2982,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonSnapsaurusForm3CharacterWildNoAbility",
@@ -2875,6 +3011,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonSnapsaurusForm3CharacterR12MeleeSfx",
         "@TrainersPocketMonSnapsaurusForm3ReconcileSpawn",
         "@TrainersPocketMonSnapsaurusForm3EarnEXP",
         "@TrainersPocketMonSnapsaurusForm3ReconcileCelebrate"
@@ -2883,7 +3020,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonGarhoundForm1CharacterWildNoAbility",
@@ -2923,7 +3062,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V121",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V177"
     },
     {
       "id": "TrainersPocketMonGarhoundForm2CharacterWildNoAbility",
@@ -2963,7 +3105,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V121",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V177"
     },
     {
       "id": "TrainersPocketMonGarhoundForm3CharacterWildNoAbility",
@@ -2998,7 +3143,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V121",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V177"
     },
     {
       "id": "TrainersPocketMonUmbrabeakForm1CharacterWildNoAbility",
@@ -3029,6 +3177,8 @@
         }
       ],
       "triggers": [
+        "@TrainersShadowBallR10Strike",
+        "@TrainersPocketMonUmbrabeakForm1CharacterR09SfxSummon",
         "@TrainersPocketMonUmbrabeakForm1ReconcileSpawn",
         "@TrainersPocketMonUmbrabeakForm1EarnEXP",
         "@TrainersPocketMonUmbrabeakForm1ReconcileCelebrate",
@@ -3038,7 +3188,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "attack_teleports_to_defender": false,
+      "impact_vfx": "@TrainersVfxR08_V108"
     },
     {
       "id": "TrainersPocketMonUmbrabeakForm2CharacterWildNoAbility",
@@ -3069,6 +3221,8 @@
         }
       ],
       "triggers": [
+        "@TrainersShadowBallR10Strike",
+        "@TrainersPocketMonUmbrabeakForm2CharacterR09SfxSummon",
         "@TrainersPocketMonUmbrabeakForm2ReconcileSpawn",
         "@TrainersPocketMonUmbrabeakForm2EarnEXP",
         "@TrainersPocketMonUmbrabeakForm2ReconcileCelebrate",
@@ -3078,7 +3232,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "attack_teleports_to_defender": false,
+      "impact_vfx": "@TrainersVfxR08_V108"
     },
     {
       "id": "TrainersPocketMonUmbrabeakForm3CharacterWildNoAbility",
@@ -3105,6 +3261,8 @@
         }
       ],
       "triggers": [
+        "@TrainersShadowBallR10Strike",
+        "@TrainersPocketMonUmbrabeakForm3CharacterR09SfxSummon",
         "@TrainersPocketMonUmbrabeakForm3ReconcileSpawn",
         "@TrainersPocketMonUmbrabeakForm3EarnEXP",
         "@TrainersPocketMonUmbrabeakForm3ReconcileCelebrate"
@@ -3113,7 +3271,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "attack_teleports_to_defender": false,
+      "impact_vfx": "@TrainersVfxR08_V108"
     },
     {
       "id": "TrainersPocketMonDragonMothForm1CharacterWildNoAbility",
@@ -3140,6 +3300,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonDragonMothForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonDragonMothForm1ReconcileSpawn",
         "@TrainersPocketMonDragonMothForm1EarnEXP",
         "@TrainersPocketMonDragonMothForm1ReconcileCelebrate",
@@ -3149,7 +3310,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonDragonMothForm2CharacterWildNoAbility",
@@ -3180,6 +3343,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonDragonMothForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonDragonMothForm2ReconcileSpawn",
         "@TrainersPocketMonDragonMothForm2EarnEXP",
         "@TrainersPocketMonDragonMothForm2ReconcileCelebrate",
@@ -3190,7 +3354,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonDragonMothForm3CharacterWildNoAbility",
@@ -3222,7 +3388,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V066",
+      "projectile_vfx": "@TrainersVfxR08_V309",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonLeafshrewForm1CharacterWildNoAbility",
@@ -3249,6 +3418,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonLeafshrewForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonLeafshrewForm1ReconcileSpawn",
         "@TrainersPocketMonLeafshrewForm1EarnEXP",
         "@TrainersPocketMonLeafshrewForm1ReconcileCelebrate",
@@ -3258,7 +3428,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V340",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonLeafshrewForm2CharacterWildNoAbility",
@@ -3281,6 +3453,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonLeafshrewForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonLeafshrewForm2ReconcileSpawn",
         "@TrainersPocketMonLeafshrewForm2EarnEXP",
         "@TrainersPocketMonLeafshrewForm2ReconcileCelebrate"
@@ -3289,7 +3462,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V340",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonJourmancoilForm1CharacterWildNoAbility",
@@ -3325,7 +3500,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V019",
+      "projectile_vfx": "@TrainersVfxR08_V092",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonJourmancoilForm2CharacterWildNoAbility",
@@ -3357,7 +3535,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V019",
+      "projectile_vfx": "@TrainersVfxR08_V092",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonVampirantForm1CharacterWildNoAbility",
@@ -3384,6 +3565,7 @@
         }
       ],
       "triggers": [
+        "@TrainersShadowBallR10Strike",
         "@TrainersPocketMonVampirantForm1ReconcileSpawn",
         "@TrainersPocketMonVampirantForm1EarnEXP",
         "@TrainersPocketMonVampirantForm1ReconcileCelebrate",
@@ -3395,7 +3577,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "attack_teleports_to_defender": false,
+      "impact_vfx": "@TrainersVfxR08_V108"
     },
     {
       "id": "TrainersPocketMonVampirantForm2CharacterWildNoAbility",
@@ -3422,6 +3606,7 @@
         }
       ],
       "triggers": [
+        "@TrainersShadowBallR10Strike",
         "@TrainersPocketMonVampirantForm2ReconcileSpawn",
         "@TrainersPocketMonVampirantForm2EarnEXP",
         "@TrainersPocketMonVampirantForm2ReconcileCelebrate",
@@ -3433,7 +3618,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "attack_teleports_to_defender": false,
+      "impact_vfx": "@TrainersVfxR08_V108"
     },
     {
       "id": "TrainersPocketMonVampirantForm3CharacterWildNoAbility",
@@ -3456,6 +3643,7 @@
         }
       ],
       "triggers": [
+        "@TrainersShadowBallR10Strike",
         "@TrainersPocketMonVampirantForm3ReconcileSpawn",
         "@TrainersPocketMonVampirantForm3EarnEXP",
         "@TrainersPocketMonVampirantForm3ReconcileCelebrate",
@@ -3466,7 +3654,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "attack_teleports_to_defender": false,
+      "impact_vfx": "@TrainersVfxR08_V108"
     }
   ],
   "character_triggers": [
@@ -4454,14 +4644,16 @@
       "id": "TrainersPocketMonHyenaForm1SummonMark",
       "trigger": "on_spawn",
       "effects": [
-        "@TrainersPocketMonHyenaForm1SummonMarkEffect1"
+        "@TrainersPocketMonHyenaForm1SummonMarkEffect1",
+        "@TrainersPocketMonHyenaForm1SummonMarkR12Sfx"
       ]
     },
     {
       "id": "TrainersPocketMonHyenaForm2SummonMark",
       "trigger": "on_spawn",
       "effects": [
-        "@TrainersPocketMonHyenaForm2SummonMarkEffect1"
+        "@TrainersPocketMonHyenaForm2SummonMarkEffect1",
+        "@TrainersPocketMonHyenaForm2SummonMarkR12Sfx"
       ]
     },
     {
@@ -4676,11 +4868,187 @@
       "id": "TrainersPocketMonFirearyForm1EntrySummon",
       "trigger": "on_spawn",
       "effects": [
-        "@TrainersPocketMonFirearyForm1FloorEntryEffect"
+        "@TrainersPocketMonFirearyForm1FloorEntryEffect",
+        "@TrainersPocketMonFirearyForm1EntrySummonR12Sfx"
       ],
       "descriptions": {
         "english": "Immediately attack the front enemy and apply Pyregel 3 after each surviving hit."
       }
+    },
+    {
+      "id": "TrainersPocketMonUmbrabeakForm1CharacterR09SfxSummon",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonUmbrabeakForm1CharacterR09SfxSummonEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonUmbrabeakForm2CharacterR09SfxSummon",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonUmbrabeakForm2CharacterR09SfxSummonEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonUmbrabeakForm3CharacterR09SfxSummon",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonUmbrabeakForm3CharacterR09SfxSummonEffect"
+      ]
+    },
+    {
+      "id": "TrainersShadowBallR10Strike",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersShadowBallR10StrikeEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonHyenaForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonHyenaForm1CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonHyenaForm2CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonHyenaForm2CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonBloodWormForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonBloodWormForm1CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonBloodWormForm2CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonBloodWormForm2CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonSnapsaurusForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonSnapsaurusForm1CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonSnapsaurusForm2CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonSnapsaurusForm2CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonSnapsaurusForm3CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonSnapsaurusForm3CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonTeslasaurusForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonTeslasaurusForm1CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonTeslasaurusForm2CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonTeslasaurusForm2CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonTeslasaurusForm3CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonTeslasaurusForm3CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFirearyForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonFirearyForm1CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFrossetForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonFrossetForm1CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFrossetForm2CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonFrossetForm2CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFrossetForm3CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonFrossetForm3CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonDragonMothForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonDragonMothForm1CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonDragonMothForm2CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonDragonMothForm2CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonLeafshrewForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonLeafshrewForm1CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonLeafshrewForm2CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonLeafshrewForm2CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonManshrimpForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonManshrimpForm1CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonManshrimpForm2CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonManshrimpForm2CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonManshrimpForm3CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonManshrimpForm3CharacterR12MeleeSfxEffect"
+      ]
     }
   ],
   "effects": [
@@ -5966,7 +6334,8 @@
           "status": "@mark",
           "count": 3
         }
-      ]
+      ],
+      "applied_vfx": "@TrainersVfxR08_V310"
     },
     {
       "id": "TrainersPocketMonHyenaForm2SummonMarkEffect1",
@@ -5978,7 +6347,8 @@
           "status": "@mark",
           "count": 8
         }
-      ]
+      ],
+      "applied_vfx": "@TrainersVfxR08_V310"
     },
     {
       "id": "TrainersPocketMonMagmothForm1RevengePyregelEffect1",
@@ -5990,7 +6360,8 @@
           "status": "pyregel",
           "count": 6
         }
-      ]
+      ],
+      "applied_vfx": "@TrainersVfxR08_V119"
     },
     {
       "id": "TrainersPocketMonMagmothForm2RevengePyregelEffect1",
@@ -6002,7 +6373,8 @@
           "status": "pyregel",
           "count": 12
         }
-      ]
+      ],
+      "applied_vfx": "@TrainersVfxR08_V119"
     },
     {
       "id": "TrainersPocketMonDragonMothForm2ResolveArmorEffect1",
@@ -6014,7 +6386,8 @@
           "status": "armor",
           "count": 3
         }
-      ]
+      ],
+      "applied_vfx": "@TrainersVfxR08_V127"
     },
     {
       "id": "TrainersPocketMonDragonMothForm3RevengeSapEffect1",
@@ -6026,7 +6399,8 @@
           "status": "debuff",
           "count": 1
         }
-      ]
+      ],
+      "applied_vfx": "@TrainersVfxR08_V099"
     },
     {
       "id": "TrainersPocketMonChilloadForm1RevengeFrostbiteEffect1",
@@ -6038,7 +6412,8 @@
           "status": "poison",
           "count": 1
         }
-      ]
+      ],
+      "applied_vfx": "@TrainersVfxR08_V066"
     },
     {
       "id": "TrainersPocketMonChilloadForm1StrikeFrostbiteEffect1",
@@ -6050,7 +6425,8 @@
           "status": "poison",
           "count": 1
         }
-      ]
+      ],
+      "applied_vfx": "@TrainersVfxR08_V066"
     },
     {
       "id": "TrainersPocketMonChilloadForm1ResolveArmorEffect1",
@@ -6062,7 +6438,8 @@
           "status": "armor",
           "count": 5
         }
-      ]
+      ],
+      "applied_vfx": "@TrainersVfxR08_V127"
     },
     {
       "id": "TrainersPocketMonManshrimpForm3ResolveBurstEffect1",
@@ -6081,7 +6458,8 @@
       "name": "CardEffectDamage",
       "target_mode": "room",
       "target_team": "heroes",
-      "param_int": 15
+      "param_int": 15,
+      "applied_vfx": "@TrainersVfxR08_V302"
     },
     {
       "id": "TrainersPocketMonDragonMothForm3DeathDustingWeb",
@@ -6093,14 +6471,16 @@
           "status": "@web",
           "count": 1
         }
-      ]
+      ],
+      "applied_vfx": "@TrainersVfxR08_V095"
     },
     {
       "id": "TrainersPocketMonBloodWormForm1PullTarget",
       "name": "CardEffectFloorRearrange",
       "target_mode": "drop_target_character",
       "target_team": "heroes",
-      "param_int": 0
+      "param_int": 0,
+      "applied_vfx": "@TrainersVfxR08_V141"
     },
     {
       "id": "TrainersPocketMonBloodWormForm1StealthAfterPull",
@@ -6112,14 +6492,16 @@
           "status": "stealth",
           "count": 1
         }
-      ]
+      ],
+      "applied_vfx": "@TrainersVfxR08_V099"
     },
     {
       "id": "TrainersPocketMonBloodWormForm2PullTarget",
       "name": "CardEffectFloorRearrange",
       "target_mode": "drop_target_character",
       "target_team": "heroes",
-      "param_int": 0
+      "param_int": 0,
+      "applied_vfx": "@TrainersVfxR08_V141"
     },
     {
       "id": "TrainersPocketMonBloodWormForm2StealthAfterPull",
@@ -6131,7 +6513,8 @@
           "status": "stealth",
           "count": 1
         }
-      ]
+      ],
+      "applied_vfx": "@TrainersVfxR08_V099"
     },
     {
       "id": "TrainersPocketMonCuttlfishForm2MuteEffect",
@@ -6167,7 +6550,8 @@
           "status": "spell weakness",
           "count": 1
         }
-      ]
+      ],
+      "applied_vfx": "@TrainersVfxR08_V099"
     },
     {
       "id": "TrainersPocketMonVampirantForm1GainBloodstore",
@@ -6185,7 +6569,8 @@
       "id": "TrainersPocketMonVampirantForm1BloodstoreEndTurnEffect",
       "name": "@CardEffectTrainersBloodstoreEndTurn",
       "target_mode": "self",
-      "target_team": "monsters"
+      "target_team": "monsters",
+      "applied_vfx": "@TrainersVfxR08_V149"
     },
     {
       "id": "TrainersPocketMonVampirantForm1BloodbagHealEffect",
@@ -6193,7 +6578,8 @@
       "target_mode": "drop_target_character",
       "target_team": "monsters",
       "should_test": true,
-      "should_fail_to_cast_if_test_fails": true
+      "should_fail_to_cast_if_test_fails": true,
+      "applied_vfx": "@TrainersVfxR08_V149"
     },
     {
       "id": "TrainersPocketMonVampirantForm2GainBloodstore",
@@ -6211,7 +6597,8 @@
       "id": "TrainersPocketMonVampirantForm2BloodstoreEndTurnEffect",
       "name": "@CardEffectTrainersBloodstoreEndTurn",
       "target_mode": "self",
-      "target_team": "monsters"
+      "target_team": "monsters",
+      "applied_vfx": "@TrainersVfxR08_V149"
     },
     {
       "id": "TrainersPocketMonVampirantForm2BloodbagHealEffect",
@@ -6219,7 +6606,8 @@
       "target_mode": "drop_target_character",
       "target_team": "monsters",
       "should_test": true,
-      "should_fail_to_cast_if_test_fails": true
+      "should_fail_to_cast_if_test_fails": true,
+      "applied_vfx": "@TrainersVfxR08_V149"
     },
     {
       "id": "TrainersPocketMonVampirantForm3GainBloodstore",
@@ -6237,7 +6625,8 @@
       "id": "TrainersPocketMonVampirantForm3BloodstoreEndTurnEffect",
       "name": "@CardEffectTrainersBloodstoreEndTurn",
       "target_mode": "self",
-      "target_team": "monsters"
+      "target_team": "monsters",
+      "applied_vfx": "@TrainersVfxR08_V149"
     },
     {
       "id": "TrainersPocketMonVampirantForm3BloodbagHealEffect",
@@ -6245,19 +6634,23 @@
       "target_mode": "drop_target_character",
       "target_team": "monsters",
       "should_test": true,
-      "should_fail_to_cast_if_test_fails": true
+      "should_fail_to_cast_if_test_fails": true,
+      "applied_vfx": "@TrainersVfxR08_V149"
     },
     {
       "id": "TrainersPocketMonGarhoundForm1TeleportEffect",
-      "name": "CardEffectUnitAbilityTeleport"
+      "name": "CardEffectUnitAbilityTeleport",
+      "applied_to_self_vfx": "@TrainersVfxR08_V122"
     },
     {
       "id": "TrainersPocketMonGarhoundForm2TeleportEffect",
-      "name": "CardEffectUnitAbilityTeleport"
+      "name": "CardEffectUnitAbilityTeleport",
+      "applied_to_self_vfx": "@TrainersVfxR08_V122"
     },
     {
       "id": "TrainersPocketMonGarhoundForm3TeleportEffect",
-      "name": "CardEffectUnitAbilityTeleport"
+      "name": "CardEffectUnitAbilityTeleport",
+      "applied_to_self_vfx": "@TrainersVfxR08_V122"
     },
     {
       "id": "TrainersPocketMonUmbrabeakForm2TeleportEffect",
@@ -6267,7 +6660,8 @@
       "id": "TrainersPocketMonChilloadForm1ResolveFrostbiteFromArmor",
       "name": "@CardEffectTrainersFrostSkinResolve",
       "target_mode": "room",
-      "target_team": "heroes"
+      "target_team": "heroes",
+      "applied_vfx": "@TrainersVfxR08_V127"
     },
     {
       "id": "TrainersPocketMonFrossetForm1StrikeFreezeEffect",
@@ -6279,7 +6673,8 @@
           "status": "@trainer_freeze",
           "count": 3
         }
-      ]
+      ],
+      "applied_vfx": "@TrainersVfxR08_V165"
     },
     {
       "id": "TrainersPocketMonFrossetForm2StrikeFreezeEffect",
@@ -6291,7 +6686,8 @@
           "status": "@trainer_freeze",
           "count": 5
         }
-      ]
+      ],
+      "applied_vfx": "@TrainersVfxR08_V165"
     },
     {
       "id": "TrainersPocketMonFrossetForm3StrikeFreezeEffect",
@@ -6303,7 +6699,8 @@
           "status": "@trainer_freeze",
           "count": 5
         }
-      ]
+      ],
+      "applied_vfx": "@TrainersVfxR08_V165"
     },
     {
       "id": "TrainersPocketMonSnapsaurusForm1SnapOnAttackedEffect",
@@ -6321,7 +6718,8 @@
       "id": "TrainersPocketMonSnapsaurusForm2ActiveSnapEffect",
       "name": "CardEffectTrainersSnap",
       "target_mode": "drop_target_character",
-      "target_team": "heroes"
+      "target_team": "heroes",
+      "applied_vfx": "@TrainersVfxR08_V133"
     },
     {
       "id": "TrainersPocketMonSnapsaurusForm3SnapOnAttackedEffect",
@@ -6333,7 +6731,8 @@
       "id": "TrainersPocketMonSnapsaurusForm3ActiveSnapEffect",
       "name": "CardEffectTrainersSnap",
       "target_mode": "drop_target_character",
-      "target_team": "heroes"
+      "target_team": "heroes",
+      "applied_vfx": "@TrainersVfxR08_V133"
     },
     {
       "id": "TrainersPocketMonTeslasaurusForm1TeslaChargeGain",
@@ -6376,35 +6775,40 @@
       "name": "CardEffectTrainersSeeding",
       "target_mode": "drop_target_character",
       "target_team": "heroes",
-      "param_int": 10
+      "param_int": 10,
+      "applied_vfx": "@TrainersVfxR08_V141"
     },
     {
       "id": "TrainersPocketMonLeafshrewForm2SeedingEffect",
       "name": "CardEffectTrainersSeeding",
       "target_mode": "drop_target_character",
       "target_team": "heroes",
-      "param_int": 25
+      "param_int": 25,
+      "applied_vfx": "@TrainersVfxR08_V141"
     },
     {
       "id": "TrainersPocketMonJourmancoilForm1ElectricCoilEffect",
       "name": "CardEffectTrainersElectricCoil",
       "target_mode": "drop_target_character",
       "target_team": "heroes",
-      "param_int": 15
+      "param_int": 15,
+      "applied_vfx": "@TrainersVfxR08_V008"
     },
     {
       "id": "TrainersPocketMonJourmancoilForm2ElectricCoilEffect",
       "name": "CardEffectTrainersElectricCoil",
       "target_mode": "drop_target_character",
       "target_team": "heroes",
-      "param_int": 15
+      "param_int": 15,
+      "applied_vfx": "@TrainersVfxR08_V008"
     },
     {
       "id": "TrainersPocketMonJourmancoilForm2CoilResolveEffect",
       "name": "CardEffectTrainersCoilResolve",
       "target_mode": "room",
       "target_team": "heroes",
-      "param_int": 15
+      "param_int": 15,
+      "applied_vfx": "@TrainersVfxR08_V008"
     },
     {
       "id": "TrainersPocketMonManshrimpForm2StrikePushbackEffect",
@@ -6426,7 +6830,8 @@
       "target_mode": "room",
       "target_team": "monsters",
       "param_int": 1,
-      "param_int_2": 0
+      "param_int_2": 0,
+      "applied_vfx": "@TrainersVfxR08_V099"
     },
     {
       "id": "TrainersPocketMonUmbrabeakForm2ShadowVeilEffect",
@@ -6434,7 +6839,8 @@
       "target_mode": "room",
       "target_team": "monsters",
       "param_int": 1,
-      "param_int_2": 0
+      "param_int_2": 0,
+      "applied_vfx": "@TrainersVfxR08_V099"
     },
     {
       "id": "TrainersPocketMonUmbrabeakForm3ShadowVeilEffect",
@@ -6442,13 +6848,219 @@
       "target_mode": "room",
       "target_team": "monsters",
       "param_int": 2,
-      "param_int_2": 3
+      "param_int_2": 3,
+      "applied_vfx": "@TrainersVfxR08_V099"
     },
     {
       "id": "TrainersPocketMonFirearyForm1FloorEntryEffect",
       "name": "CardEffectTrainersFirearyEntry",
       "target_mode": "front_in_room",
-      "target_team": "heroes"
+      "target_team": "heroes",
+      "applied_vfx": "@TrainersVfxR08_V118"
+    },
+    {
+      "id": "TrainersPocketMonUmbrabeakForm1CharacterR09SfxSummonEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 5
+    },
+    {
+      "id": "TrainersPocketMonUmbrabeakForm2CharacterR09SfxSummonEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 6
+    },
+    {
+      "id": "TrainersPocketMonUmbrabeakForm3CharacterR09SfxSummonEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 7
+    },
+    {
+      "id": "TrainersShadowBallR10StrikeEffect",
+      "name": "@CardEffectTrainersShadowBallR10",
+      "target_mode": "last_attacked_character",
+      "target_team": "both"
+    },
+    {
+      "id": "TrainersPocketMonHyenaForm1SummonMarkR12Sfx",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 31
+    },
+    {
+      "id": "TrainersPocketMonHyenaForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 14
+    },
+    {
+      "id": "TrainersPocketMonHyenaForm2SummonMarkR12Sfx",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 31
+    },
+    {
+      "id": "TrainersPocketMonHyenaForm2CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 14
+    },
+    {
+      "id": "TrainersPocketMonBloodWormForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 14
+    },
+    {
+      "id": "TrainersPocketMonBloodWormForm2CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 14
+    },
+    {
+      "id": "TrainersPocketMonSnapsaurusForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 14
+    },
+    {
+      "id": "TrainersPocketMonSnapsaurusForm2CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 14
+    },
+    {
+      "id": "TrainersPocketMonSnapsaurusForm3CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 14
+    },
+    {
+      "id": "TrainersPocketMonTeslasaurusForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 18
+    },
+    {
+      "id": "TrainersPocketMonTeslasaurusForm2CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 18
+    },
+    {
+      "id": "TrainersPocketMonTeslasaurusForm3CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 18
+    },
+    {
+      "id": "TrainersPocketMonFirearyForm1EntrySummonR12Sfx",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 26
+    },
+    {
+      "id": "TrainersPocketMonFirearyForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 19
+    },
+    {
+      "id": "TrainersPocketMonFrossetForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 20
+    },
+    {
+      "id": "TrainersPocketMonFrossetForm2CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 20
+    },
+    {
+      "id": "TrainersPocketMonFrossetForm3CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 20
+    },
+    {
+      "id": "TrainersPocketMonDragonMothForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 17
+    },
+    {
+      "id": "TrainersPocketMonDragonMothForm2CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 17
+    },
+    {
+      "id": "TrainersPocketMonLeafshrewForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 15
+    },
+    {
+      "id": "TrainersPocketMonLeafshrewForm2CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 15
+    },
+    {
+      "id": "TrainersPocketMonManshrimpForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 16
+    },
+    {
+      "id": "TrainersPocketMonManshrimpForm2CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 16
+    },
+    {
+      "id": "TrainersPocketMonManshrimpForm3CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 16
+    },
+    {
+      "id": "TrainersPocketMonDragonMothForm1StringShotAbilityR12Visual",
+      "name": "@CardEffectTrainersShadowBallR10",
+      "target_mode": "last_targeted_characters",
+      "target_team": "heroes",
+      "param_int": 1,
+      "should_test": false,
+      "should_fail_to_cast_if_test_fails": false
+    },
+    {
+      "id": "TrainersPocketMonDragonMothForm2StringShotAbilityR12Visual",
+      "name": "@CardEffectTrainersShadowBallR10",
+      "target_mode": "last_targeted_characters",
+      "target_team": "heroes",
+      "param_int": 1,
+      "should_test": false,
+      "should_fail_to_cast_if_test_fails": false
+    },
+    {
+      "id": "TrainersPocketMonCuttlfishForm2MuteAbilityR12Visual",
+      "name": "@CardEffectTrainersShadowBallR10",
+      "target_mode": "drop_target_character",
+      "target_team": "heroes",
+      "param_int": 2,
+      "should_test": false,
+      "should_fail_to_cast_if_test_fails": false
+    },
+    {
+      "id": "TrainersPocketMonCuttlfishForm3MuteAbilityR12Visual",
+      "name": "@CardEffectTrainersShadowBallR10",
+      "target_mode": "drop_target_character",
+      "target_team": "heroes",
+      "param_int": 2,
+      "should_test": false,
+      "should_fail_to_cast_if_test_fails": false
     }
   ],
   "card_pools": [
@@ -6589,7 +7201,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.345,
+              "y": -0.088,
               "z": 0
             },
             "scale": {
@@ -6841,7 +7453,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.945,
+              "y": 0.463,
               "z": 0
             },
             "scale": {
@@ -7835,7 +8447,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.62,
+              "y": 0.266,
               "z": 0
             },
             "scale": {
@@ -7961,7 +8573,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.945,
+              "y": 0.55,
               "z": 0
             },
             "scale": {
@@ -8087,7 +8699,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 1.295,
+              "y": 0.802,
               "z": 0
             },
             "scale": {
@@ -8169,7 +8781,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.62,
+              "y": 0.341,
               "z": 0
             },
             "scale": {
@@ -8222,9 +8834,15 @@
               "frames": [
                 "@TrainersAnim_Frosset_F1_Idle1",
                 "@TrainersAnim_Frosset_F1_Idle2",
-                "@TrainersAnim_Frosset_F1_Idle3"
+                "@TrainersAnim_Frosset_F1_Idle3",
+                "@TrainersAnim_Frosset_F1_Idle4",
+                "@TrainersAnim_Frosset_F1_Idle5",
+                "@TrainersAnim_Frosset_F1_Idle6",
+                "@TrainersAnim_Frosset_F1_Idle7",
+                "@TrainersAnim_Frosset_F1_Idle8",
+                "@TrainersAnim_Frosset_F1_Idle9"
               ],
-              "framerate": 5,
+              "framerate": 7,
               "loop": true
             },
             {
@@ -8232,9 +8850,15 @@
               "frames": [
                 "@TrainersAnim_Frosset_F1_Attack1",
                 "@TrainersAnim_Frosset_F1_Attack2",
-                "@TrainersAnim_Frosset_F1_Attack3"
+                "@TrainersAnim_Frosset_F1_Attack3",
+                "@TrainersAnim_Frosset_F1_Attack4",
+                "@TrainersAnim_Frosset_F1_Attack5",
+                "@TrainersAnim_Frosset_F1_Attack6",
+                "@TrainersAnim_Frosset_F1_Attack7",
+                "@TrainersAnim_Frosset_F1_Attack8",
+                "@TrainersAnim_Frosset_F1_Attack9"
               ],
-              "framerate": 10,
+              "framerate": 14,
               "loop": false
             },
             {
@@ -8246,12 +8870,44 @@
               ],
               "framerate": 8,
               "loop": false
+            },
+            {
+              "animation": "spell",
+              "frames": [
+                "@TrainersAnim_Frosset_F1_Cast1",
+                "@TrainersAnim_Frosset_F1_Cast2",
+                "@TrainersAnim_Frosset_F1_Cast3",
+                "@TrainersAnim_Frosset_F1_Cast4",
+                "@TrainersAnim_Frosset_F1_Cast5",
+                "@TrainersAnim_Frosset_F1_Cast6",
+                "@TrainersAnim_Frosset_F1_Cast7",
+                "@TrainersAnim_Frosset_F1_Cast8",
+                "@TrainersAnim_Frosset_F1_Cast9"
+              ],
+              "framerate": 9,
+              "loop": false
+            },
+            {
+              "animation": "death",
+              "frames": [
+                "@TrainersAnim_Frosset_F1_Death1",
+                "@TrainersAnim_Frosset_F1_Death2",
+                "@TrainersAnim_Frosset_F1_Death3",
+                "@TrainersAnim_Frosset_F1_Death4",
+                "@TrainersAnim_Frosset_F1_Death5",
+                "@TrainersAnim_Frosset_F1_Death6",
+                "@TrainersAnim_Frosset_F1_Death7",
+                "@TrainersAnim_Frosset_F1_Death8",
+                "@TrainersAnim_Frosset_F1_Death9"
+              ],
+              "framerate": 11,
+              "loop": false
             }
           ],
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.1,
+              "y": -0.081,
               "z": 0
             },
             "scale": {
@@ -8304,9 +8960,15 @@
               "frames": [
                 "@TrainersAnim_Frosset_F2_Idle1",
                 "@TrainersAnim_Frosset_F2_Idle2",
-                "@TrainersAnim_Frosset_F2_Idle3"
+                "@TrainersAnim_Frosset_F2_Idle3",
+                "@TrainersAnim_Frosset_F2_Idle4",
+                "@TrainersAnim_Frosset_F2_Idle5",
+                "@TrainersAnim_Frosset_F2_Idle6",
+                "@TrainersAnim_Frosset_F2_Idle7",
+                "@TrainersAnim_Frosset_F2_Idle8",
+                "@TrainersAnim_Frosset_F2_Idle9"
               ],
-              "framerate": 5,
+              "framerate": 7,
               "loop": true
             },
             {
@@ -8314,9 +8976,15 @@
               "frames": [
                 "@TrainersAnim_Frosset_F2_Attack1",
                 "@TrainersAnim_Frosset_F2_Attack2",
-                "@TrainersAnim_Frosset_F2_Attack3"
+                "@TrainersAnim_Frosset_F2_Attack3",
+                "@TrainersAnim_Frosset_F2_Attack4",
+                "@TrainersAnim_Frosset_F2_Attack5",
+                "@TrainersAnim_Frosset_F2_Attack6",
+                "@TrainersAnim_Frosset_F2_Attack7",
+                "@TrainersAnim_Frosset_F2_Attack8",
+                "@TrainersAnim_Frosset_F2_Attack9"
               ],
-              "framerate": 10,
+              "framerate": 14,
               "loop": false
             },
             {
@@ -8328,12 +8996,44 @@
               ],
               "framerate": 8,
               "loop": false
+            },
+            {
+              "animation": "spell",
+              "frames": [
+                "@TrainersAnim_Frosset_F2_Cast1",
+                "@TrainersAnim_Frosset_F2_Cast2",
+                "@TrainersAnim_Frosset_F2_Cast3",
+                "@TrainersAnim_Frosset_F2_Cast4",
+                "@TrainersAnim_Frosset_F2_Cast5",
+                "@TrainersAnim_Frosset_F2_Cast6",
+                "@TrainersAnim_Frosset_F2_Cast7",
+                "@TrainersAnim_Frosset_F2_Cast8",
+                "@TrainersAnim_Frosset_F2_Cast9"
+              ],
+              "framerate": 9,
+              "loop": false
+            },
+            {
+              "animation": "death",
+              "frames": [
+                "@TrainersAnim_Frosset_F2_Death1",
+                "@TrainersAnim_Frosset_F2_Death2",
+                "@TrainersAnim_Frosset_F2_Death3",
+                "@TrainersAnim_Frosset_F2_Death4",
+                "@TrainersAnim_Frosset_F2_Death5",
+                "@TrainersAnim_Frosset_F2_Death6",
+                "@TrainersAnim_Frosset_F2_Death7",
+                "@TrainersAnim_Frosset_F2_Death8",
+                "@TrainersAnim_Frosset_F2_Death9"
+              ],
+              "framerate": 11,
+              "loop": false
             }
           ],
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.345,
+              "y": 0.086,
               "z": 0
             },
             "scale": {
@@ -8386,9 +9086,15 @@
               "frames": [
                 "@TrainersAnim_Frosset_F3_Idle1",
                 "@TrainersAnim_Frosset_F3_Idle2",
-                "@TrainersAnim_Frosset_F3_Idle3"
+                "@TrainersAnim_Frosset_F3_Idle3",
+                "@TrainersAnim_Frosset_F3_Idle4",
+                "@TrainersAnim_Frosset_F3_Idle5",
+                "@TrainersAnim_Frosset_F3_Idle6",
+                "@TrainersAnim_Frosset_F3_Idle7",
+                "@TrainersAnim_Frosset_F3_Idle8",
+                "@TrainersAnim_Frosset_F3_Idle9"
               ],
-              "framerate": 5,
+              "framerate": 7,
               "loop": true
             },
             {
@@ -8396,9 +9102,15 @@
               "frames": [
                 "@TrainersAnim_Frosset_F3_Attack1",
                 "@TrainersAnim_Frosset_F3_Attack2",
-                "@TrainersAnim_Frosset_F3_Attack3"
+                "@TrainersAnim_Frosset_F3_Attack3",
+                "@TrainersAnim_Frosset_F3_Attack4",
+                "@TrainersAnim_Frosset_F3_Attack5",
+                "@TrainersAnim_Frosset_F3_Attack6",
+                "@TrainersAnim_Frosset_F3_Attack7",
+                "@TrainersAnim_Frosset_F3_Attack8",
+                "@TrainersAnim_Frosset_F3_Attack9"
               ],
-              "framerate": 10,
+              "framerate": 14,
               "loop": false
             },
             {
@@ -8410,12 +9122,44 @@
               ],
               "framerate": 8,
               "loop": false
+            },
+            {
+              "animation": "spell",
+              "frames": [
+                "@TrainersAnim_Frosset_F3_Cast1",
+                "@TrainersAnim_Frosset_F3_Cast2",
+                "@TrainersAnim_Frosset_F3_Cast3",
+                "@TrainersAnim_Frosset_F3_Cast4",
+                "@TrainersAnim_Frosset_F3_Cast5",
+                "@TrainersAnim_Frosset_F3_Cast6",
+                "@TrainersAnim_Frosset_F3_Cast7",
+                "@TrainersAnim_Frosset_F3_Cast8",
+                "@TrainersAnim_Frosset_F3_Cast9"
+              ],
+              "framerate": 9,
+              "loop": false
+            },
+            {
+              "animation": "death",
+              "frames": [
+                "@TrainersAnim_Frosset_F3_Death1",
+                "@TrainersAnim_Frosset_F3_Death2",
+                "@TrainersAnim_Frosset_F3_Death3",
+                "@TrainersAnim_Frosset_F3_Death4",
+                "@TrainersAnim_Frosset_F3_Death5",
+                "@TrainersAnim_Frosset_F3_Death6",
+                "@TrainersAnim_Frosset_F3_Death7",
+                "@TrainersAnim_Frosset_F3_Death8",
+                "@TrainersAnim_Frosset_F3_Death9"
+              ],
+              "framerate": 11,
+              "loop": false
             }
           ],
           "transform": {
             "position": {
               "x": 0,
-              "y": 1.295,
+              "y": 0.827,
               "z": 0
             },
             "scale": {
@@ -8907,7 +9651,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.345,
+              "y": 0.129,
               "z": 0
             },
             "scale": {
@@ -9263,7 +10007,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.345,
+              "y": 0.165,
               "z": 0
             },
             "scale": {
@@ -9689,7 +10433,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 1.255,
+              "y": 1.063,
               "z": 0
             },
             "scale": {
@@ -9853,7 +10597,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 1.15,
+              "y": 0.941,
               "z": 0
             },
             "scale": {
@@ -9935,7 +10679,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 1.404,
+              "y": 1.249,
               "z": 0
             },
             "scale": {
@@ -11010,114 +11754,6 @@
     {
       "id": "TrainersAnim_Fireary_F1_Hurt3",
       "path": "textures/character_art/TrainersAnim_Fireary_F1_Hurt3.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F1_Idle1",
-      "path": "textures/character_art/TrainersAnim_Frosset_F1_Idle1.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F1_Idle2",
-      "path": "textures/character_art/TrainersAnim_Frosset_F1_Idle2.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F1_Idle3",
-      "path": "textures/character_art/TrainersAnim_Frosset_F1_Idle3.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F1_Attack1",
-      "path": "textures/character_art/TrainersAnim_Frosset_F1_Attack1.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F1_Attack2",
-      "path": "textures/character_art/TrainersAnim_Frosset_F1_Attack2.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F1_Attack3",
-      "path": "textures/character_art/TrainersAnim_Frosset_F1_Attack3.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F1_Hurt1",
-      "path": "textures/character_art/TrainersAnim_Frosset_F1_Hurt1.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F1_Hurt2",
-      "path": "textures/character_art/TrainersAnim_Frosset_F1_Hurt2.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F1_Hurt3",
-      "path": "textures/character_art/TrainersAnim_Frosset_F1_Hurt3.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F2_Idle1",
-      "path": "textures/character_art/TrainersAnim_Frosset_F2_Idle1.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F2_Idle2",
-      "path": "textures/character_art/TrainersAnim_Frosset_F2_Idle2.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F2_Idle3",
-      "path": "textures/character_art/TrainersAnim_Frosset_F2_Idle3.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F2_Attack1",
-      "path": "textures/character_art/TrainersAnim_Frosset_F2_Attack1.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F2_Attack2",
-      "path": "textures/character_art/TrainersAnim_Frosset_F2_Attack2.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F2_Attack3",
-      "path": "textures/character_art/TrainersAnim_Frosset_F2_Attack3.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F2_Hurt1",
-      "path": "textures/character_art/TrainersAnim_Frosset_F2_Hurt1.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F2_Hurt2",
-      "path": "textures/character_art/TrainersAnim_Frosset_F2_Hurt2.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F2_Hurt3",
-      "path": "textures/character_art/TrainersAnim_Frosset_F2_Hurt3.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F3_Idle1",
-      "path": "textures/character_art/TrainersAnim_Frosset_F3_Idle1.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F3_Idle2",
-      "path": "textures/character_art/TrainersAnim_Frosset_F3_Idle2.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F3_Idle3",
-      "path": "textures/character_art/TrainersAnim_Frosset_F3_Idle3.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F3_Attack1",
-      "path": "textures/character_art/TrainersAnim_Frosset_F3_Attack1.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F3_Attack2",
-      "path": "textures/character_art/TrainersAnim_Frosset_F3_Attack2.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F3_Attack3",
-      "path": "textures/character_art/TrainersAnim_Frosset_F3_Attack3.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F3_Hurt1",
-      "path": "textures/character_art/TrainersAnim_Frosset_F3_Hurt1.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F3_Hurt2",
-      "path": "textures/character_art/TrainersAnim_Frosset_F3_Hurt2.png"
-    },
-    {
-      "id": "TrainersAnim_Frosset_F3_Hurt3",
-      "path": "textures/character_art/TrainersAnim_Frosset_F3_Hurt3.png"
     },
     {
       "id": "TrainersAnim_Umbrabeak_F1_Idle1",
@@ -12662,6 +13298,474 @@
     {
       "id": "TrainersCardBackgroundDim50_1",
       "path": "textures/card_art/TrainersCardBackgroundDim50.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Idle1",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Idle2",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Idle3",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Idle4",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Idle4.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Idle5",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Idle5.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Idle6",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Idle6.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Idle7",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Idle7.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Idle8",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Idle8.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Idle9",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Idle9.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Attack1",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Attack2",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Attack3",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Attack4",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Attack4.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Attack5",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Attack5.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Attack6",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Attack6.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Attack7",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Attack7.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Attack8",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Attack8.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Attack9",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Attack9.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Hurt1",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Hurt2",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Hurt3",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Cast1",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Cast1.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Cast2",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Cast2.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Cast3",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Cast3.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Cast4",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Cast4.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Cast5",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Cast5.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Cast6",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Cast6.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Cast7",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Cast7.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Cast8",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Cast8.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Cast9",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Cast9.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Death1",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Death1.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Death2",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Death2.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Death3",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Death3.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Death4",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Death4.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Death5",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Death5.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Death6",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Death6.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Death7",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Death7.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Death8",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Death8.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F1_Death9",
+      "path": "textures/character_art/TrainersAnim_Frosset_F1_Death9.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Idle1",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Idle2",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Idle3",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Idle4",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Idle4.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Idle5",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Idle5.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Idle6",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Idle6.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Idle7",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Idle7.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Idle8",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Idle8.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Idle9",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Idle9.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Attack1",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Attack2",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Attack3",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Attack4",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Attack4.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Attack5",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Attack5.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Attack6",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Attack6.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Attack7",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Attack7.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Attack8",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Attack8.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Attack9",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Attack9.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Hurt1",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Hurt2",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Hurt3",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Cast1",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Cast1.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Cast2",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Cast2.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Cast3",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Cast3.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Cast4",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Cast4.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Cast5",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Cast5.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Cast6",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Cast6.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Cast7",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Cast7.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Cast8",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Cast8.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Cast9",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Cast9.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Death1",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Death1.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Death2",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Death2.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Death3",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Death3.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Death4",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Death4.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Death5",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Death5.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Death6",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Death6.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Death7",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Death7.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Death8",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Death8.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F2_Death9",
+      "path": "textures/character_art/TrainersAnim_Frosset_F2_Death9.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Idle1",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Idle1.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Idle2",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Idle2.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Idle3",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Idle3.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Idle4",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Idle4.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Idle5",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Idle5.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Idle6",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Idle6.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Idle7",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Idle7.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Idle8",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Idle8.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Idle9",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Idle9.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Attack1",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Attack1.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Attack2",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Attack2.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Attack3",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Attack3.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Attack4",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Attack4.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Attack5",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Attack5.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Attack6",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Attack6.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Attack7",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Attack7.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Attack8",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Attack8.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Attack9",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Attack9.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Hurt1",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Hurt1.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Hurt2",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Hurt2.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Hurt3",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Hurt3.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Cast1",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Cast1.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Cast2",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Cast2.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Cast3",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Cast3.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Cast4",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Cast4.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Cast5",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Cast5.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Cast6",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Cast6.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Cast7",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Cast7.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Cast8",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Cast8.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Cast9",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Cast9.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Death1",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Death1.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Death2",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Death2.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Death3",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Death3.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Death4",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Death4.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Death5",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Death5.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Death6",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Death6.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Death7",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Death7.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Death8",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Death8.png"
+    },
+    {
+      "id": "TrainersAnim_Frosset_F3_Death9",
+      "path": "textures/character_art/TrainersAnim_Frosset_F3_Death9.png"
     }
   ],
   "upgrades": [

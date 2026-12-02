@@ -2,7 +2,7 @@
   "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
   "cards": [
     {
-      "id": "SpikeOfMarking", //just in case I don't actually fully understand how Proscription is typically used.
+      "id": "SpikeOfMarking",
       "names": {
         "english": "Spike Of Proscription"
       },
@@ -22,7 +22,6 @@
       "card_art": "@SpikeOfMarkingCardArt",
       "pools": [
         "MegaPool"
-        //"UnitsPyreborneBannerReplacementMutator"
       ],
       "traits": [
         "@SpikeOfMarking.traits0",
@@ -65,8 +64,7 @@
           "status": "@mark",
           "count": 0
         }
-      ],
-      "applied_vfx": "@SpikeOfMarking.effects0.appliedVFX"
+      ]
     }
   ],
   "game_objects": [
@@ -88,10 +86,34 @@
   ],
   "vfxs": [
     {
-      "id": "SpikeOfMarking.effects0.appliedVFX",
+      "id": "TrainersVfxR04ForgeCannon",
       "vfx_left": {
-        "asset_name": "Assets/VFX/Spells/Pyreborne/PyreSpike/FX_Pyrespike.prefab",
-        "asset_guid": "0a156ce7aa0e9c64499194e06696d5a5"
+        "asset_name": "Assets/VFX/Abilities/FireBreathing/FX_FirebreathingDamage.prefab",
+        "asset_guid": "93b2cce9098a9cf41a78e1a32a659ebb"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR04ForgeShift",
+      "vfx_left": {
+        "asset_name": "Assets/FX/FX_MetalStoneImpact_PS.prefab",
+        "asset_guid": "a73a73d5c9eeb1e4ea72b5831b39bf0b"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR04ImplingStrike",
+      "vfx_left": {
+        "asset_name": "Assets/FX/FX_FireSpellImpact_PS.prefab",
+        "asset_guid": "8cf67fd667051b649b76811fe44a4577"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "TrainersVfxR04RoyalStrike",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/DamageFX/FireDamage/FX_FlameImpact_PS.prefab",
+        "asset_guid": "3264e2908c5ba3549a14df8cb8e8e37d"
       },
       "spawn_location": "character_center"
     }

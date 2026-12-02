@@ -728,7 +728,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonParriotForm1ElementalConversionAbility"
+      "ability": "@TrainersPocketMonParriotForm1ElementalConversionAbility",
+      "impact_vfx": "@TrainersVfxR08_V019",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V018"
     },
     {
       "id": "TrainersPocketMonChameleonForm1Character",
@@ -755,6 +758,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonChameleonForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonChameleonForm1ReconcileSpawn",
         "@TrainersPocketMonChameleonForm1EarnEXP",
         "@TrainersPocketMonChameleonForm1ReconcileCelebrate",
@@ -763,7 +767,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonChameleonForm1ChargedSapAbility"
+      "ability": "@TrainersPocketMonChameleonForm1ChargedSapAbility",
+      "impact_vfx": "@TrainersVfxR08_V134",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonChameleonForm2Character",
@@ -790,6 +796,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonChameleonForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonChameleonForm2ReconcileSpawn",
         "@TrainersPocketMonChameleonForm2EarnEXP",
         "@TrainersPocketMonChameleonForm2ReconcileCelebrate",
@@ -798,7 +805,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonChameleonForm2ChargedSapAbility"
+      "ability": "@TrainersPocketMonChameleonForm2ChargedSapAbility",
+      "impact_vfx": "@TrainersVfxR08_V134",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonChameleonForm3Character",
@@ -825,6 +834,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonChameleonForm3CharacterR12MeleeSfx",
         "@TrainersPocketMonChameleonForm3ReconcileSpawn",
         "@TrainersPocketMonChameleonForm3EarnEXP",
         "@TrainersPocketMonChameleonForm3ReconcileCelebrate",
@@ -834,7 +844,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonChameleonForm3ChargedSapAbility"
+      "ability": "@TrainersPocketMonChameleonForm3ChargedSapAbility",
+      "impact_vfx": "@TrainersVfxR08_V134",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonYetiForm1Character",
@@ -857,6 +869,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonYetiForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonYetiForm1ReconcileSpawn",
         "@TrainersPocketMonYetiForm1EarnEXP",
         "@TrainersPocketMonYetiForm1ReconcileCelebrate",
@@ -864,7 +877,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonYetiForm2Character",
@@ -887,6 +902,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonYetiForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonYetiForm2ReconcileSpawn",
         "@TrainersPocketMonYetiForm2EarnEXP",
         "@TrainersPocketMonYetiForm2ReconcileCelebrate",
@@ -894,7 +910,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonYetiForm3Character",
@@ -917,6 +935,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonYetiForm3CharacterR12MeleeSfx",
         "@TrainersPocketMonYetiForm3ReconcileSpawn",
         "@TrainersPocketMonYetiForm3EarnEXP",
         "@TrainersPocketMonYetiForm3ReconcileCelebrate",
@@ -924,7 +943,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonForgeSnailForm1Character",
@@ -956,7 +977,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonForgeSnailForm1ActiveAbility"
+      "ability": "@TrainersPocketMonForgeSnailForm1ActiveAbility",
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V307"
     },
     {
       "id": "TrainersPocketMonForgeSnailForm2Character",
@@ -988,7 +1012,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonForgeSnailForm2ActiveAbility"
+      "ability": "@TrainersPocketMonForgeSnailForm2ActiveAbility",
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V307"
     },
     {
       "id": "TrainersPocketMonForgeSnailForm3Character",
@@ -1020,7 +1047,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonForgeSnailForm3ActiveAbility"
+      "ability": "@TrainersPocketMonForgeSnailForm3ActiveAbility",
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V307"
     },
     {
       "id": "TrainersPocketMonDragonWhelpForm1Character",
@@ -1050,7 +1080,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonDragonWhelpForm1FlightAbility"
+      "ability": "@TrainersPocketMonDragonWhelpForm1FlightAbility",
+      "impact_vfx": "@TrainersVfxR08_V019",
+      "projectile_vfx": "@TrainersVfxR08_V018",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonDragonFireForm1Character",
@@ -1081,7 +1114,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonDragonFireForm1FlightAbility"
+      "ability": "@TrainersPocketMonDragonFireForm1FlightAbility",
+      "impact_vfx": "@TrainersVfxR08_V121",
+      "projectile_vfx": "@TrainersVfxR08_V177",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonDragonIceForm1Character",
@@ -1116,7 +1152,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonDragonIceForm1FlightAbility"
+      "ability": "@TrainersPocketMonDragonIceForm1FlightAbility",
+      "impact_vfx": "@TrainersVfxR08_V019",
+      "projectile_vfx": "@TrainersVfxR08_V005",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonDragonElectricForm1Character",
@@ -1151,7 +1190,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonDragonElectricForm1FlightAbility"
+      "ability": "@TrainersPocketMonDragonElectricForm1FlightAbility",
+      "impact_vfx": "@TrainersVfxR08_V019",
+      "projectile_vfx": "@TrainersVfxR08_V092",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonDragonWaterForm1Character",
@@ -1182,7 +1224,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonDragonWaterForm1FlightAbility"
+      "ability": "@TrainersPocketMonDragonWaterForm1FlightAbility",
+      "impact_vfx": "@TrainersVfxR08_V108",
+      "projectile_vfx": "@TrainersVfxR08_V209",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonDragonPlantForm1Character",
@@ -1217,7 +1262,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonDragonPlantForm1FlightAbility"
+      "ability": "@TrainersPocketMonDragonPlantForm1FlightAbility",
+      "impact_vfx": "@TrainersVfxR08_V066",
+      "projectile_vfx": "@TrainersVfxR08_V309",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonDragonShadowForm1Character",
@@ -1252,7 +1300,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonDragonShadowForm1FlightAbility"
+      "ability": "@TrainersPocketMonDragonShadowForm1FlightAbility",
+      "impact_vfx": "@TrainersVfxR08_V108",
+      "projectile_vfx": "@TrainersVfxR08_V090",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonDragonLightForm1Character",
@@ -1283,7 +1334,10 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonDragonLightForm1FlightAbility"
+      "ability": "@TrainersPocketMonDragonLightForm1FlightAbility",
+      "impact_vfx": "@TrainersVfxR08_V019",
+      "projectile_vfx": "@TrainersVfxR08_V018",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonParriotForm1CharacterWildNoAbility",
@@ -1315,7 +1369,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V019",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V018"
     },
     {
       "id": "TrainersPocketMonChameleonForm1CharacterWildNoAbility",
@@ -1342,6 +1399,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonChameleonForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonChameleonForm1ReconcileSpawn",
         "@TrainersPocketMonChameleonForm1EarnEXP",
         "@TrainersPocketMonChameleonForm1ReconcileCelebrate",
@@ -1351,7 +1409,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V134",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonChameleonForm2CharacterWildNoAbility",
@@ -1378,6 +1438,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonChameleonForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonChameleonForm2ReconcileSpawn",
         "@TrainersPocketMonChameleonForm2EarnEXP",
         "@TrainersPocketMonChameleonForm2ReconcileCelebrate",
@@ -1387,7 +1448,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V134",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonChameleonForm3CharacterWildNoAbility",
@@ -1414,6 +1477,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonChameleonForm3CharacterR12MeleeSfx",
         "@TrainersPocketMonChameleonForm3ReconcileSpawn",
         "@TrainersPocketMonChameleonForm3EarnEXP",
         "@TrainersPocketMonChameleonForm3ReconcileCelebrate",
@@ -1424,7 +1488,9 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V134",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonForgeSnailForm1CharacterWildNoAbility",
@@ -1457,7 +1523,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V307"
     },
     {
       "id": "TrainersPocketMonForgeSnailForm2CharacterWildNoAbility",
@@ -1490,7 +1559,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V307"
     },
     {
       "id": "TrainersPocketMonForgeSnailForm3CharacterWildNoAbility",
@@ -1523,7 +1595,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": false,
+      "projectile_vfx": "@TrainersVfxR08_V307"
     },
     {
       "id": "TrainersPocketMonDragonWhelpForm1CharacterWildNoAbility",
@@ -1554,7 +1629,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V019",
+      "projectile_vfx": "@TrainersVfxR08_V018",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonDragonFireForm1CharacterWildNoAbility",
@@ -1586,7 +1664,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V121",
+      "projectile_vfx": "@TrainersVfxR08_V177",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonDragonIceForm1CharacterWildNoAbility",
@@ -1622,7 +1703,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V019",
+      "projectile_vfx": "@TrainersVfxR08_V005",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonDragonElectricForm1CharacterWildNoAbility",
@@ -1658,7 +1742,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V019",
+      "projectile_vfx": "@TrainersVfxR08_V092",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonDragonWaterForm1CharacterWildNoAbility",
@@ -1690,7 +1777,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V108",
+      "projectile_vfx": "@TrainersVfxR08_V209",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonDragonPlantForm1CharacterWildNoAbility",
@@ -1726,7 +1816,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V066",
+      "projectile_vfx": "@TrainersVfxR08_V309",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonDragonShadowForm1CharacterWildNoAbility",
@@ -1762,7 +1855,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V108",
+      "projectile_vfx": "@TrainersVfxR08_V090",
+      "attack_teleports_to_defender": false
     },
     {
       "id": "TrainersPocketMonDragonLightForm1CharacterWildNoAbility",
@@ -1794,7 +1890,10 @@
         "@TrainersPocketMon"
       ],
       "hide_in_logbook": true,
-      "prevent_abilities_from_equipment": true
+      "prevent_abilities_from_equipment": true,
+      "impact_vfx": "@TrainersVfxR08_V019",
+      "projectile_vfx": "@TrainersVfxR08_V018",
+      "attack_teleports_to_defender": false
     }
   ],
   "character_triggers": [
@@ -2304,21 +2403,24 @@
       "id": "TrainersPocketMonDragonFireForm1EntrySummon",
       "trigger": "on_spawn",
       "effects": [
-        "@TrainersPocketMonDragonFireForm1FloorEntryEffect"
+        "@TrainersPocketMonDragonFireForm1FloorEntryEffect",
+        "@TrainersPocketMonDragonFireForm1EntrySummonR12Sfx"
       ]
     },
     {
       "id": "TrainersPocketMonDragonIceForm1EntrySummon",
       "trigger": "on_spawn",
       "effects": [
-        "@TrainersPocketMonDragonIceForm1FloorEntryEffect"
+        "@TrainersPocketMonDragonIceForm1FloorEntryEffect",
+        "@TrainersPocketMonDragonIceForm1EntrySummonR12Sfx"
       ]
     },
     {
       "id": "TrainersPocketMonDragonElectricForm1EntrySummon",
       "trigger": "on_spawn",
       "effects": [
-        "@TrainersPocketMonDragonElectricForm1FloorEntryEffect"
+        "@TrainersPocketMonDragonElectricForm1FloorEntryEffect",
+        "@TrainersPocketMonDragonElectricForm1EntrySummonR12Sfx"
       ]
     },
     {
@@ -2326,28 +2428,32 @@
       "trigger": "on_spawn",
       "effects": [
         "@TrainersPocketMonDragonWaterForm1FloorEntryEffect",
-        "@TrainersPocketMonDragonWaterForm1FloorEntryCleanse"
+        "@TrainersPocketMonDragonWaterForm1FloorEntryCleanse",
+        "@TrainersPocketMonDragonWaterForm1EntrySummonR12Sfx"
       ]
     },
     {
       "id": "TrainersPocketMonDragonPlantForm1EntrySummon",
       "trigger": "on_spawn",
       "effects": [
-        "@TrainersPocketMonDragonPlantForm1FloorEntryEffect"
+        "@TrainersPocketMonDragonPlantForm1FloorEntryEffect",
+        "@TrainersPocketMonDragonPlantForm1EntrySummonR12Sfx"
       ]
     },
     {
       "id": "TrainersPocketMonDragonShadowForm1EntrySummon",
       "trigger": "on_spawn",
       "effects": [
-        "@TrainersPocketMonDragonShadowForm1FloorEntryEffect"
+        "@TrainersPocketMonDragonShadowForm1FloorEntryEffect",
+        "@TrainersPocketMonDragonShadowForm1EntrySummonR12Sfx"
       ]
     },
     {
       "id": "TrainersPocketMonDragonLightForm1EntrySummon",
       "trigger": "on_spawn",
       "effects": [
-        "@TrainersPocketMonDragonLightForm1FloorEntryEffect"
+        "@TrainersPocketMonDragonLightForm1FloorEntryEffect",
+        "@TrainersPocketMonDragonLightForm1EntrySummonR12Sfx"
       ]
     },
     {
@@ -2355,6 +2461,48 @@
       "trigger": "on_spawn",
       "effects": [
         "@TrainersPocketMonParriotForm1RestoreElementEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonChameleonForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonChameleonForm1CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonChameleonForm2CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonChameleonForm2CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonChameleonForm3CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonChameleonForm3CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonYetiForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonYetiForm1CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonYetiForm2CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonYetiForm2CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonYetiForm3CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonYetiForm3CharacterR12MeleeSfxEffect"
       ]
     }
   ],
@@ -2857,14 +3005,16 @@
       "name": "CardEffectDamage",
       "target_mode": "front_in_room",
       "target_team": "heroes",
-      "param_int": 10
+      "param_int": 10,
+      "applied_vfx": "@TrainersVfxR08_V203"
     },
     {
       "id": "TrainersPocketMonForgeSnailForm1ActiveDamage",
       "name": "CardEffectDamage",
       "target_mode": "front_in_room",
       "target_team": "heroes",
-      "param_int": 20
+      "param_int": 20,
+      "applied_vfx": "@TrainersVfxR08_V118"
     },
     {
       "id": "TrainersPocketMonForgeSnailForm2ResolveAdvance",
@@ -2878,14 +3028,16 @@
       "name": "CardEffectDamage",
       "target_mode": "front_in_room",
       "target_team": "heroes",
-      "param_int": 20
+      "param_int": 20,
+      "applied_vfx": "@TrainersVfxR08_V203"
     },
     {
       "id": "TrainersPocketMonForgeSnailForm2ActiveDamage",
       "name": "CardEffectDamage",
       "target_mode": "front_in_room",
       "target_team": "heroes",
-      "param_int": 50
+      "param_int": 50,
+      "applied_vfx": "@TrainersVfxR08_V118"
     },
     {
       "id": "TrainersPocketMonForgeSnailForm3ResolveAdvance",
@@ -2899,14 +3051,16 @@
       "name": "CardEffectDamage",
       "target_mode": "front_in_room",
       "target_team": "heroes",
-      "param_int": 30
+      "param_int": 30,
+      "applied_vfx": "@TrainersVfxR08_V203"
     },
     {
       "id": "TrainersPocketMonForgeSnailForm3ActiveDamage",
       "name": "CardEffectDamage",
       "target_mode": "front_in_room",
       "target_team": "heroes",
-      "param_int": 100
+      "param_int": 100,
+      "applied_vfx": "@TrainersVfxR08_V118"
     },
     {
       "id": "TrainersPocketMonForgeSnailForm1ActiveRetreat",
@@ -2954,7 +3108,8 @@
       "target_team": "heroes",
       "param_int": 2,
       "should_test": true,
-      "should_fail_to_cast_if_test_fails": true
+      "should_fail_to_cast_if_test_fails": true,
+      "applied_vfx": "@TrainersVfxR08_V008"
     },
     {
       "id": "TrainersPocketMonChameleonForm2ChargedSapEffect",
@@ -2963,7 +3118,8 @@
       "target_team": "heroes",
       "param_int": 2,
       "should_test": true,
-      "should_fail_to_cast_if_test_fails": true
+      "should_fail_to_cast_if_test_fails": true,
+      "applied_vfx": "@TrainersVfxR08_V008"
     },
     {
       "id": "TrainersPocketMonChameleonForm3ChargedSapEffect",
@@ -2972,39 +3128,48 @@
       "target_team": "heroes",
       "param_int": 2,
       "should_test": true,
-      "should_fail_to_cast_if_test_fails": true
+      "should_fail_to_cast_if_test_fails": true,
+      "applied_vfx": "@TrainersVfxR08_V008"
     },
     {
       "id": "TrainersPocketMonDragonWhelpForm1TeleportEffect",
-      "name": "CardEffectUnitAbilityTeleport"
+      "name": "CardEffectUnitAbilityTeleport",
+      "applied_to_self_vfx": "@TrainersVfxR08_V122"
     },
     {
       "id": "TrainersPocketMonDragonFireForm1TeleportEffect",
-      "name": "CardEffectUnitAbilityTeleport"
+      "name": "CardEffectUnitAbilityTeleport",
+      "applied_to_self_vfx": "@TrainersVfxR08_V122"
     },
     {
       "id": "TrainersPocketMonDragonIceForm1TeleportEffect",
-      "name": "CardEffectUnitAbilityTeleport"
+      "name": "CardEffectUnitAbilityTeleport",
+      "applied_to_self_vfx": "@TrainersVfxR08_V122"
     },
     {
       "id": "TrainersPocketMonDragonElectricForm1TeleportEffect",
-      "name": "CardEffectUnitAbilityTeleport"
+      "name": "CardEffectUnitAbilityTeleport",
+      "applied_to_self_vfx": "@TrainersVfxR08_V122"
     },
     {
       "id": "TrainersPocketMonDragonWaterForm1TeleportEffect",
-      "name": "CardEffectUnitAbilityTeleport"
+      "name": "CardEffectUnitAbilityTeleport",
+      "applied_to_self_vfx": "@TrainersVfxR08_V122"
     },
     {
       "id": "TrainersPocketMonDragonPlantForm1TeleportEffect",
-      "name": "CardEffectUnitAbilityTeleport"
+      "name": "CardEffectUnitAbilityTeleport",
+      "applied_to_self_vfx": "@TrainersVfxR08_V122"
     },
     {
       "id": "TrainersPocketMonDragonShadowForm1TeleportEffect",
-      "name": "CardEffectUnitAbilityTeleport"
+      "name": "CardEffectUnitAbilityTeleport",
+      "applied_to_self_vfx": "@TrainersVfxR08_V144"
     },
     {
       "id": "TrainersPocketMonDragonLightForm1TeleportEffect",
-      "name": "CardEffectUnitAbilityTeleport"
+      "name": "CardEffectUnitAbilityTeleport",
+      "applied_to_self_vfx": "@TrainersVfxR08_V122"
     },
     {
       "id": "TrainersPocketMonChameleonForm3ExtinguishDamage",
@@ -3109,19 +3274,99 @@
       "id": "TrainersPocketMonDragonWaterForm1FloorEntryCleanse",
       "name": "CardEffectTrainersWaterCleanse",
       "target_mode": "room",
-      "target_team": "monsters"
+      "target_team": "monsters",
+      "applied_vfx": "@TrainersVfxR08_V049"
     },
     {
       "id": "TrainersPocketMonParriotForm1ElementalConversionEffect",
       "name": "CardEffectTrainersElementalConversion",
       "target_mode": "room",
-      "target_team": "monsters"
+      "target_team": "monsters",
+      "applied_to_self_vfx": "@TrainersVfxR08_V082"
     },
     {
       "id": "TrainersPocketMonParriotForm1RestoreElementEffect",
       "name": "CardEffectTrainersParriotRestore",
       "target_mode": "self",
       "target_team": "monsters"
+    },
+    {
+      "id": "TrainersPocketMonChameleonForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 15
+    },
+    {
+      "id": "TrainersPocketMonChameleonForm2CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 15
+    },
+    {
+      "id": "TrainersPocketMonChameleonForm3CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 15
+    },
+    {
+      "id": "TrainersPocketMonYetiForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 16
+    },
+    {
+      "id": "TrainersPocketMonYetiForm2CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 16
+    },
+    {
+      "id": "TrainersPocketMonYetiForm3CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 16
+    },
+    {
+      "id": "TrainersPocketMonDragonFireForm1EntrySummonR12Sfx",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 26
+    },
+    {
+      "id": "TrainersPocketMonDragonIceForm1EntrySummonR12Sfx",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 27
+    },
+    {
+      "id": "TrainersPocketMonDragonElectricForm1EntrySummonR12Sfx",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 28
+    },
+    {
+      "id": "TrainersPocketMonDragonWaterForm1EntrySummonR12Sfx",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 29
+    },
+    {
+      "id": "TrainersPocketMonDragonPlantForm1EntrySummonR12Sfx",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 30
+    },
+    {
+      "id": "TrainersPocketMonDragonShadowForm1EntrySummonR12Sfx",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 31
+    },
+    {
+      "id": "TrainersPocketMonDragonLightForm1EntrySummonR12Sfx",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 32
     }
   ],
   "game_objects": [
@@ -3277,7 +3522,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 1.077,
+              "y": 0.946,
               "z": 0
             },
             "scale": {
@@ -3359,7 +3604,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 1.015,
+              "y": 0.863,
               "z": 0
             },
             "scale": {
@@ -3441,7 +3686,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.84,
+              "y": 0.745,
               "z": 0
             },
             "scale": {
@@ -3523,7 +3768,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.865,
+              "y": 0.71,
               "z": 0
             },
             "scale": {
@@ -3605,7 +3850,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 1.422,
+              "y": 1.261,
               "z": 0
             },
             "scale": {
@@ -4015,7 +4260,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 1.212,
+              "y": 1.011,
               "z": 0
             },
             "scale": {

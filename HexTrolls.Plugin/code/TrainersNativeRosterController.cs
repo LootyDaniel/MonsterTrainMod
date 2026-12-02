@@ -136,6 +136,7 @@ namespace HexTrolls.Plugin.code
         // The layout is NOT touched here: TrainersRosterZigZagLayout owns it.
         public static void OnLiveHudFrame()
         {
+            global::HexTrolls.Plugin.Plugin.EnsureTrainersRuntime();
             UpdateBattleTransition();
             if (!ready)
             {
@@ -1328,7 +1329,7 @@ namespace HexTrolls.Plugin.code
         // same card face, art, stats and upgrades that the game shows in Deck.
         // The grid is deliberately its own modal: invoking vanilla DeckScreen's
         // upgrade/purge modes would change the deck or discard our slot callback.
-        private static CardUI FindVanillaDeckCardPrefab()
+        internal static CardUI FindVanillaDeckCardPrefab()
         {
             if (canonicalDeckCardPrefab != null) return canonicalDeckCardPrefab;
             try
@@ -1356,7 +1357,7 @@ namespace HexTrolls.Plugin.code
                     if (candidate.GetComponentInParent<TrainersRosterSlotHud>() != null) continue;
                     bool inPicker = false;
                     for (Transform parent = candidate.transform; parent != null; parent = parent.parent)
-                        if (parent.name == "TrainersRosterNativePicker") { inPicker = true; break; }
+                        if (parent.name == "TrainersRosterNativePicker" || parent.name == "TrainersTradingCenter") { inPicker = true; break; }
                     if (inPicker) continue;
                     if (!candidate.gameObject.scene.IsValid())
                     {
@@ -1375,7 +1376,7 @@ namespace HexTrolls.Plugin.code
         // CardUIState is internal/not exposed by some MT2 reference sets.
         // Resolve the enum from CardUI.SetUIState at runtime so the project
         // compiles without directly naming the missing enum type.
-        private static void SetPickerCardUiState(CardUI cardUI)
+        internal static void SetPickerCardUiState(CardUI cardUI)
         {
             var setter = typeof(CardUI)
                 .GetMethods(BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance)
@@ -1637,7 +1638,7 @@ namespace HexTrolls.Plugin.code
                     TextAlignmentOptions.TopLeft);
         }
 
-        private static bool Eligible(CardState card)
+        internal static bool Eligible(CardState card)
         {
             if (card == null || card.IsChampionCard()) return false;
             var character = card.GetSpawnCharacterData();
@@ -1655,7 +1656,7 @@ namespace HexTrolls.Plugin.code
                    subtype.Key.EndsWith("-Subtype-TrainersPocketMon", StringComparison.OrdinalIgnoreCase))) ||
                  String.Equals(subtype.LocalizedName, "PocketMon", StringComparison.OrdinalIgnoreCase)));
         }
-        private static string DisplayName(CardState card)
+        internal static string DisplayName(CardState card)
         {
             try
             {
@@ -1697,7 +1698,7 @@ namespace HexTrolls.Plugin.code
             }
             return owner;
         }
-        private static int SlotOf(CardState card)
+        internal static int SlotOf(CardState card)
         {
             for (int i = 0; i < SlotCount; ++i) if (HasMarker(card,i)) return i;
             return -1;

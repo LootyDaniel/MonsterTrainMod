@@ -1,0 +1,56 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "map_nodes": [
+    {
+      "id": "TrainersTradingCenter",
+      "type": "trainers_trading_center",
+      "map_icon": "@TrainersTradingCenterMapSprite",
+      "minimap_icon": "@TrainersTradingCenterMinimapSprite",
+      "prefab": "@TrainersTradingCenterMapIcon",
+      "titles": {
+        "english": "Trading Center"
+      },
+      "descriptions": {
+        "english": "Trade PocketMon for other PocketMon of exactly equal combined levels."
+      },
+      "pools": [],
+      "is_banner_node": false
+    }
+  ],
+  "game_objects": [
+    {
+      "id": "TrainersTradingCenterMapIcon",
+      "type": "map_node_icon",
+      "extensions": {
+        "map_node_icon": {
+          "disabled_sprite": "@TrainersTradingCenterInactiveSprite",
+          "enabled_sprite": "@TrainersTradingCenterMapSprite",
+          "frozen_sprite": "@TrainersTradingCenterFrozenSprite",
+          "visited_sprite_disabled": "@TrainersTradingCenterVisitedSprite"
+        }
+      }
+    }
+  ],
+  "sprites": [
+    {
+      "id": "TrainersTradingCenterMapSprite",
+      "path": "textures/banners/TradingCenter_Enabled.png"
+    },
+    {
+      "id": "TrainersTradingCenterMinimapSprite",
+      "path": "textures/banners/TradingCenter_Enabled.png"
+    },
+    {
+      "id": "TrainersTradingCenterInactiveSprite",
+      "path": "textures/banners/TradingCenter_Disabled.png"
+    },
+    {
+      "id": "TrainersTradingCenterFrozenSprite",
+      "path": "textures/banners/TradingCenter_Frozen.png"
+    },
+    {
+      "id": "TrainersTradingCenterVisitedSprite",
+      "path": "textures/banners/TradingCenter_Visited.png"
+    }
+  ]
+}

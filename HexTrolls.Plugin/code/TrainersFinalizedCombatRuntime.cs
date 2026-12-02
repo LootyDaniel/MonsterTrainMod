@@ -97,9 +97,42 @@ namespace HexTrolls.Plugin.code
             __0=(int)Math.Min(int.MaxValue,Math.Floor(__0*(1+freeze*perStack)));
             __state=true;
         }
-        private static void AfterDirectDamage(ref IEnumerator __result, CharacterState __1, bool __state)
+        private static void AfterDirectDamage(ref IEnumerator __result, CharacterState __1, CombatManager.ApplyDamageToTargetParameters __2, bool __state)
         {
-            if(__state && __result!=null)__result=AfterDirectDamageCompletes(__result,__1);
+            if(__result==null)return;
+            if(__state)__result=AfterDirectDamageCompletes(__result,__1);
+            // This is the actual native direct-hit coroutine, not an attack-stat query or spell preview.
+            CharacterState attacker=__2.selfTarget;
+            if(__1!=null && attacker!=null && !__1.PreviewMode && !attacker.PreviewMode && attacker.IsAlive
+                && __2.damageType.ToString().IndexOf("DirectAttack",StringComparison.OrdinalIgnoreCase)>=0 && IsShadowBallUser(attacker))
+                __result=ShadowBallBeforeHit(__result,attacker,__1);
+        }
+        private static bool IsShadowBallUser(CharacterState unit)
+        {
+            try
+            {
+                var data=unit.GetSourceCharacterData();
+                if(data==null)return false;
+                string name=(data.name??"")+" "+(data.GetName()??"");
+                return name.IndexOf("TrainersPocketMonVampirantForm",StringComparison.OrdinalIgnoreCase)>=0 ||
+                    name.IndexOf("TrainersPocketMonUmbrabeakForm",StringComparison.OrdinalIgnoreCase)>=0 ||
+                    name.IndexOf("037 Vampant",StringComparison.OrdinalIgnoreCase)>=0 ||
+                    name.IndexOf("038 Vampirant",StringComparison.OrdinalIgnoreCase)>=0 ||
+                    name.IndexOf("039 Vamprincant",StringComparison.OrdinalIgnoreCase)>=0 ||
+                    name.IndexOf("021 Shadebeak",StringComparison.OrdinalIgnoreCase)>=0 ||
+                    name.IndexOf("022 Shadowbeak",StringComparison.OrdinalIgnoreCase)>=0 ||
+                    name.IndexOf("023 Umbrabeak",StringComparison.OrdinalIgnoreCase)>=0;
+            }
+            catch{return false;}
+        }
+        private static IEnumerator ShadowBallBeforeHit(IEnumerator original,CharacterState caster,CharacterState target)
+        {
+            try
+            {
+                yield return TrainersShadowBallR10.Play(caster,target,false);
+                while(original.MoveNext())yield return original.Current;
+            }
+            finally{(original as IDisposable)?.Dispose();}
         }
         private static IEnumerator AfterDirectDamageCompletes(IEnumerator original,CharacterState victim)
         {

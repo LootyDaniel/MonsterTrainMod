@@ -1,0 +1,13 @@
+TRAINERS VFX EXPORT — diagnostic build
+
+Baseline: CascadeSlam_NativeVFX. Previous runtime donor watcher disabled; existing JSON including all eight direct fire assignments retained. No new VFX assigned.
+
+1. Build and deploy the project as usual.
+2. Launch Monster Train 2 and reach the main menu or run map (outside combat).
+3. Search BepInEx LogOutput.log for [TrainersVFXExport] Complete.
+4. Send both CSV files from BepInEx/config/TrainersVFX/: VFX_References.csv and VFX_AddressableKeys.csv.
+5. If export fails, send the log.
+
+VFX_References.csv reports loaded card, character, effect and other recognized data objects, including unset slots and found asset references. VFX_AddressableKeys.csv is an optional named-key inventory; names are not verified playable prefabs. Neither output is guaranteed to enumerate every game asset or prove actual playback. No assets instantiated by exporter.
+
+Source and ZIP integrity checked; not compiled or tested in Monster Train 2 here.

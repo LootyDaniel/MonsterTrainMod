@@ -651,6 +651,37 @@ namespace HexTrolls.Plugin.code
         }
 
         // Reuse the exact same saved-level interpretation for Celebrate evolution.
+        // Initialize a detached, newly generated trader card with exactly its advertised
+        // Level and zero EXP. Never call this on an existing player card.
+        internal static bool TryInitializeTradeCard(CardState card, string shortCardId, int level)
+        {
+            if (card == null || level < 1 || level > 1000 ||
+                !TrainersPocketMonCatalog.TryFind(shortCardId, out var form) ||
+                !TryBuildUpgradeCatalog(out var catalog, null)) return false;
+            var mods = card.GetCardStateModifiers();
+            var upgrades = GetSavedUpgrades(mods);
+            if (upgrades == null || upgrades.IsReadOnly) return false;
+            string bonusName = "TrainersPocketMon" + form.Line + "Form" + form.Stage + "LevelStatBonus";
+            var registry = Railend.GetContainer().GetInstance<IRegister<CardUpgradeData>>();
+            if (registry == null || !registry.TryGetValue(MyPluginInfo.PLUGIN_GUID + "-Upgrade-" + bonusName, out var bonus) || bonus == null ||
+                !catalog.Templates.TryGetValue("TrainersLevelBaseMarker", out var marker)) return false;
+            string baseId = catalog.RuntimeIds["TrainersLevelBaseMarker"];
+            for (int i = upgrades.Count - 1; i >= 0; --i)
+            {
+                string id = upgrades[i]?.GetCardUpgradeDataId();
+                if (id != null && (id == baseId || catalog.LevelIds.Contains(id) || catalog.ExpBits.ContainsKey(id)))
+                    upgrades.RemoveAt(i);
+            }
+            var baseState = new CardUpgradeState(); baseState.Setup(marker, false, false); mods.AddUpgrade(baseState);
+            for (int i = 1; i < level; ++i)
+            {
+                var state = new CardUpgradeState(); state.Setup(bonus, false, false); mods.AddUpgrade(state);
+            }
+            card.UpdateCardBodyText();
+            return TryReadSavedLevel(card, out int saved) && saved == level &&
+                ReadStoredExp(GetSavedUpgrades(mods), catalog) == 0;
+        }
+
         internal static bool TryReadSavedLevel(CardState card, out int level)
         {
             level = 1;

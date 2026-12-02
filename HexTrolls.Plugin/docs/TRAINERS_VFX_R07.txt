@@ -1,0 +1,8 @@
+R07 direct VFX references
+Base: R06 Live Runtime Fix. Wisp and allied starter logic untouched.
+R06 log: 6 character and 3 effect fields updated, 42 runtime keys; most selections unresolved.
+R07: 645 new direct JSON fields + 9 existing R04 fields = 654 unique assignments; 45 new VFX definitions. Includes 32 previously omitted projectile fields.
+Shared effect IDs with conflicting requests: 16; first workbook selection retained (elemental/attack effect first, before Flight). See CSV for exact mapping.
+No runtime VFX mutation watcher attached. Read-only VFX exporter retained.
+The workbook R04 is the selection reference; CSV records exact implementation. No in-game playback or compilation verification.
+Some Pyre/boss effects may be visually unsuitable; review with gameplay feedback.

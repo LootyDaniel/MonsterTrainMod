@@ -22,7 +22,22 @@ namespace HexTrolls.Plugin.code
             public MapNodeData GetValue() => ScriptableObject.CreateInstance<TrainersCenterNode>();
         }
 
+        public sealed class TradingFactory : IFactory<MapNodeData>
+        {
+            public string FactoryKey => "trainers_trading_center";
+            public MapNodeData GetValue()
+            {
+                var node = ScriptableObject.CreateInstance<TrainersCenterNode>();
+                node.trading = true;
+                return node;
+            }
+        }
         internal static TrainersCenterNode Template;
+        internal static TrainersCenterNode TradingTemplate;
+        private bool trading;
+        private static readonly Dictionary<MapNodeData, TrainersCenterNode> tradingCopies = new();
+        private static Sprite[] tradingSprites;
+        private static bool tradingIconConfigured;
         private MapNodeData originalBanner;
         private static readonly Dictionary<MapNodeData, TrainersCenterNode> copies = new();
         private static readonly HashSet<string> warnings = new();
@@ -38,15 +53,22 @@ namespace HexTrolls.Plugin.code
             centerSprites = new[] { enabled, disabled, frozen, visited };
             EnsureMapIcon();
         }
-
-        private static void EnsureMapIcon()
+        internal static void SetTradingSprites(Sprite enabled, Sprite disabled, Sprite frozen, Sprite visited)
         {
-            if (iconConfigured || Template == null || centerSprites == null || centerSprites.Length != 4) return;
-            for (int i = 0; i < centerSprites.Length; i++)
-                if (centerSprites[i] == null) return;
+            tradingSprites = new[] { enabled, disabled, frozen, visited };
+            EnsureMapIcon(true);
+        }
+
+        private static void EnsureMapIcon(bool trade = false)
+        {
+            var template = trade ? TradingTemplate : Template;
+            var sprites = trade ? tradingSprites : centerSprites;
+            if ((trade ? tradingIconConfigured : iconConfigured) || template == null || sprites == null || sprites.Length != 4) return;
+            for (int i = 0; i < sprites.Length; i++)
+                if (sprites[i] == null) return;
             try
             {
-                var prefab = Template.GetMapIconPrefab();
+                var prefab = template.GetMapIconPrefab();
                 if (prefab == null) return;
                 string[] paths = { "Art root/IconSprite_Enabled", "Art root/IconSprite_Disabled",
                     "Art root/IconSprite_Frozen", "Art root/IconSprite_Visited_Disabled" };
@@ -68,13 +90,13 @@ namespace HexTrolls.Plugin.code
                 {
                     var image = images[i];
                     image.material = null;
-                    image.sprite = centerSprites[i];
+                    image.sprite = sprites[i];
                     image.overrideSprite = null;
                     image.type = Image.Type.Simple;
                     image.preserveAspect = true;
                     image.color = Color.white;
                 }
-                iconConfigured = true;
+                if (trade) tradingIconConfigured = true; else iconConfigured = true;
                 Plugin.Logger.LogInfo("[TrainerCenter] Compact RGBA map icon configured.");
             }
             catch (Exception ex) { WarnOnce("Center icon configuration failed: " + ex); }
@@ -92,16 +114,20 @@ namespace HexTrolls.Plugin.code
         internal static bool OwnsProtocol(SaveManager save) => save != null &&
             !save.PreviewMode && TrainersRosterProtocol.OwnsArtifact(save, out _);
 
-        internal static TrainersCenterNode ForBanner(MapNodeData original)
+        internal static TrainersCenterNode ForBanner(MapNodeData original, bool trade)
         {
-            if (Template == null || original == null) return null;
-            EnsureMapIcon();
-            if (!copies.TryGetValue(original, out var node) || node == null)
+            trade = trade && TradingTemplate != null;
+            var template = trade ? TradingTemplate : Template;
+            var cache = trade ? tradingCopies : copies;
+            if (template == null || original == null) return null;
+            EnsureMapIcon(trade);
+            if (!cache.TryGetValue(original, out var node) || node == null)
             {
-                node = UnityEngine.Object.Instantiate(Template);
-                node.name = Template.name + "_" + original.name;
+                node = UnityEngine.Object.Instantiate(template);
+                node.trading = trade;
+                node.name = template.name + "_" + original.name;
                 node.originalBanner = original;
-                copies[original] = node;
+                cache[original] = node;
             }
             return node;
         }
@@ -172,7 +198,7 @@ namespace HexTrolls.Plugin.code
             return $"TrainersCenterVisit_{location.Distance:D2}_{branch + 1}_{index}";
         }
 
-        private static CardState Anchor(SaveManager save) => save?.GetDeckState()?.FirstOrDefault(c => c != null && c.IsChampionCard());
+        internal static CardState Anchor(SaveManager save) => save?.GetDeckState()?.FirstOrDefault(c => c != null && c.IsChampionCard());
         internal static bool HasVisitStorage(RewardState.Location location, SaveManager save)
         {
             string key = VisitKey(location);
@@ -200,6 +226,22 @@ namespace HexTrolls.Plugin.code
         {
             if (!CanBeTriggered(location, saveManager)) { callback?.Invoke(); return; }
             awarding = true;
+            if (trading)
+            {
+                try
+                {
+                    if (TrainersTradingCenter.Open(location, saveManager, committed =>
+                    {
+                        try { if (committed) base.TriggerNode(location, saveManager, screenManager, null); }
+                        catch (Exception ex) { Plugin.Logger.LogError("[TradingCenter] Native completion: " + ex); }
+                        finally { awarding = false; callback?.Invoke(); }
+                    })) return;
+                }
+                catch (Exception ex) { Plugin.Logger.LogError("[TradingCenter] Open failed: " + ex); }
+                awarding = false;
+                callback?.Invoke();
+                return;
+            }
             try
             {
                 int ring = location.Distance + 1; // Game map distance is zero-based.
@@ -242,7 +284,7 @@ namespace HexTrolls.Plugin.code
                         if (ownSlot) __result.RemoveAt(i);
                         continue;
                     }
-                    var replacement = TrainersCenterNode.ForBanner(entry.data);
+                    var replacement = TrainersCenterNode.ForBanner(entry.data, TrainersTradingCenter.IsTradingSlot(entry.location, saveManager, entry.data));
                     if (replacement == null)
                     {
                         if (ownSlot) __result.RemoveAt(i);

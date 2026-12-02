@@ -226,6 +226,8 @@ namespace HexTrolls.Plugin.code
         {
             if (!TestEffect(e,a,c)) yield break;
             string type=TrainersFinalizedParameters.ParamStr(e);
+            // Floor-entry visual only; normal attacks never call this effect.
+            yield return TrainersDragonBreathVfx.Play(a.selfTarget,a.targets,type);
             foreach(CharacterState enemy in a.targets)
             {
                 if(enemy==null||!enemy.IsAlive)continue;

@@ -1,0 +1,69 @@
+Creature,Character ID,Element,Attack classification,Review status,Movement,Projectile rule,Notes
+001 Cuttlet,TrainersPocketMonCuttlfishForm1Character,Water,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+002 Cthulet,TrainersPocketMonCuttlfishForm2Character,Water,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+003 Cthulhuttle,TrainersPocketMonCuttlfishForm3Character,Water,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+004 Hyana,TrainersPocketMonHyenaForm1Character,Shadow,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+005 Gnall,TrainersPocketMonHyenaForm2Character,Shadow,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+006 Bloodworm,TrainersPocketMonBloodWormForm1Character,Shadow,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+007 Fiendworm,TrainersPocketMonBloodWormForm2Character,Shadow,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+008 Snapdino,TrainersPocketMonSnapsaurusForm1Character,Plant,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+009 Snapasaur,TrainersPocketMonSnapsaurusForm2Character,Plant,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+010 Snaphydra,TrainersPocketMonSnapsaurusForm3Character,Plant,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+011 Teslasaurus,TrainersPocketMonTeslasaurusForm1Character,Electric,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+012 Teslasaurus 2,TrainersPocketMonTeslasaurusForm2Character,Electric,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+013 Teslasaurus 3,TrainersPocketMonTeslasaurusForm3Character,Electric,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+014 Garhound,TrainersPocketMonGarhoundForm1Character,Fire,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+015 Gargound,TrainersPocketMonGarhoundForm2Character,Fire,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+016 Gargahound,TrainersPocketMonGarhoundForm3Character,Fire,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+017 Firewary,TrainersPocketMonFirearyForm1Character,Fire,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+018 Frostout,TrainersPocketMonFrossetForm1Character,Ice,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+019 Freeztout,TrainersPocketMonFrossetForm2Character,Ice,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+020 Froztout,TrainersPocketMonFrossetForm3Character,Ice,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+021 Shadebeak,TrainersPocketMonUmbrabeakForm1Character,Shadow,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+022 Shadowbeak,TrainersPocketMonUmbrabeakForm2Character,Shadow,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+023 Umbrabeak,TrainersPocketMonUmbrabeakForm3Character,Shadow,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+024 Magmath,TrainersPocketMonMagmothForm1Character,Fire,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+025 Magmythic,TrainersPocketMonMagmothForm2Character,Fire,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+026 Frostrog,TrainersPocketMonChilloadForm1Character,Ice,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+027 Tridentworm,TrainersPocketMonDragonMothForm1Character,Plant,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+028 Tridentcoon,TrainersPocketMonDragonMothForm2Character,Plant,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+029 Yangmoth,TrainersPocketMonDragonMothForm3Character,Plant,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+030 Leafshrew,TrainersPocketMonLeafshrewForm1Character,Plant,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+031 Plantgolin,TrainersPocketMonLeafshrewForm2Character,Plant,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+032 Traininshrimp,TrainersPocketMonManshrimpForm1Character,Water,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+033 Challenshrimp,TrainersPocketMonManshrimpForm2Character,Water,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+034 Champishrimp,TrainersPocketMonManshrimpForm3Character,Water,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+035 Vipercoil,TrainersPocketMonJourmancoilForm1Character,Electric,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+036 Jourmancoil,TrainersPocketMonJourmancoilForm2Character,Electric,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+037 Vampant,TrainersPocketMonVampirantForm1Character,Shadow,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+038 Vampirant,TrainersPocketMonVampirantForm2Character,Shadow,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+039 Vamprincant,TrainersPocketMonVampirantForm3Character,Shadow,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+040 Parriot,TrainersPocketMonParriotForm1Character,Normal,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+041 Chameleon,TrainersPocketMonChameleonForm1Character,Electric,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+042 Chameleon 2,TrainersPocketMonChameleonForm2Character,Electric,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+043 Chameleon 3,TrainersPocketMonChameleonForm3Character,Electric,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+044 Notyeti,TrainersPocketMonYetiForm1Character,Ice,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+045 Ryeti,TrainersPocketMonYetiForm2Character,Ice,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+046 Alyeti,TrainersPocketMonYetiForm3Character,Ice,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+047 Smelt Snail,TrainersPocketMonForgeSnailForm1Character,Fire,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+048 Temper Snail,TrainersPocketMonForgeSnailForm2Character,Fire,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+049 Forgewhelk,TrainersPocketMonForgeSnailForm3Character,Fire,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+050 Dragon Whelp,TrainersPocketMonDragonWhelpForm1Character,Normal,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+051 Cindarus,TrainersPocketMonDragonFireForm1Character,Fire,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+052 Cryomight,TrainersPocketMonDragonIceForm1Character,Ice,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+053 Ryujin,TrainersPocketMonDragonElectricForm1Character,Electric,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+054 Aquarion,TrainersPocketMonDragonWaterForm1Character,Water,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+055 DragonPlant,TrainersPocketMonDragonPlantForm1Character,Plant,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+056 Fellfnir,TrainersPocketMonDragonShadowForm1Character,Shadow,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+057 Lumicia,TrainersPocketMonDragonLightForm1Character,Light,Ranged,CONFIRMED,Stationary,Required,No additional instructions
+058 Shield Wisp,TrainersPocketMonShieldWispForm1Character,Light,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+059 Spear Wisp,TrainersPocketMonSpearWispForm1Character,Light,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+060 Sentry Wisp,TrainersPocketMonSentryWispForm1Character,Light,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+061 Gassy Whelp,TrainersPocketMonGassyWhelpForm1Character,Fire,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+062 Gas Dragon,TrainersPocketMonGassyWhelpForm2Character,Fire,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+063 Blade Spider,TrainersPocketMonBladeSpiderForm1Character,Plant,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+064 Reaper Spider,TrainersPocketMonBladeSpiderForm2Character,Plant,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+065 Favored Impling,TrainersPocketMonFavoredImplingForm1Character,Fire,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+066 Royal Imp,TrainersPocketMonFavoredImplingForm2Character,Fire,Melee,CONFIRMED,Normal melee approach,None,No additional instructions
+067 Wax,TrainersPocketMonWaxForm1Character,Fire,Melee,CONFIRMED,Normal melee approach,None,No additional instructions; placeholder art only
+068 Waxor,TrainersPocketMonWaxForm2Character,Fire,Melee,CONFIRMED,Normal melee approach,None,No additional instructions; placeholder art only

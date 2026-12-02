@@ -40,6 +40,7 @@ namespace HexTrolls.Plugin.code
         private const string Level = "hextrolls.plugin_level";
         private const string Exp = "hextrolls.plugin_exp";
         private static bool busy;
+        internal static bool FusionInProgress => busy;
         private static int cleanupGeneration = -1;
         internal static bool HandCleanupBusy => busy || cleanupGeneration == TrainersNativeRosterController.BattleGeneration;
         private static readonly MethodInfo Clone = typeof(object).GetMethod("MemberwiseClone", Flags);
@@ -313,6 +314,7 @@ namespace HexTrolls.Plugin.code
                 else AllGameManagers.Instance.GetCombatManager().StartCoroutine(FinishExhaustAfterPlay(room,fused,cards,firstCard,secondCard,played,generation));
                 var point=fused.GetSpawnPoint(false);
                 if(point!=null && point.GetIndexInRoom()!=index) room.RearrangeCharacter(Team.Type.Monsters,point.GetIndexInRoom(),index);
+                TrainersCustomSfx.PlaySentry(fused);
                 HexTrolls.Plugin.Plugin.Logger.LogInfo("[TrainersFuse] Sentry Wisp created at Level "+combinedLevel+"; both component cards locked for this battle; native pile cleanup scheduled.");
             }
             finally { busy=false; }

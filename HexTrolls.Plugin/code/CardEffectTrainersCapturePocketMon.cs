@@ -142,6 +142,16 @@ namespace HexTrolls.Plugin.code
                 yield break;
             }
 
+            // All four capsules share this cosmetic throw/capture effect. Only validated real captures play it.
+            TrainersCustomSfx.Play(4);
+            yield return TrainersCustomCombatVfx.Capture(captured.Unit, state.GetParamInt());
+            if (!TrainersPocketMonCapture.StillEligible(captured))
+            {
+                TrainersPocketMonCapture.RollbackAddedCard(save, addedCard);
+                TrainersPocketMonCapture.Warn("Capture reversed: target no longer eligible after the capsule animation.");
+                yield break;
+            }
+
             // Native despawn is a coroutine and Unity may retain its CharacterState
             // scene object until a subsequent cleanup step. v1.6 incorrectly used
             // FindObjectsOfType<CharacterState>() as its success condition: the

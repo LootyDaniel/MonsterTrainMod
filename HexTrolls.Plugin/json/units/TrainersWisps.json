@@ -144,6 +144,8 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonShieldWispForm1CharacterR12MeleeSfx",
+        "@TrainersPocketMonShieldWispForm1CharacterR09SfxSummon",
         "@TrainersPocketMonShieldWispForm1ReconcileSpawn",
         "@TrainersPocketMonShieldWispForm1EarnEXP",
         "@TrainersPocketMonShieldWispForm1ReconcileCelebrate",
@@ -152,7 +154,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "grafted_equipment": "@TrainersLightShieldCard"
+      "grafted_equipment": "@TrainersLightShieldCard",
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonSpearWispForm1Character",
@@ -179,6 +183,8 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonSpearWispForm1CharacterR12MeleeSfx",
+        "@TrainersPocketMonSpearWispForm1CharacterR09SfxSummon",
         "@TrainersPocketMonSpearWispForm1ReconcileSpawn",
         "@TrainersPocketMonSpearWispForm1EarnEXP",
         "@TrainersPocketMonSpearWispForm1ReconcileCelebrate",
@@ -187,7 +193,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "grafted_equipment": "@TrainersLightSpearCard"
+      "grafted_equipment": "@TrainersLightSpearCard",
+      "impact_vfx": "@TrainersVfxR08_V134",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonSentryWispForm1Character",
@@ -209,11 +217,16 @@
           "count": 1
         }
       ],
-      "triggers": [],
+      "triggers": [
+        "@TrainersPocketMonSentryWispForm1CharacterR12MeleeSfx",
+        "@TrainersPocketMonSentryWispForm1CharacterR09SfxSummon"
+      ],
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "grafted_equipment": "@TrainersLightForceCard"
+      "grafted_equipment": "@TrainersLightForceCard",
+      "impact_vfx": "@TrainersVfxR08_V134",
+      "attack_teleports_to_defender": true
     }
   ],
   "character_triggers": [
@@ -271,6 +284,48 @@
       "trigger": "on_spawn",
       "effects": [
         "@TrainersPocketMonSpearWispForm1FuseEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonShieldWispForm1CharacterR09SfxSummon",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonShieldWispForm1CharacterR09SfxSummonEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1CharacterR09SfxSummon",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonSpearWispForm1CharacterR09SfxSummonEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonSentryWispForm1CharacterR09SfxSummon",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonSentryWispForm1CharacterR09SfxSummonEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonShieldWispForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonShieldWispForm1CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonSpearWispForm1CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonSentryWispForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonSentryWispForm1CharacterR12MeleeSfxEffect"
       ]
     }
   ],
@@ -367,6 +422,42 @@
       "target_mode": "drop_target_character",
       "target_team": "monsters",
       "param_upgrade": "@TrainersLightForceUpgrade"
+    },
+    {
+      "id": "TrainersPocketMonShieldWispForm1CharacterR09SfxSummonEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1CharacterR09SfxSummonEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 2
+    },
+    {
+      "id": "TrainersPocketMonSentryWispForm1CharacterR09SfxSummonEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 3
+    },
+    {
+      "id": "TrainersPocketMonShieldWispForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 16
+    },
+    {
+      "id": "TrainersPocketMonSpearWispForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 17
+    },
+    {
+      "id": "TrainersPocketMonSentryWispForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 15
     }
   ],
   "game_objects": [
@@ -408,7 +499,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.6,
+              "y": 0.098,
               "z": 0
             },
             "scale": {
@@ -563,7 +654,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.6,
+              "y": -0.073,
               "z": 0
             },
             "scale": {
@@ -718,7 +809,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.6,
+              "y": 0.208,
               "z": 0
             },
             "scale": {

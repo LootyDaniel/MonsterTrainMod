@@ -247,6 +247,9 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonGassyWhelpForm1CharacterR09SfxDeath",
+        "@TrainersPocketMonGassyWhelpForm1CharacterR09SfxAttack",
+        "@TrainersPocketMonGassyWhelpForm1CharacterR09SfxSummon",
         "@TrainersPocketMonGassyWhelpForm1ReconcileSpawn",
         "@TrainersPocketMonGassyWhelpForm1EarnEXP",
         "@TrainersPocketMonGassyWhelpForm1ReconcileCelebrate",
@@ -255,7 +258,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "ability": "@TrainersPocketMonGassyWhelpForm1IndigestionAbility"
+      "ability": "@TrainersPocketMonGassyWhelpForm1IndigestionAbility",
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonGassyWhelpForm2Character",
@@ -282,13 +287,18 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonGassyWhelpForm2CharacterR09SfxDeath",
+        "@TrainersPocketMonGassyWhelpForm2CharacterR09SfxAttack",
+        "@TrainersPocketMonGassyWhelpForm2CharacterR09SfxSummon",
         "@TrainersPocketMonGassyWhelpForm2ReconcileSpawn",
         "@TrainersPocketMonGassyWhelpForm2EarnEXP",
         "@TrainersPocketMonGassyWhelpForm2ReconcileCelebrate"
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonBladeSpiderForm1Character",
@@ -315,6 +325,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonBladeSpiderForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonBladeSpiderForm1ReconcileSpawn",
         "@TrainersPocketMonBladeSpiderForm1EarnEXP",
         "@TrainersPocketMonBladeSpiderForm1ReconcileCelebrate",
@@ -323,7 +334,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "grafted_equipment": "@TrainersSpiderScissorHandsCard"
+      "grafted_equipment": "@TrainersSpiderScissorHandsCard",
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonBladeSpiderForm2Character",
@@ -346,6 +359,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonBladeSpiderForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonBladeSpiderForm2ReconcileSpawn",
         "@TrainersPocketMonBladeSpiderForm2EarnEXP",
         "@TrainersPocketMonBladeSpiderForm2ReconcileCelebrate"
@@ -353,7 +367,9 @@
       "subtypes": [
         "@TrainersPocketMon"
       ],
-      "grafted_equipment": "@TrainersSpiderReaperBladesCard"
+      "grafted_equipment": "@TrainersSpiderReaperBladesCard",
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonFavoredImplingForm1Character",
@@ -380,6 +396,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonFavoredImplingForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonFavoredImplingForm1ReconcileSpawn",
         "@TrainersPocketMonFavoredImplingForm1EarnEXP",
         "@TrainersPocketMonFavoredImplingForm1ReconcileCelebrate",
@@ -388,7 +405,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonFavoredImplingForm2Character",
@@ -411,6 +430,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonFavoredImplingForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonFavoredImplingForm2ReconcileSpawn",
         "@TrainersPocketMonFavoredImplingForm2EarnEXP",
         "@TrainersPocketMonFavoredImplingForm2ReconcileCelebrate",
@@ -418,7 +438,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V133",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonWaxForm1Character",
@@ -449,6 +471,7 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonWaxForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonWaxForm1ReconcileSpawn",
         "@TrainersPocketMonWaxForm1EarnEXP",
         "@TrainersPocketMonWaxForm1ReconcileCelebrate",
@@ -456,7 +479,9 @@
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     },
     {
       "id": "TrainersPocketMonWaxForm2Character",
@@ -487,13 +512,16 @@
         }
       ],
       "triggers": [
+        "@TrainersPocketMonWaxForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonWaxForm2ReconcileSpawn",
         "@TrainersPocketMonWaxForm2EarnEXP",
         "@TrainersPocketMonWaxForm2ReconcileCelebrate"
       ],
       "subtypes": [
         "@TrainersPocketMon"
-      ]
+      ],
+      "impact_vfx": "@TrainersVfxR08_V131",
+      "attack_teleports_to_defender": true
     }
   ],
   "character_triggers": [
@@ -627,7 +655,8 @@
       "id": "TrainersPocketMonFavoredImplingForm1SummonStrike",
       "trigger": "on_spawn",
       "effects": [
-        "@TrainersPocketMonFavoredImplingForm1SummonDamage1"
+        "@TrainersPocketMonFavoredImplingForm1SummonDamage1",
+        "@TrainersPocketMonFavoredImplingForm1SummonStrikeR12Sfx"
       ],
       "descriptions": {
         "english": "Deal 16 damage to the front enemy."
@@ -659,7 +688,8 @@
       "trigger": "on_spawn",
       "effects": [
         "@TrainersPocketMonFavoredImplingForm2SummonDamage1",
-        "@TrainersPocketMonFavoredImplingForm2SummonDamage2"
+        "@TrainersPocketMonFavoredImplingForm2SummonDamage2",
+        "@TrainersPocketMonFavoredImplingForm2SummonStrikeR12Sfx"
       ],
       "descriptions": {
         "english": "Deal 16 damage to all enemies twice."
@@ -713,6 +743,90 @@
       "effects": [
         "@TrainersPocketMonWaxForm2ReconcileCelebrateEffect"
       ]
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1CharacterR09SfxSummon",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonGassyWhelpForm1CharacterR09SfxSummonEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1CharacterR09SfxAttack",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonGassyWhelpForm1CharacterR09SfxAttackEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1CharacterR09SfxDeath",
+      "trigger": "on_death",
+      "effects": [
+        "@TrainersPocketMonGassyWhelpForm1CharacterR09SfxDeathEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2CharacterR09SfxSummon",
+      "trigger": "on_spawn",
+      "effects": [
+        "@TrainersPocketMonGassyWhelpForm2CharacterR09SfxSummonEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2CharacterR09SfxAttack",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonGassyWhelpForm2CharacterR09SfxAttackEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2CharacterR09SfxDeath",
+      "trigger": "on_death",
+      "effects": [
+        "@TrainersPocketMonGassyWhelpForm2CharacterR09SfxDeathEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonBladeSpiderForm1CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm2CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonBladeSpiderForm2CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonFavoredImplingForm1CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonFavoredImplingForm2CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonWaxForm1CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonWaxForm1CharacterR12MeleeSfxEffect"
+      ]
+    },
+    {
+      "id": "TrainersPocketMonWaxForm2CharacterR12MeleeSfx",
+      "trigger": "on_attacking",
+      "effects": [
+        "@TrainersPocketMonWaxForm2CharacterR12MeleeSfxEffect"
+      ]
     }
   ],
   "effects": [
@@ -762,7 +876,8 @@
       "name": "CardEffectDamage",
       "target_mode": "room",
       "target_team": "heroes",
-      "param_int": 1
+      "param_int": 1,
+      "applied_to_self_vfx": "@TrainersVfxR08_V027"
     },
     {
       "id": "TrainersPocketMonGassyWhelpForm2SpawnEffect",
@@ -905,7 +1020,8 @@
       "name": "CardEffectDamage",
       "target_mode": "front_in_room",
       "target_team": "heroes",
-      "param_int": 16
+      "param_int": 16,
+      "applied_vfx": "@TrainersVfxR08_V119"
     },
     {
       "id": "TrainersPocketMonFavoredImplingForm2SpawnEffect",
@@ -939,14 +1055,16 @@
       "name": "CardEffectDamage",
       "target_mode": "room",
       "target_team": "heroes",
-      "param_int": 16
+      "param_int": 16,
+      "applied_vfx": "@TrainersVfxR08_V121"
     },
     {
       "id": "TrainersPocketMonFavoredImplingForm2SummonDamage2",
       "name": "CardEffectDamage",
       "target_mode": "room",
       "target_team": "heroes",
-      "param_int": 16
+      "param_int": 16,
+      "applied_vfx": "@TrainersVfxR08_V121"
     },
     {
       "id": "TrainersPocketMonWaxForm1SpawnEffect",
@@ -1008,6 +1126,90 @@
       "target_mode": "self",
       "param_upgrade": "@TrainersPocketMonWaxForm2LevelStatBonus",
       "param_int": 1
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1CharacterR09SfxSummonEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 8
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1CharacterR09SfxAttackEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 9
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm1CharacterR09SfxDeathEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 10
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2CharacterR09SfxSummonEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 11
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2CharacterR09SfxAttackEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 12
+    },
+    {
+      "id": "TrainersPocketMonGassyWhelpForm2CharacterR09SfxDeathEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 13
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 15
+    },
+    {
+      "id": "TrainersPocketMonBladeSpiderForm2CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 15
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1SummonStrikeR12Sfx",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 26
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 19
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2SummonStrikeR12Sfx",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 26
+    },
+    {
+      "id": "TrainersPocketMonFavoredImplingForm2CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 19
+    },
+    {
+      "id": "TrainersPocketMonWaxForm1CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 19
+    },
+    {
+      "id": "TrainersPocketMonWaxForm2CharacterR12MeleeSfxEffect",
+      "name": "@CardEffectTrainersCustomSfx",
+      "target_mode": "self",
+      "param_int": 19
     }
   ],
   "game_objects": [
@@ -1049,12 +1251,12 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.6,
+              "y": 0.598,
               "z": 0
             },
             "scale": {
-              "x": 2,
-              "y": 2,
+              "x": 2.6,
+              "y": 2.6,
               "z": 1
             }
           },
@@ -1175,12 +1377,12 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.6,
+              "y": 0.941,
               "z": 0
             },
             "scale": {
-              "x": 2,
-              "y": 2,
+              "x": 3.6,
+              "y": 3.6,
               "z": 1
             }
           },
@@ -1281,7 +1483,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.6,
+              "y": 0.169,
               "z": 0
             },
             "scale": {
@@ -1320,7 +1522,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.6,
+              "y": 0.169,
               "z": 0
             },
             "scale": {
@@ -1359,7 +1561,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.6,
+              "y": 0.169,
               "z": 0
             },
             "scale": {
@@ -1389,7 +1591,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.6,
+              "y": 0.169,
               "z": 0
             },
             "scale": {
@@ -1419,7 +1621,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.6,
+              "y": 0.169,
               "z": 0
             },
             "scale": {
@@ -1449,7 +1651,7 @@
           "transform": {
             "position": {
               "x": 0,
-              "y": 0.6,
+              "y": 0.169,
               "z": 0
             },
             "scale": {
