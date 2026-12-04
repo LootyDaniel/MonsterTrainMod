@@ -78,6 +78,7 @@ namespace HexTrolls.Plugin.code
             if (grant && decreased)
             {
                 unit.AddStatusEffect("burst", 1);
+                TrainersCustomSfx.Play(43);
                 global::HexTrolls.Plugin.Plugin.Logger.LogInfo("[TrainersAlliedStarters] Waxor lost Burnout; gained Burst 1.");
             }
         }

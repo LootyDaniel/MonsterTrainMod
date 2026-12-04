@@ -247,9 +247,6 @@
         }
       ],
       "triggers": [
-        "@TrainersPocketMonGassyWhelpForm1CharacterR09SfxDeath",
-        "@TrainersPocketMonGassyWhelpForm1CharacterR09SfxAttack",
-        "@TrainersPocketMonGassyWhelpForm1CharacterR09SfxSummon",
         "@TrainersPocketMonGassyWhelpForm1ReconcileSpawn",
         "@TrainersPocketMonGassyWhelpForm1EarnEXP",
         "@TrainersPocketMonGassyWhelpForm1ReconcileCelebrate",
@@ -287,9 +284,6 @@
         }
       ],
       "triggers": [
-        "@TrainersPocketMonGassyWhelpForm2CharacterR09SfxDeath",
-        "@TrainersPocketMonGassyWhelpForm2CharacterR09SfxAttack",
-        "@TrainersPocketMonGassyWhelpForm2CharacterR09SfxSummon",
         "@TrainersPocketMonGassyWhelpForm2ReconcileSpawn",
         "@TrainersPocketMonGassyWhelpForm2EarnEXP",
         "@TrainersPocketMonGassyWhelpForm2ReconcileCelebrate"
@@ -325,7 +319,6 @@
         }
       ],
       "triggers": [
-        "@TrainersPocketMonBladeSpiderForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonBladeSpiderForm1ReconcileSpawn",
         "@TrainersPocketMonBladeSpiderForm1EarnEXP",
         "@TrainersPocketMonBladeSpiderForm1ReconcileCelebrate",
@@ -359,7 +352,6 @@
         }
       ],
       "triggers": [
-        "@TrainersPocketMonBladeSpiderForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonBladeSpiderForm2ReconcileSpawn",
         "@TrainersPocketMonBladeSpiderForm2EarnEXP",
         "@TrainersPocketMonBladeSpiderForm2ReconcileCelebrate"
@@ -396,7 +388,6 @@
         }
       ],
       "triggers": [
-        "@TrainersPocketMonFavoredImplingForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonFavoredImplingForm1ReconcileSpawn",
         "@TrainersPocketMonFavoredImplingForm1EarnEXP",
         "@TrainersPocketMonFavoredImplingForm1ReconcileCelebrate",
@@ -430,7 +421,6 @@
         }
       ],
       "triggers": [
-        "@TrainersPocketMonFavoredImplingForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonFavoredImplingForm2ReconcileSpawn",
         "@TrainersPocketMonFavoredImplingForm2EarnEXP",
         "@TrainersPocketMonFavoredImplingForm2ReconcileCelebrate",
@@ -471,7 +461,6 @@
         }
       ],
       "triggers": [
-        "@TrainersPocketMonWaxForm1CharacterR12MeleeSfx",
         "@TrainersPocketMonWaxForm1ReconcileSpawn",
         "@TrainersPocketMonWaxForm1EarnEXP",
         "@TrainersPocketMonWaxForm1ReconcileCelebrate",
@@ -512,7 +501,6 @@
         }
       ],
       "triggers": [
-        "@TrainersPocketMonWaxForm2CharacterR12MeleeSfx",
         "@TrainersPocketMonWaxForm2ReconcileSpawn",
         "@TrainersPocketMonWaxForm2EarnEXP",
         "@TrainersPocketMonWaxForm2ReconcileCelebrate"
@@ -530,133 +518,151 @@
       "trigger": "on_spawn",
       "effects": [
         "@TrainersPocketMonGassyWhelpForm1ReconcileSpawnEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonGassyWhelpForm1EarnEXP",
       "trigger": "on_any_hero_death_on_floor",
       "effects": [
         "@TrainersPocketMonGassyWhelpForm1EarnEXPEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonGassyWhelpForm1ReconcileCelebrate",
       "trigger": "on_encounter_complete",
       "effects": [
         "@TrainersPocketMonGassyWhelpForm1ReconcileCelebrateEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonGassyWhelpForm1EvolveCelebrate",
       "trigger": "on_encounter_complete",
       "effects": [
         "@TrainersPocketMonGassyWhelpForm1EvolveEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonGassyWhelpForm2ReconcileSpawn",
       "trigger": "on_spawn",
       "effects": [
         "@TrainersPocketMonGassyWhelpForm2ReconcileSpawnEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonGassyWhelpForm2EarnEXP",
       "trigger": "on_any_hero_death_on_floor",
       "effects": [
         "@TrainersPocketMonGassyWhelpForm2EarnEXPEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonGassyWhelpForm2ReconcileCelebrate",
       "trigger": "on_encounter_complete",
       "effects": [
         "@TrainersPocketMonGassyWhelpForm2ReconcileCelebrateEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonBladeSpiderForm1ReconcileSpawn",
       "trigger": "on_spawn",
       "effects": [
         "@TrainersPocketMonBladeSpiderForm1ReconcileSpawnEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonBladeSpiderForm1EarnEXP",
       "trigger": "on_any_hero_death_on_floor",
       "effects": [
         "@TrainersPocketMonBladeSpiderForm1EarnEXPEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonBladeSpiderForm1ReconcileCelebrate",
       "trigger": "on_encounter_complete",
       "effects": [
         "@TrainersPocketMonBladeSpiderForm1ReconcileCelebrateEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonBladeSpiderForm1EvolveCelebrate",
       "trigger": "on_encounter_complete",
       "effects": [
         "@TrainersPocketMonBladeSpiderForm1EvolveEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonBladeSpiderForm2ReconcileSpawn",
       "trigger": "on_spawn",
       "effects": [
         "@TrainersPocketMonBladeSpiderForm2ReconcileSpawnEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonBladeSpiderForm2EarnEXP",
       "trigger": "on_any_hero_death_on_floor",
       "effects": [
         "@TrainersPocketMonBladeSpiderForm2EarnEXPEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonBladeSpiderForm2ReconcileCelebrate",
       "trigger": "on_encounter_complete",
       "effects": [
         "@TrainersPocketMonBladeSpiderForm2ReconcileCelebrateEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonFavoredImplingForm1ReconcileSpawn",
       "trigger": "on_spawn",
       "effects": [
         "@TrainersPocketMonFavoredImplingForm1ReconcileSpawnEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonFavoredImplingForm1EarnEXP",
       "trigger": "on_any_hero_death_on_floor",
       "effects": [
         "@TrainersPocketMonFavoredImplingForm1EarnEXPEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonFavoredImplingForm1ReconcileCelebrate",
       "trigger": "on_encounter_complete",
       "effects": [
         "@TrainersPocketMonFavoredImplingForm1ReconcileCelebrateEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonFavoredImplingForm1EvolveCelebrate",
       "trigger": "on_encounter_complete",
       "effects": [
         "@TrainersPocketMonFavoredImplingForm1EvolveEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonFavoredImplingForm1SummonStrike",
       "trigger": "on_spawn",
       "effects": [
-        "@TrainersPocketMonFavoredImplingForm1SummonDamage1",
-        "@TrainersPocketMonFavoredImplingForm1SummonStrikeR12Sfx"
+        "@TrainersPocketMonFavoredImplingForm1SummonStrikeR17Audio",
+        "@TrainersPocketMonFavoredImplingForm1SummonDamage1"
       ],
       "descriptions": {
         "english": "Deal 16 damage to the front enemy."
@@ -667,29 +673,32 @@
       "trigger": "on_spawn",
       "effects": [
         "@TrainersPocketMonFavoredImplingForm2ReconcileSpawnEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonFavoredImplingForm2EarnEXP",
       "trigger": "on_any_hero_death_on_floor",
       "effects": [
         "@TrainersPocketMonFavoredImplingForm2EarnEXPEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonFavoredImplingForm2ReconcileCelebrate",
       "trigger": "on_encounter_complete",
       "effects": [
         "@TrainersPocketMonFavoredImplingForm2ReconcileCelebrateEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonFavoredImplingForm2SummonStrike",
       "trigger": "on_spawn",
       "effects": [
+        "@TrainersPocketMonFavoredImplingForm2SummonStrikeR17Audio",
         "@TrainersPocketMonFavoredImplingForm2SummonDamage1",
-        "@TrainersPocketMonFavoredImplingForm2SummonDamage2",
-        "@TrainersPocketMonFavoredImplingForm2SummonStrikeR12Sfx"
+        "@TrainersPocketMonFavoredImplingForm2SummonDamage2"
       ],
       "descriptions": {
         "english": "Deal 16 damage to all enemies twice."
@@ -700,133 +709,56 @@
       "trigger": "on_spawn",
       "effects": [
         "@TrainersPocketMonWaxForm1ReconcileSpawnEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonWaxForm1EarnEXP",
       "trigger": "on_any_hero_death_on_floor",
       "effects": [
         "@TrainersPocketMonWaxForm1EarnEXPEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonWaxForm1ReconcileCelebrate",
       "trigger": "on_encounter_complete",
       "effects": [
         "@TrainersPocketMonWaxForm1ReconcileCelebrateEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonWaxForm1EvolveCelebrate",
       "trigger": "on_encounter_complete",
       "effects": [
         "@TrainersPocketMonWaxForm1EvolveEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonWaxForm2ReconcileSpawn",
       "trigger": "on_spawn",
       "effects": [
         "@TrainersPocketMonWaxForm2ReconcileSpawnEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonWaxForm2EarnEXP",
       "trigger": "on_any_hero_death_on_floor",
       "effects": [
         "@TrainersPocketMonWaxForm2EarnEXPEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonWaxForm2ReconcileCelebrate",
       "trigger": "on_encounter_complete",
       "effects": [
         "@TrainersPocketMonWaxForm2ReconcileCelebrateEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonGassyWhelpForm1CharacterR09SfxSummon",
-      "trigger": "on_spawn",
-      "effects": [
-        "@TrainersPocketMonGassyWhelpForm1CharacterR09SfxSummonEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonGassyWhelpForm1CharacterR09SfxAttack",
-      "trigger": "on_attacking",
-      "effects": [
-        "@TrainersPocketMonGassyWhelpForm1CharacterR09SfxAttackEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonGassyWhelpForm1CharacterR09SfxDeath",
-      "trigger": "on_death",
-      "effects": [
-        "@TrainersPocketMonGassyWhelpForm1CharacterR09SfxDeathEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonGassyWhelpForm2CharacterR09SfxSummon",
-      "trigger": "on_spawn",
-      "effects": [
-        "@TrainersPocketMonGassyWhelpForm2CharacterR09SfxSummonEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonGassyWhelpForm2CharacterR09SfxAttack",
-      "trigger": "on_attacking",
-      "effects": [
-        "@TrainersPocketMonGassyWhelpForm2CharacterR09SfxAttackEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonGassyWhelpForm2CharacterR09SfxDeath",
-      "trigger": "on_death",
-      "effects": [
-        "@TrainersPocketMonGassyWhelpForm2CharacterR09SfxDeathEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonBladeSpiderForm1CharacterR12MeleeSfx",
-      "trigger": "on_attacking",
-      "effects": [
-        "@TrainersPocketMonBladeSpiderForm1CharacterR12MeleeSfxEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonBladeSpiderForm2CharacterR12MeleeSfx",
-      "trigger": "on_attacking",
-      "effects": [
-        "@TrainersPocketMonBladeSpiderForm2CharacterR12MeleeSfxEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonFavoredImplingForm1CharacterR12MeleeSfx",
-      "trigger": "on_attacking",
-      "effects": [
-        "@TrainersPocketMonFavoredImplingForm1CharacterR12MeleeSfxEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonFavoredImplingForm2CharacterR12MeleeSfx",
-      "trigger": "on_attacking",
-      "effects": [
-        "@TrainersPocketMonFavoredImplingForm2CharacterR12MeleeSfxEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonWaxForm1CharacterR12MeleeSfx",
-      "trigger": "on_attacking",
-      "effects": [
-        "@TrainersPocketMonWaxForm1CharacterR12MeleeSfxEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonWaxForm2CharacterR12MeleeSfx",
-      "trigger": "on_attacking",
-      "effects": [
-        "@TrainersPocketMonWaxForm2CharacterR12MeleeSfxEffect"
-      ]
+      ],
+      "suppress_notifications": true
     }
   ],
   "effects": [
@@ -1128,88 +1060,24 @@
       "param_int": 1
     },
     {
-      "id": "TrainersPocketMonGassyWhelpForm1CharacterR09SfxSummonEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 8
+      "id": "TrainersPocketMonFavoredImplingForm1SummonStrikeR17Audio",
+      "name": "@CardEffectTrainersTriggerSfx",
+      "target_mode": "front_in_room",
+      "target_team": "heroes",
+      "param_int": 26,
+      "should_test": false,
+      "should_fail_to_cast_if_test_fails": false,
+      "hide_tooltip": true
     },
     {
-      "id": "TrainersPocketMonGassyWhelpForm1CharacterR09SfxAttackEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 9
-    },
-    {
-      "id": "TrainersPocketMonGassyWhelpForm1CharacterR09SfxDeathEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 10
-    },
-    {
-      "id": "TrainersPocketMonGassyWhelpForm2CharacterR09SfxSummonEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 11
-    },
-    {
-      "id": "TrainersPocketMonGassyWhelpForm2CharacterR09SfxAttackEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 12
-    },
-    {
-      "id": "TrainersPocketMonGassyWhelpForm2CharacterR09SfxDeathEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 13
-    },
-    {
-      "id": "TrainersPocketMonBladeSpiderForm1CharacterR12MeleeSfxEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 15
-    },
-    {
-      "id": "TrainersPocketMonBladeSpiderForm2CharacterR12MeleeSfxEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 15
-    },
-    {
-      "id": "TrainersPocketMonFavoredImplingForm1SummonStrikeR12Sfx",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 26
-    },
-    {
-      "id": "TrainersPocketMonFavoredImplingForm1CharacterR12MeleeSfxEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 19
-    },
-    {
-      "id": "TrainersPocketMonFavoredImplingForm2SummonStrikeR12Sfx",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 26
-    },
-    {
-      "id": "TrainersPocketMonFavoredImplingForm2CharacterR12MeleeSfxEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 19
-    },
-    {
-      "id": "TrainersPocketMonWaxForm1CharacterR12MeleeSfxEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 19
-    },
-    {
-      "id": "TrainersPocketMonWaxForm2CharacterR12MeleeSfxEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 19
+      "id": "TrainersPocketMonFavoredImplingForm2SummonStrikeR17Audio",
+      "name": "@CardEffectTrainersTriggerSfx",
+      "target_mode": "room",
+      "target_team": "heroes",
+      "param_int": 26,
+      "should_test": false,
+      "should_fail_to_cast_if_test_fails": false,
+      "hide_tooltip": true
     }
   ],
   "game_objects": [
@@ -1290,7 +1158,7 @@
                 "@TrainersAnim_GassyWhelp_F1_Attack8",
                 "@TrainersAnim_GassyWhelp_F1_Attack9"
               ],
-              "framerate": 10,
+              "framerate": 19,
               "loop": false
             },
             {
@@ -1332,7 +1200,7 @@
                 "@TrainersAnim_GassyWhelp_F1_Death8",
                 "@TrainersAnim_GassyWhelp_F1_Death9"
               ],
-              "framerate": 9,
+              "framerate": 13,
               "loop": false
             }
           ]
@@ -1416,7 +1284,7 @@
                 "@TrainersAnim_GassyWhelp_F2_Attack8",
                 "@TrainersAnim_GassyWhelp_F2_Attack9"
               ],
-              "framerate": 10,
+              "framerate": 19,
               "loop": false
             },
             {
@@ -1458,7 +1326,7 @@
                 "@TrainersAnim_GassyWhelp_F2_Death8",
                 "@TrainersAnim_GassyWhelp_F2_Death9"
               ],
-              "framerate": 9,
+              "framerate": 13,
               "loop": false
             }
           ]

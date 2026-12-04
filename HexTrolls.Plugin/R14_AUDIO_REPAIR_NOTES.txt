@@ -1,0 +1,7 @@
+R14 audio playback repair (R13 baseline)
+Removed non-playing native sound_effects/audio_clips registrations only. No cosmetic gameplay triggers restored.
+Uses existing embedded WAV player, mapped to all 70 R12 character records (82 spawn/attack/death assignments); Sentry fusion and Capture Capsule retain their original explicit calls.
+Spawn: native OnSpawn coroutine, attack: real direct-hit coroutine (at damage time, not windup), death: observes native QueueTrigger OnDeath with lethal-damage backup. Simultaneous same-frame attacks deduplicated; death once per spawn.
+Character identities resolved from Trainworks registry, with exact asset-name fallback. Preview guards, one-time dispatch and hook logs included.
+No change to gameplay, VFX, WAVs, animations, stats, or Trading Center. Pending Hyana/Gnall and Firewary polish not included.
+Source and ZIP checked; no game DLLs or compiler available here, runtime method availability and actual playback must be tested. R14 does not prove why R13 audio was silent.

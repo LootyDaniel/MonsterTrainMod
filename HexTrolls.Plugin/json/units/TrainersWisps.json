@@ -144,8 +144,6 @@
         }
       ],
       "triggers": [
-        "@TrainersPocketMonShieldWispForm1CharacterR12MeleeSfx",
-        "@TrainersPocketMonShieldWispForm1CharacterR09SfxSummon",
         "@TrainersPocketMonShieldWispForm1ReconcileSpawn",
         "@TrainersPocketMonShieldWispForm1EarnEXP",
         "@TrainersPocketMonShieldWispForm1ReconcileCelebrate",
@@ -183,8 +181,6 @@
         }
       ],
       "triggers": [
-        "@TrainersPocketMonSpearWispForm1CharacterR12MeleeSfx",
-        "@TrainersPocketMonSpearWispForm1CharacterR09SfxSummon",
         "@TrainersPocketMonSpearWispForm1ReconcileSpawn",
         "@TrainersPocketMonSpearWispForm1EarnEXP",
         "@TrainersPocketMonSpearWispForm1ReconcileCelebrate",
@@ -217,10 +213,7 @@
           "count": 1
         }
       ],
-      "triggers": [
-        "@TrainersPocketMonSentryWispForm1CharacterR12MeleeSfx",
-        "@TrainersPocketMonSentryWispForm1CharacterR09SfxSummon"
-      ],
+      "triggers": [],
       "subtypes": [
         "@TrainersPocketMon"
       ],
@@ -235,98 +228,68 @@
       "trigger": "on_spawn",
       "effects": [
         "@TrainersPocketMonShieldWispForm1ReconcileSpawnEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonShieldWispForm1EarnEXP",
       "trigger": "on_any_hero_death_on_floor",
       "effects": [
         "@TrainersPocketMonShieldWispForm1EarnEXPEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonShieldWispForm1ReconcileCelebrate",
       "trigger": "on_encounter_complete",
       "effects": [
         "@TrainersPocketMonShieldWispForm1ReconcileCelebrateEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonShieldWispForm1FuseTrigger",
       "trigger": "on_spawn",
       "effects": [
         "@TrainersPocketMonShieldWispForm1FuseEffect"
-      ]
+      ],
+      "descriptions": {
+        "english": "If a friendly Spear Wisp is on this floor, fuse into Sentry Wisp."
+      }
     },
     {
       "id": "TrainersPocketMonSpearWispForm1ReconcileSpawn",
       "trigger": "on_spawn",
       "effects": [
         "@TrainersPocketMonSpearWispForm1ReconcileSpawnEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonSpearWispForm1EarnEXP",
       "trigger": "on_any_hero_death_on_floor",
       "effects": [
         "@TrainersPocketMonSpearWispForm1EarnEXPEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonSpearWispForm1ReconcileCelebrate",
       "trigger": "on_encounter_complete",
       "effects": [
         "@TrainersPocketMonSpearWispForm1ReconcileCelebrateEffect"
-      ]
+      ],
+      "suppress_notifications": true
     },
     {
       "id": "TrainersPocketMonSpearWispForm1FuseTrigger",
       "trigger": "on_spawn",
       "effects": [
         "@TrainersPocketMonSpearWispForm1FuseEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonShieldWispForm1CharacterR09SfxSummon",
-      "trigger": "on_spawn",
-      "effects": [
-        "@TrainersPocketMonShieldWispForm1CharacterR09SfxSummonEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonSpearWispForm1CharacterR09SfxSummon",
-      "trigger": "on_spawn",
-      "effects": [
-        "@TrainersPocketMonSpearWispForm1CharacterR09SfxSummonEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonSentryWispForm1CharacterR09SfxSummon",
-      "trigger": "on_spawn",
-      "effects": [
-        "@TrainersPocketMonSentryWispForm1CharacterR09SfxSummonEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonShieldWispForm1CharacterR12MeleeSfx",
-      "trigger": "on_attacking",
-      "effects": [
-        "@TrainersPocketMonShieldWispForm1CharacterR12MeleeSfxEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonSpearWispForm1CharacterR12MeleeSfx",
-      "trigger": "on_attacking",
-      "effects": [
-        "@TrainersPocketMonSpearWispForm1CharacterR12MeleeSfxEffect"
-      ]
-    },
-    {
-      "id": "TrainersPocketMonSentryWispForm1CharacterR12MeleeSfx",
-      "trigger": "on_attacking",
-      "effects": [
-        "@TrainersPocketMonSentryWispForm1CharacterR12MeleeSfxEffect"
-      ]
+      ],
+      "descriptions": {
+        "english": "If a friendly Shield Wisp is on this floor, fuse into Sentry Wisp."
+      }
     }
   ],
   "effects": [
@@ -422,42 +385,6 @@
       "target_mode": "drop_target_character",
       "target_team": "monsters",
       "param_upgrade": "@TrainersLightForceUpgrade"
-    },
-    {
-      "id": "TrainersPocketMonShieldWispForm1CharacterR09SfxSummonEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 1
-    },
-    {
-      "id": "TrainersPocketMonSpearWispForm1CharacterR09SfxSummonEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 2
-    },
-    {
-      "id": "TrainersPocketMonSentryWispForm1CharacterR09SfxSummonEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 3
-    },
-    {
-      "id": "TrainersPocketMonShieldWispForm1CharacterR12MeleeSfxEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 16
-    },
-    {
-      "id": "TrainersPocketMonSpearWispForm1CharacterR12MeleeSfxEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 17
-    },
-    {
-      "id": "TrainersPocketMonSentryWispForm1CharacterR12MeleeSfxEffect",
-      "name": "@CardEffectTrainersCustomSfx",
-      "target_mode": "self",
-      "param_int": 15
     }
   ],
   "game_objects": [
@@ -538,7 +465,7 @@
                 "@TrainersAnim_ShieldWisp_F1_Attack8",
                 "@TrainersAnim_ShieldWisp_F1_Attack9"
               ],
-              "framerate": 18,
+              "framerate": 19,
               "loop": false
             },
             {
@@ -693,7 +620,7 @@
                 "@TrainersAnim_SpearWisp_F1_Attack8",
                 "@TrainersAnim_SpearWisp_F1_Attack9"
               ],
-              "framerate": 18,
+              "framerate": 19,
               "loop": false
             },
             {
@@ -848,7 +775,7 @@
                 "@TrainersAnim_SentryWisp_F1_Attack8",
                 "@TrainersAnim_SentryWisp_F1_Attack9"
               ],
-              "framerate": 18,
+              "framerate": 19,
               "loop": false
             },
             {

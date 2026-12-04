@@ -18,6 +18,9 @@ namespace HexTrolls.Plugin.code
         private sealed class Entry
         {
             public CardState Card;
+            // Stock retains its registered template; the detached CardState is only the preview.
+            public CardData Template;
+            public string FormCardId;
             public int Level;
             public bool Selected;
             public Image Background;
@@ -91,7 +94,7 @@ namespace HexTrolls.Plugin.code
                 var card = new CardState(data,save,false,false);
                 card.RefetchAssets(data);
                 if (!TrainersNativeRosterController.Eligible(card) || !CardEffectTrainersGainExp.TryInitializeTradeCard(card,form.CardId,level)) continue;
-                result.Add(new Entry{Card=card,Level=level});
+                result.Add(new Entry{Card=card,Template=data,FormCardId=form.CardId,Level=level});
             }
             return result.Count==Counts[index];
         }
@@ -229,6 +232,7 @@ namespace HexTrolls.Plugin.code
             var deck=save.GetDeckState(); var anchor=TrainersCenterNode.Anchor(save);
             var upgrades=anchor?.GetCardStateModifiers()?.GetCardUpgrades() as IList<CardUpgradeState>;
             List<CardState> before=null; List<CardUpgradeState> beforeUpgrades=null; bool mutated=false, committed=false;
+            var received=new List<CardState>();
             try
             {
                 if(deck==null||upgrades==null||upgrades.IsReadOnly||QuantityRuntime.Count(anchor,visitKey)!=0)throw new InvalidOperationException("Trade already claimed or save unavailable.");
@@ -236,25 +240,59 @@ namespace HexTrolls.Plugin.code
                     if(deck.Count(c=>ReferenceEquals(c,e.Card))!=1||!TrainersNativeRosterController.Eligible(e.Card)||!CardEffectTrainersGainExp.TryReadSavedLevel(e.Card,out int level)||level!=e.Level)
                         throw new InvalidOperationException("An offered PocketMon changed. Reopen the node.");
                 foreach(var e in selectedStock)
-                    if(deck.Any(c=>ReferenceEquals(c,e.Card))||!TrainersNativeRosterController.Eligible(e.Card)||!CardEffectTrainersGainExp.TryReadSavedLevel(e.Card,out int level)||level!=e.Level)
+                    if(e.Template==null||string.IsNullOrEmpty(e.FormCardId)||e.Template.GetID()!=e.Card.GetCardDataID()||deck.Any(c=>ReferenceEquals(c,e.Card))||!TrainersNativeRosterController.Eligible(e.Card)||!CardEffectTrainersGainExp.TryReadSavedLevel(e.Card,out int level)||level!=e.Level)
                         throw new InvalidOperationException("Requested PocketMon invalid.");
                 before=new List<CardState>(deck);beforeUpgrades=new List<CardUpgradeState>(upgrades);mutated=true;
-                // Mutate the same permanent deck list used by the capture fallback,
-                // preserving every unrelated exact instance and avoiding partial native
-                // add/remove rewards or callbacks. Removed roster markers leave with cards.
-                foreach(var e in selectedOwn)deck.RemoveAt(deck.FindIndex(c=>ReferenceEquals(c,e.Card)));
-                foreach(var e in selectedStock)deck.Add(e.Card);
+                // Use native deck operations rather than editing the live list directly.
+                // The final native addition must happen AFTER the offered cards have
+                // been removed, so notifyDeckCount observes the actual final deck size.
+                // Keep detached previews out of the saved deck; initialize the returned
+                // native instance with the same advertised form, Level and zero EXP.
+                foreach(var e in selectedOwn)
+                {
+                    save.RemoveCardFromDeck(e.Card);
+                    if(save.GetDeckState().Any(c=>ReferenceEquals(c,e.Card)))
+                        throw new InvalidOperationException("Native deck removal failed.");
+                }
+                foreach(var e in selectedStock)
+                {
+                    var prior=new List<CardState>(save.GetDeckState());
+                    var added=save.AddCardToDeck(e.Template,(CardStateModifiers)null,
+                        false,0,false,false,true,false,true); // notifyDeckCount
+                    var current=save.GetDeckState();
+                    if(added==null||current==null||prior.Any(c=>ReferenceEquals(c,added))||
+                        current.Count!=prior.Count+1||current.Count(c=>ReferenceEquals(c,added))!=1||
+                        added.GetCardDataID()!=e.Card.GetCardDataID()||!TrainersNativeRosterController.Eligible(added))
+                        throw new InvalidOperationException("Native deck addition failed.");
+                    if(!CardEffectTrainersGainExp.TryInitializeTradeCard(added,e.FormCardId,e.Level))
+                        throw new InvalidOperationException("Received PocketMon Level/EXP initialization failed.");
+                    received.Add(added);
+                }
                 if(!QuantityRuntime.AddMarker(anchor,visitKey)||QuantityRuntime.Count(anchor,visitKey)!=1)throw new InvalidOperationException("Visit marker failed.");
                 anchor.UpdateCardBodyText();
                 var check=save.GetDeckState();
-                if(check==null||check.Count!=before.Count-selectedOwn.Count+selectedStock.Count||selectedOwn.Any(e=>check.Any(c=>ReferenceEquals(c,e.Card)))||selectedStock.Any(e=>check.Count(c=>ReferenceEquals(c,e.Card))!=1))throw new InvalidOperationException("Permanent deck validation failed.");
+                if(check==null||check.Count!=before.Count-selectedOwn.Count+selectedStock.Count||
+                    selectedOwn.Any(e=>check.Any(c=>ReferenceEquals(c,e.Card)))||
+                    before.Where(c=>!selectedOwn.Any(e=>ReferenceEquals(c,e.Card))).Any(c=>check.Count(x=>ReferenceEquals(x,c))!=1)||
+                    received.Count!=selectedStock.Count||received.Any(c=>check.Count(x=>ReferenceEquals(x,c))!=1)||
+                    received.Where((c,i)=>!CardEffectTrainersGainExp.TryReadSavedLevel(c,out int level)||level!=selectedStock[i].Level).Any())
+                    throw new InvalidOperationException("Permanent deck validation failed.");
                 save.Save(true,false); committed=true;
-                Plugin.Logger.LogInfo($"[TradingCenter] Committed {selectedOwn.Count} for {selectedStock.Count} at equal level sum {Offered}.");
+                Plugin.Logger.LogInfo($"[TradingCenter] Committed {selectedOwn.Count} for {selectedStock.Count} at equal level sum {Offered}. Deck count {before.Count} -> {check.Count}; native deck count notification enabled.");
             }
             catch(Exception ex)
             {
                 Plugin.Logger.LogError("[TradingCenter] Trade failed: "+ex);
-                if(mutated&&!committed)try{deck.Clear();deck.AddRange(before);upgrades.Clear();foreach(var u in beforeUpgrades)upgrades.Add(u);anchor.UpdateCardBodyText();}catch(Exception rollback){Plugin.Logger.LogError("[TradingCenter] Rollback failed: "+rollback);}
+                if(mutated&&!committed)try
+                {
+                    var restore=save.GetDeckState();
+                    // Restore exact original instances and ordering, not fresh cards.
+                    restore.Clear();restore.AddRange(before);
+                    upgrades.Clear();foreach(var u in beforeUpgrades)upgrades.Add(u);
+                    anchor.UpdateCardBodyText();save.Save(true,false);
+                    TrainersNativeRosterController.RefreshLabels();
+                    Plugin.Logger.LogWarning("[TradingCenter] Original deck restored. Reload the run if the native deck counter is stale after rollback.");
+                }catch(Exception rollback){Plugin.Logger.LogError("[TradingCenter] Rollback failed: "+rollback);}
                 UpdateBalance(); confirm.interactable=false; balance.text="Trade failed — leave and reopen. See BepInEx log."; return;
             }
             try{TrainersNativeRosterController.RefreshLabels();}catch(Exception ex){Plugin.Logger.LogWarning("[TradingCenter] HUD refresh: "+ex.Message);}

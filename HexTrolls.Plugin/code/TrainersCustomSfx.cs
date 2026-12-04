@@ -10,7 +10,7 @@ namespace HexTrolls.Plugin.code
 {
     internal static class TrainersCustomSfx
     {
-        private static readonly string[] names={"shield_wisp_summon","spear_wisp_summon","sentry_wisp_summon","capture_capsule","shadebeak_summon","shadowbeak_summon","umbrabeak_summon","gassy_whelp_summon","gassy_whelp_attack","gassy_whelp_death","gas_dragon_summon","gas_dragon_attack","gas_dragon_death","melee_bite","melee_slash","melee_heavy","melee_pierce","melee_electric","melee_fire","melee_ice","melee_water","melee_plant","melee_shadow","melee_light","melee_normal","summon_fire","summon_ice","summon_electric","summon_water","summon_plant","summon_shadow","summon_light","summon_normal"};
+        private static readonly string[] names={"shield_wisp_summon","spear_wisp_summon","sentry_wisp_summon","capture_capsule","shadebeak_summon","shadowbeak_summon","umbrabeak_summon","gassy_whelp_summon","gassy_whelp_attack","gassy_whelp_death","gas_dragon_summon","gas_dragon_attack","gas_dragon_death","melee_bite","melee_slash","melee_heavy","melee_pierce","melee_electric","melee_fire","melee_ice","melee_water","melee_plant","melee_shadow","melee_light","melee_normal","summon_fire","summon_ice","summon_electric","summon_water","summon_plant","summon_shadow","summon_light","summon_normal","hyena_staredown","firewary_cassowary","effect_fire","effect_ice","effect_charge","effect_armor","effect_sap","effect_psychic","effect_blood","effect_burst","effect_shift","effect_heal","effect_snap","effect_stone","effect_leech","effect_quick"};
         private static readonly Dictionary<int,AudioClip> clips=new Dictionary<int,AudioClip>();
         private static readonly HashSet<int> warned=new HashSet<int>();
         private static AudioClip Load(int cue)
@@ -48,6 +48,11 @@ namespace HexTrolls.Plugin.code
         {
             if(unit==null || unit.PreviewMode || sentryPlayed.TryGetValue(unit,out _))return;
             sentryPlayed.Add(unit,new SentryCue());Play(3);
+        }
+        internal static void PlayEffect(int cue, CharacterState owner, ICoreGameManagers core)
+        {
+            if(owner==null||owner.PreviewMode||core?.GetSaveManager()==null||core.GetSaveManager().PreviewMode)return;
+            Play(cue);
         }
         internal static void Play(int cue)
         {
@@ -91,4 +96,22 @@ namespace HexTrolls.Plugin.code
             yield break;
         }
     }
+    // Companion to an EXISTING gameplay trigger. Never a trigger of its own.
+    public sealed class CardEffectTrainersTriggerSfx : CardEffectBase
+    {
+        public override bool CanApplyInPreviewMode=>false;
+        public override PropDescriptions CreateEditorInspectorDescriptions()=>new PropDescriptions();
+        public override bool TestEffect(CardEffectState state,CardEffectParams args,ICoreGameManagers core)
+        {
+            if(state==null||args?.selfTarget==null||args.selfTarget.PreviewMode||core?.GetSaveManager()==null||core.GetSaveManager().PreviewMode)return false;
+            if(args.targets!=null)foreach(var target in args.targets)if(target!=null&&target.IsAlive&&!target.PreviewMode)return true;
+            return false;
+        }
+        public override IEnumerator ApplyEffect(CardEffectState state,CardEffectParams args,ICoreGameManagers core,ISystemManagers systems)
+        {
+            if(TestEffect(state,args,core))TrainersCustomSfx.PlayEffect(state.GetParamInt(),args.selfTarget,core);
+            yield break;
+        }
+    }
+
 }

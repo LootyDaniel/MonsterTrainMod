@@ -38,7 +38,7 @@ namespace HexTrolls.Plugin.code
         }
         private sealed class Overlay:IDisposable
         {
-            internal GameObject root; internal Image[] images; internal Texture2D[] tex=new Texture2D[6]; internal Sprite[] sprites=new Sprite[6];
+            internal GameObject root; internal Image[] images; internal Texture2D[] tex=new Texture2D[7]; internal Sprite[] sprites=new Sprite[7];
             internal Overlay()
             {
                 try
@@ -81,6 +81,19 @@ namespace HexTrolls.Plugin.code
                     float edge=Mathf.Min(outer,inner);
                     c=Color.Lerp(new Color(.27f,.09f,.39f),new Color(.012f,.008f,.022f),Mathf.Clamp01(edge*18));
                     c.a=Mathf.Clamp01(edge*45);
+                }
+                else if(kind==6) // Pair of narrow, angled crimson predator eyes.
+                {
+                    float ex=Mathf.Abs(a)-.45f;
+                    float u=ex/.38f;
+                    float v=(b-.13f*Mathf.Abs(a)+.055f)/.24f;
+                    float lens=1-Mathf.Abs(u)*.92f-Mathf.Abs(v)*1.16f;
+                    float core=Mathf.Clamp01(lens*7);
+                    float halo=Mathf.Clamp01((lens+.25f)*1.6f)*.42f;
+                    float slit=Mathf.Clamp01((.065f-Mathf.Abs(ex))*70)*Mathf.Clamp01(lens*8);
+                    c=Color.Lerp(new Color(.24f,.005f,.018f),new Color(.77f,.035f,.045f),core*.82f);
+                    c=Color.Lerp(c,new Color(.055f,.002f,.006f),slit*.85f);
+                    c.a=Mathf.Max(core,halo);
                 }
                 else
                 {
@@ -169,6 +182,47 @@ namespace HexTrolls.Plugin.code
                 }
             }finally{scene.Dispose();}
         }
+        private sealed class MarkEyes : IDisposable
+        {
+            internal CharacterState target;
+            internal Overlay scene;
+            public void Dispose(){scene?.Dispose();}
+        }
+        internal static IEnumerator PlayMarkEyes(IEnumerable<CharacterState> targets)
+        {
+            var eyes=new List<MarkEyes>();
+            try
+            {
+                try
+                {
+                    foreach(var target in targets)
+                        if(target!=null && target.IsAlive && !target.PreviewMode)
+                            eyes.Add(new MarkEyes{target=target,scene=new Overlay()});
+                }catch(Exception e){Warn("Mark eyes setup: "+e.Message);}
+                if(eyes.Count==0)yield break;
+                for(float t=0;t<.92f;t+=Mathf.Max(.001f,Time.unscaledDeltaTime))
+                {
+                    float alpha=Mathf.Clamp01(t/.14f)*Mathf.Clamp01((.92f-t)/.27f);
+                    foreach(var eye in eyes)
+                    {
+                        try
+                        {
+                            eye.scene.Hide();
+                            if(!eye.target.IsAlive || !TrainersDragonBreathVfx.TryBounds(eye.target,out Bounds b,out Renderer layer))continue;
+                            var top=b.center+Vector3.up*b.extents.y;
+                            var cam=FindCamera(b.center,top,layer);
+                            if(cam==null)continue;
+                            Vector2 center=cam.WorldToScreenPoint(top);
+                            Vector2 bottom=cam.WorldToScreenPoint(b.center-Vector3.up*b.extents.y);
+                            float h=Mathf.Clamp(Vector2.Distance(center,bottom),Screen.height*.055f,Screen.height*.22f);
+                            center+=Vector2.up*h*.10f;
+                            eye.scene.Draw(0,6,center,h*.48f,new Color(1,1,1,alpha*(.91f+.09f*Mathf.Sin(t*14))),0,1.7f);
+                        }catch(Exception e){Warn("Mark eyes draw: "+e.Message);}
+                    }
+                    yield return null;
+                }
+            }finally{foreach(var eye in eyes)eye.Dispose();}
+        }
         private static Vector2 Point(Vector2 a,Vector2 b,float q,float h)
         {var p=Vector2.Lerp(a,b,Mathf.Clamp01(q));p.y+=Mathf.Sin(Mathf.Clamp01(q)*Mathf.PI)*h*.16f;return p;}
         internal static IEnumerator Play(CharacterState caster,CharacterState target,bool strike)
@@ -228,6 +282,16 @@ namespace HexTrolls.Plugin.code
             }finally{scene.Dispose();}
         }
         internal static void NoTarget(){if(!skipped){skipped=true;Plugin.Logger.LogWarning("[TrainersShadowBall R10] Native strike invoked without last attacked character.");}}
+    }
+    // Cosmetic companion to the existing native Mark effect, not a new character trigger.
+    public sealed class CardEffectTrainersMarkEyes : CardEffectBase
+    {
+        public override bool CanApplyInPreviewMode=>false;
+        public override PropDescriptions CreateEditorInspectorDescriptions()=>new PropDescriptions();
+        public override bool TestEffect(CardEffectState state,CardEffectParams args,ICoreGameManagers core)
+        {var save=core?.GetSaveManager();return save!=null&&!save.PreviewMode&&args?.targets!=null;}
+        public override IEnumerator ApplyEffect(CardEffectState state,CardEffectParams args,ICoreGameManagers core,ISystemManagers systems)
+        {if(TestEffect(state,args,core))yield return TrainersShadowBallR10.PlayMarkEyes(args.targets);}
     }
     public sealed class CardEffectTrainersShadowBallR10 : CardEffectBase
     {

@@ -300,6 +300,7 @@ namespace HexTrolls.Plugin
             // Web damage/Root synchronization. Installed once with its own Harmony ID.
             TrainersWebRuntime.Install();
             TrainersFinalizedCombatRuntime.Install();
+            TrainersAudioRuntime.Install();
             TrainersCascade.Install();
             TrainersAlliedStarterMechanics.Install();
             TrainersEnemyAbilityExecutionGuard.Install();

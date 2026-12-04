@@ -14,7 +14,7 @@ namespace HexTrolls.Plugin.code
         public override IEnumerator ApplyEffect(CardEffectState effect, CardEffectParams args,
             ICoreGameManagers core, ISystemManagers systems)
         {
-            if (TestEffect(effect,args,core)) args.selfTarget.AddStatusEffect(Charge, 1);
+            if (TestEffect(effect,args,core)) { args.selfTarget.AddStatusEffect(Charge, 1); TrainersCustomSfx.PlayEffect(38,args.selfTarget,core); }
             yield break;
         }
         public override PropDescriptions CreateEditorInspectorDescriptions() => new PropDescriptions();

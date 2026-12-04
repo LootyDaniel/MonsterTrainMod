@@ -10,6 +10,7 @@ namespace HexTrolls.Plugin.code
         public override IEnumerator ApplyEffect(CardEffectState effect, CardEffectParams args, ICoreGameManagers core, ISystemManagers systems)
         {
             if (!TestEffect(effect,args,core)) yield break;
+            TrainersCustomSfx.PlayEffect(45,args.selfTarget,core);
             TrainersBloodstoreHeal.Heal(args.selfTarget,5);
             args.selfTarget.RemoveStatusEffect(TrainersBloodstoreHeal.StatusId,1,false);
             yield break;

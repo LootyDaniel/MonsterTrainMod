@@ -27,9 +27,11 @@ namespace HexTrolls.Plugin.code
             int damage = 5 * stacks;
             var combat = core?.GetCombatManager();
             if (combat == null) yield break;
+            bool sounded=false;
             foreach (CharacterState enemy in args.targets)
             {
                 if (enemy == null || !enemy.IsAlive) continue;
+                if(!sounded){sounded=true;TrainersCustomSfx.PlayEffect(38,args.selfTarget,core);}
                 yield return combat.ApplyDamageToTarget(damage, enemy,
                     new CombatManager.ApplyDamageToTargetParameters
                     {

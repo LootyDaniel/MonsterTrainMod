@@ -25,6 +25,7 @@ namespace HexTrolls.Plugin.code
             yield return TrainersFinalizedHP.Kill(core,attacker);
             if(!attacker.IsAlive)
             {
+                TrainersCustomSfx.PlayEffect(46,owner,core);
                 owner.RemoveStatusEffect(GetStatusId(),1,false);
                 TrainersBloodstoreHeal.Heal(owner,amount);
             }
@@ -56,10 +57,11 @@ namespace HexTrolls.Plugin.code
                 ? Team.Type.Heroes : Team.Type.Monsters;
             var enemies = new List<CharacterState>();
             floor.AddCharactersToList(enemies, opposingTeam);
+            bool sounded=false;
             foreach (CharacterState enemy in enemies)
             {
                 if (enemy != null && enemy.IsAlive)
-                    yield return TrainersFinalized.DealDamage(core, enemy, charges);
+                { if(!sounded){sounded=true;TrainersCustomSfx.PlayEffect(38,owner,core);} yield return TrainersFinalized.DealDamage(core, enemy, charges); }
             }
             // Do not remove Tesla Charge stacks here: it accumulates all battle.
         }
@@ -82,7 +84,7 @@ namespace HexTrolls.Plugin.code
         protected override IEnumerator OnTriggered(InputTriggerParams input,OutputTriggerParams output,ICoreGameManagers core)
         {
             CharacterState c=GetAssociatedCharacter();
-            if(c!=null&&c.IsAlive&&c.GetStatusEffectStacks("ambush")<=0)c.AddStatusEffect("ambush",1);
+            if(c!=null&&c.IsAlive&&c.GetStatusEffectStacks("ambush")<=0){c.AddStatusEffect("ambush",1);TrainersCustomSfx.PlayEffect(49,c,core);}
             yield break;
         }
     }
@@ -115,7 +117,7 @@ namespace HexTrolls.Plugin.code
             else reduced=TrainersFinalizedHP.SetHP(victim,before-stacks);
             int actual=Math.Max(0,before-reduced);
             CharacterState caster=TrainersLeechOwnership.Get(victim);
-            if(actual>0&&caster!=null&&caster.IsAlive)TrainersBloodstoreHeal.Heal(caster,actual);
+            if(actual>0){TrainersCustomSfx.PlayEffect(48,victim,core);if(caster!=null&&caster.IsAlive)TrainersBloodstoreHeal.Heal(caster,actual);}
             yield break;
         }
     }
@@ -178,6 +180,7 @@ namespace HexTrolls.Plugin.code
             if(use.Used||TrainersFinalized.CurrentHealth(c)*5>=c.GetMaxHP())yield break;
             use.Used=true;
             int level=Math.Max(1,c.GetStatusEffectStacks(TrainersFinalized.Level));
+            TrainersCustomSfx.PlayEffect(47,c,core);
             c.AddStatusEffect("armor",5*level);
             c.AddStatusEffect("rooted",1);
             yield break;

@@ -1,0 +1,21 @@
+R13 native character audio migration
+Baseline: R12 + Trading Center deck count fix.
+No new sounds, gameplay mechanics, VFX, or sprite edits.
+Standard spawn/attack/death audio migrated to Trainworks 0.7.34 character sound_effects.
+One audio holder per shared prefab; wild variants inherit it.
+Existing WAVs copied to build output for native loader; embedded assets retained for capture and fusion.
+Sentry plays only after successful fusion; capture cue remains on existing capture path.
+The legacy CardEffectTrainersCustomSfx class is retained for compatibility but is not referenced by active JSON.
+Native audio on genuine summon effects now plays at spawn rather than after the effect.
+Static checks passed; actual build and in-game playback not tested.
+Pending requests not included: Hyana/Gnall red eyes and ominous hum; Firewary cry and real summon attack.
+effects: 60
+standalone_triggers: 48
+mixed_triggers: 12
+character_defs_covered: 70
+shared_prefab_refs_avoided: 22
+fusion_refs_removed: 1
+unique_prefabs: 48
+native_cue_assignments: 59
+native_clips: 25
+native_cue_definitions: 25

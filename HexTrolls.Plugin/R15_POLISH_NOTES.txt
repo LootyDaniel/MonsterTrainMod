@@ -1,0 +1,6 @@
+R15: R13 full project + R14 audio repair + remaining requested polish.
+- Hyana/Gnall: native Mark 3/8 unchanged; existing summon trigger runs a custom screen-space dark crimson eye pair above each affected enemy; old applied VFX removed. Gnall wild variant shares the trigger. New low resonant stare-down hum uses R14 native spawn-event hook.
+- Firewary: new loud, synthesized cassowary-inspired rasp/boom (not a field recording). Existing spawn hook and melee sound retained. Removed old applied summon VFX. Entry effect attempts a native complete attack coroutine, preserving native attack calculation and Strike if the correct method is bound. Pyregel 3 applies after each surviving direct hit during that attack only. No verified game assembly is available here: signature binding and execution must be checked in-game. If no compatible method is found, legacy direct damage remains and the log reports candidate signatures under [Firewary R15]. This fallback does NOT execute real strikes. Do not treat native attack as verified.
+- Animation timing: 19 attack/death sequences adjusted to below the reported 0.5/0.7 second limits; no frames removed, no idle or cast timings changed.
+- R14 audio event hooks, Trading Center deck-count fix, art, stats, other VFX untouched apart from the above.
+- Source/ZIP checks only; game compilation and visual/audio tests required.

@@ -123,8 +123,9 @@ namespace HexTrolls.Plugin.code
         public override IEnumerator ApplyEffect(CardEffectState e, CardEffectParams a, ICoreGameManagers c, ISystemManagers s)
         {
             if (!TestEffect(e,a,c)) yield break;
+            bool sounded=false;
             foreach (CharacterState target in a.targets)
-                if (target!=null && target.IsAlive) yield return TrainersFinalized.DealDamage(c,target,15);
+                if (target!=null && target.IsAlive) { if(!sounded){sounded=true;TrainersCustomSfx.PlayEffect(38,a.selfTarget,c);} yield return TrainersFinalized.DealDamage(c,target,15); }
         }
         public override PropDescriptions CreateEditorInspectorDescriptions() => new PropDescriptions();
     }
@@ -157,6 +158,7 @@ namespace HexTrolls.Plugin.code
                 yield return TrainersFinalizedHP.Kill(c,enemy);
                 if (!enemy.IsAlive)
                 {
+                    TrainersCustomSfx.PlayEffect(46,a.selfTarget,c);
                     a.selfTarget.RemoveStatusEffect(TrainersFinalized.Snap,1,false);
                     TrainersBloodstoreHeal.Heal(a.selfTarget,healing);
                 }
@@ -226,6 +228,9 @@ namespace HexTrolls.Plugin.code
         {
             if (!TestEffect(e,a,c)) yield break;
             string type=TrainersFinalizedParameters.ParamStr(e);
+            // Same sound for genuine Summon and Fly landing, once per effect.
+            int cue=0; switch(type){case "fire":cue=26;break;case "ice":cue=27;break;case "electric":cue=28;break;case "water":cue=29;break;case "plant":cue=30;break;case "shadow":cue=31;break;case "light":cue=32;break;}
+            TrainersCustomSfx.PlayEffect(cue,a.selfTarget,c);
             // Floor-entry visual only; normal attacks never call this effect.
             yield return TrainersDragonBreathVfx.Play(a.selfTarget,a.targets,type);
             foreach(CharacterState enemy in a.targets)
@@ -249,27 +254,6 @@ namespace HexTrolls.Plugin.code
                     if(enemy!=null&&enemy.IsAlive){enemy.AddStatusEffect("dazed",1);break;}
             }
             // Water cleansing of allies is handled separately; this effect only receives enemies.
-        }
-        public override PropDescriptions CreateEditorInspectorDescriptions() => new PropDescriptions();
-    }
-    public sealed class CardEffectTrainersFirearyEntry : CardEffectBase
-    {
-        public override bool TestEffect(CardEffectState e, CardEffectParams a, ICoreGameManagers c) =>
-            a!=null&&a.selfTarget!=null&&a.selfTarget.IsAlive&&a.targets!=null;
-        public override IEnumerator ApplyEffect(CardEffectState e,CardEffectParams a,ICoreGameManagers c,ISystemManagers s)
-        {
-            if (!TestEffect(e,a,c)) yield break;
-            int attacks=1+Math.Max(0,a.selfTarget.GetStatusEffectStacks("multistrike"));
-            for(int attack=0;attack<attacks;attack++)
-            {
-                // Each hit selects the current front enemy, not the original target forever.
-                CharacterState enemy=null;
-                foreach(CharacterState possible in a.targets)
-                    if(possible!=null&&possible.IsAlive){enemy=possible;break;}
-                if(enemy==null)break;
-                yield return TrainersFinalized.DealDamage(c,enemy,a.selfTarget.GetAttackDamage());
-                if(enemy.IsAlive)enemy.AddStatusEffect("pyregel",3);
-            }
         }
         public override PropDescriptions CreateEditorInspectorDescriptions() => new PropDescriptions();
     }
